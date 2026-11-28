@@ -3,7 +3,7 @@
   "versionCode": 10004,
   "versionName": "1.0.3",
   "tag": "v1.0.3",
-  "releasedAt": "2026-11-28T19:24:57.064Z",
+  "releasedAt": "2026-11-28T19:57:49.482Z",
   "mandatory": false,
   "changelog": [
     "Rediseño visual Material 3 Expressive en Android (cápsula Streaming/Local/Descargas, barra de reproductor Letra/Reproductor/Cola/Ajustes y dock inferior refinado).",
@@ -16,7 +16,7 @@
   "minSdk": 24,
   "fileName": "Kmaron-v1.0.3-Android.apk",
   "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-Android.apk",
-  "sha256": "89b6f0621aa5c2619618a274536b49cb1165560594f339cac41c32d0f567b955",
-  "sizeBytes": 69013006,
+  "sha256": "120cd112a4baa747bedd005fa160dc06ad53dbb3083cbb5cf8632eb24b36e171",
+  "sizeBytes": 69016130,
   "sizeHuman": "65.82 MB"
 }

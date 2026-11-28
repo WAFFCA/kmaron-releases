@@ -3,7 +3,7 @@
 ## v1.0.3 (2026-11-28)
 
 - **APK:** [`Kmaron-v1.0.3-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-TV.apk) (65.82 MB)
-- **SHA-256:** `2c82bdde8f8f7970e3d60ab1d1e484cba3c0f2316c75b24fd81e295e921bc420`
+- **SHA-256:** `cba7d4b270a8e0911d3d2bcf5b27e1def2fddf5bf94394e9150f12ce9f744e6d`
 
 ### Novedades
 - Rediseño visual Material 3 Expressive en Android (cápsula Streaming/Local/Descargas, barra de reproductor Letra/Reproductor/Cola/Ajustes y dock inferior refinado).

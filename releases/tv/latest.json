@@ -1,9 +1,9 @@
 {
   "platform": "tv",
-  "versionCode": 10001,
-  "versionName": "1.0.1",
-  "tag": "v1.0.1",
-  "releasedAt": "2026-11-28T16:07:45.169Z",
+  "versionCode": 10004,
+  "versionName": "1.0.3",
+  "tag": "v1.0.3",
+  "releasedAt": "2026-11-28T19:24:57.064Z",
   "mandatory": false,
   "changelog": [
     "Rediseño visual Material 3 Expressive en Android (cápsula Streaming/Local/Descargas, barra de reproductor Letra/Reproductor/Cola/Ajustes y dock inferior refinado).",
@@ -14,9 +14,9 @@
   ],
   "packageId": "com.kmaronbot.cinema.tv",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.0.1-TV.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.1/Kmaron-v1.0.1-TV.apk",
-  "sha256": "520bd13ad7598c6d4a2de254af4fc73017b91609ef823e98a8c617b6de698197",
-  "sizeBytes": 69007930,
-  "sizeHuman": "65.81 MB"
+  "fileName": "Kmaron-v1.0.3-TV.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-TV.apk",
+  "sha256": "2c82bdde8f8f7970e3d60ab1d1e484cba3c0f2316c75b24fd81e295e921bc420",
+  "sizeBytes": 69013046,
+  "sizeHuman": "65.82 MB"
 }

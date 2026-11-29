@@ -5,12 +5,12 @@
 
 ---
 
-## Descarga rápida — Última versión (`v1.0.3`)
+## Descarga rápida — Última versión (`v1.0.4`)
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.0.3-Android.apk` | 65.94 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-Android.apk) |
-| **Android TV / Google TV** | `Kmaron-v1.0.3-TV.apk` | 65.94 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-TV.apk) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.0.4-Android.apk` | 65.94 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.4/Kmaron-v1.0.4-Android.apk) |
+| **Android TV / Google TV** | `Kmaron-v1.0.4-TV.apk` | 65.94 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.4/Kmaron-v1.0.4-TV.apk) |
 | **Windows (x64 — Recomendado)** | `Kmaron-v1.0.1-Windows-setup.exe` | 142.48 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.1/Kmaron-v1.0.1-Windows-setup.exe) |
 | **Windows (x64 — MSI)** | `Kmaron-v1.0.1-Windows.msi` | 174.36 MB | [Descargar MSI](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.1/Kmaron-v1.0.1-Windows.msi) |
 
@@ -33,32 +33,32 @@ kmaron-releases/
 │       ├── latest.json       # Metadatos Windows (EXE y MSI)
 │       └── CHANGELOG.md      # Cambios de Windows
 └── checksums/
-    └── v1.0.3-sha256.txt     # Hashes SHA-256 verificables
+    └── v1.0.4-sha256.txt     # Hashes SHA-256 verificables
 ```
 
 ---
 
-## Novedades de `v1.0.3`
+## Novedades de `v1.0.4`
 
-- Rediseño visual Material 3 Expressive en Android (cápsula Streaming/Local/Descargas, barra de reproductor Letra/Reproductor/Cola/Ajustes y dock inferior refinado).
-- Corrección de filas de Sugeridas en playlists y animaciones táctiles fluidas.
-- Catálogo multimedia actualizado con 5,387 enlaces y 99.48% de portadas y banners 16:9.
-- Windows: volumen inicial al 100%, barra lateral compacta por defecto y barra de TV translúcida en Cinemaron.
-- Auto-actualizador de Android Phone y Android TV apuntando a WAFFCA/kmaron-releases.
+- Catálogo separado estrictamente en Películas, Series, Anime y Doramas (5,592 enlaces enriquecidos con 99.45% de portadas y banners 16:9).
+- Corrección de colisiones en Música ("Tu espacio musical" / "Seguir escuchando") y en "Tu biblioteca" (foto de perfil y "Ver todo").
+- Nuevo botón de tachito para borrar descargas y para limpiar el historial de búsqueda de forma compacta.
+- Lupas de búsqueda unificadas con fondo traslúcido, borrado limpio al cruzar la línea superior, etiquetas claras en Manga y selección múltiple de tags en Video.
+- Sesión de Google / YouTube Music reforzada para reutilizar cookies guardadas sin forzar re-verificaciones innecesarias.
 
 ---
 
 ## Actualización desde versiones anteriores
 
-- **Android / Android TV:** Instala el nuevo APK directamente encima de tu versión actual. Mantiene la misma firma y conserva tus playlists, descargas y sesión. A partir de `v1.0.3`, la app consulta automáticamente `releases/latest.json` para avisarte de futuras versiones.
+- **Android / Android TV:** Instala el nuevo APK directamente encima de tu versión actual. Mantiene la misma firma y conserva tus playlists, descargas y sesión. A partir de `v1.0.4`, la app consulta automáticamente `releases/latest.json` para avisarte de futuras versiones.
 - **Windows:** Ejecuta `Kmaron-v1.0.1-Windows-setup.exe` (o el `.msi`) encima de la instalación existente para actualizar conservando tu configuración.
 
 ---
 
 ## Verificación de integridad (SHA-256)
 
-Consulta [`checksums/v1.0.3-sha256.txt`](checksums/v1.0.3-sha256.txt) o valida en PowerShell:
+Consulta [`checksums/v1.0.4-sha256.txt`](checksums/v1.0.4-sha256.txt) o valida en PowerShell:
 
 ```powershell
-Get-FileHash .\Kmaron-v1.0.3-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.0.4-Android.apk -Algorithm SHA256
 ```

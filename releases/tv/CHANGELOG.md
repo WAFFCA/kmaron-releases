@@ -1,13 +1,13 @@
 # Kmaron Android TV — Historial de versiones
 
-## v1.0.3 (2026-11-29)
+## v1.0.4 (2026-11-29)
 
-- **APK:** [`Kmaron-v1.0.3-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-TV.apk) (65.94 MB)
-- **SHA-256:** `eed277913964c777a062091d802a4318e2b81cb07457c65aaf3597468b3dc391`
+- **APK:** [`Kmaron-v1.0.4-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.4/Kmaron-v1.0.4-TV.apk) (65.94 MB)
+- **SHA-256:** `888c036e1e18640d493c9a9cbc3687ab80c0b85728057a013706bdbd5fc1e791`
 
 ### Novedades
-- Rediseño visual Material 3 Expressive en Android (cápsula Streaming/Local/Descargas, barra de reproductor Letra/Reproductor/Cola/Ajustes y dock inferior refinado).
-- Corrección de filas de Sugeridas en playlists y animaciones táctiles fluidas.
-- Catálogo multimedia actualizado con 5,387 enlaces y 99.48% de portadas y banners 16:9.
-- Windows: volumen inicial al 100%, barra lateral compacta por defecto y barra de TV translúcida en Cinemaron.
-- Auto-actualizador de Android Phone y Android TV apuntando a WAFFCA/kmaron-releases.
+- Catálogo separado estrictamente en Películas, Series, Anime y Doramas (5,592 enlaces enriquecidos con 99.45% de portadas y banners 16:9).
+- Corrección de colisiones en Música ("Tu espacio musical" / "Seguir escuchando") y en "Tu biblioteca" (foto de perfil y "Ver todo").
+- Nuevo botón de tachito para borrar descargas y para limpiar el historial de búsqueda de forma compacta.
+- Lupas de búsqueda unificadas con fondo traslúcido, borrado limpio al cruzar la línea superior, etiquetas claras en Manga y selección múltiple de tags en Video.
+- Sesión de Google / YouTube Music reforzada para reutilizar cookies guardadas sin forzar re-verificaciones innecesarias.

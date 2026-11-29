@@ -9,8 +9,8 @@
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.0.3-Android.apk` | 65.82 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-Android.apk) |
-| **Android TV / Google TV** | `Kmaron-v1.0.3-TV.apk` | 65.82 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-TV.apk) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.0.3-Android.apk` | 65.94 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-Android.apk) |
+| **Android TV / Google TV** | `Kmaron-v1.0.3-TV.apk` | 65.94 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-TV.apk) |
 | **Windows (x64 — Recomendado)** | `Kmaron-v1.0.1-Windows-setup.exe` | 142.48 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.1/Kmaron-v1.0.1-Windows-setup.exe) |
 | **Windows (x64 — MSI)** | `Kmaron-v1.0.1-Windows.msi` | 174.36 MB | [Descargar MSI](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.1/Kmaron-v1.0.1-Windows.msi) |
 

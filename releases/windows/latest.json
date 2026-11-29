@@ -2,7 +2,7 @@
   "platform": "windows",
   "versionName": "1.0.3",
   "tag": "v1.0.3",
-  "releasedAt": "2026-11-28T19:57:49.482Z",
+  "releasedAt": "2026-11-29T16:46:34.255Z",
   "mandatory": false,
   "changelog": [
     "Rediseño visual Material 3 Expressive en Android (cápsula Streaming/Local/Descargas, barra de reproductor Letra/Reproductor/Cola/Ajustes y dock inferior refinado).",

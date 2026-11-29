@@ -3,7 +3,7 @@
   "versionCode": 10004,
   "versionName": "1.0.3",
   "tag": "v1.0.3",
-  "releasedAt": "2026-11-28T19:57:49.482Z",
+  "releasedAt": "2026-11-29T16:46:34.255Z",
   "mandatory": false,
   "changelog": [
     "Rediseño visual Material 3 Expressive en Android (cápsula Streaming/Local/Descargas, barra de reproductor Letra/Reproductor/Cola/Ajustes y dock inferior refinado).",
@@ -18,18 +18,18 @@
     "minSdk": 24,
     "fileName": "Kmaron-v1.0.3-Android.apk",
     "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-Android.apk",
-    "sha256": "120cd112a4baa747bedd005fa160dc06ad53dbb3083cbb5cf8632eb24b36e171",
-    "sizeBytes": 69016130,
-    "sizeHuman": "65.82 MB"
+    "sha256": "04c61938272a7167e6599eb1f943581fcdb17c25920f7515590fef730a0363b0",
+    "sizeBytes": 69138450,
+    "sizeHuman": "65.94 MB"
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
     "fileName": "Kmaron-v1.0.3-TV.apk",
     "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-TV.apk",
-    "sha256": "cba7d4b270a8e0911d3d2bcf5b27e1def2fddf5bf94394e9150f12ce9f744e6d",
-    "sizeBytes": 69016178,
-    "sizeHuman": "65.82 MB"
+    "sha256": "eed277913964c777a062091d802a4318e2b81cb07457c65aaf3597468b3dc391",
+    "sizeBytes": 69138502,
+    "sizeHuman": "65.94 MB"
   },
   "windows": {
     "arch": "x64",

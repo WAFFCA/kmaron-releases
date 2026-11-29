@@ -1,9 +1,9 @@
 # Kmaron Android TV — Historial de versiones
 
-## v1.0.3 (2026-11-28)
+## v1.0.3 (2026-11-29)
 
-- **APK:** [`Kmaron-v1.0.3-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-TV.apk) (65.82 MB)
-- **SHA-256:** `cba7d4b270a8e0911d3d2bcf5b27e1def2fddf5bf94394e9150f12ce9f744e6d`
+- **APK:** [`Kmaron-v1.0.3-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-TV.apk) (65.94 MB)
+- **SHA-256:** `eed277913964c777a062091d802a4318e2b81cb07457c65aaf3597468b3dc391`
 
 ### Novedades
 - Rediseño visual Material 3 Expressive en Android (cápsula Streaming/Local/Descargas, barra de reproductor Letra/Reproductor/Cola/Ajustes y dock inferior refinado).

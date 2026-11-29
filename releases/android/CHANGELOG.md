@@ -1,9 +1,9 @@
 # Kmaron Android — Historial de versiones
 
-## v1.0.3 (2026-11-28)
+## v1.0.3 (2026-11-29)
 
-- **APK:** [`Kmaron-v1.0.3-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-Android.apk) (65.82 MB)
-- **SHA-256:** `120cd112a4baa747bedd005fa160dc06ad53dbb3083cbb5cf8632eb24b36e171`
+- **APK:** [`Kmaron-v1.0.3-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.3/Kmaron-v1.0.3-Android.apk) (65.94 MB)
+- **SHA-256:** `04c61938272a7167e6599eb1f943581fcdb17c25920f7515590fef730a0363b0`
 
 ### Novedades
 - Rediseño visual Material 3 Expressive en Android (cápsula Streaming/Local/Descargas, barra de reproductor Letra/Reproductor/Cola/Ajustes y dock inferior refinado).

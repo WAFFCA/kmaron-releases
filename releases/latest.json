@@ -1,32 +1,44 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10006,
-  "versionName": "1.0.5",
-  "tag": "v1.0.5",
-  "releasedAt": "2026-11-29T18:04:13.784Z",
+  "versionCode": 10101,
+  "versionName": "1.0.6",
+  "tag": "v1.0.6",
+  "releasedAt": "2026-12-06T23:15:43.068Z",
   "mandatory": false,
   "changelog": [
-    "57,975 obras en cuatro categorías separadas, con idiomas, episodios y arte disponible.",
-    "Actualización de Windows con aviso, descarga verificada e instalación desde Kmaron."
+    "Portadas reales en todo el catálogo: Más de 17 mil enlaces Tier 1 con su portada y banner propios. Se acabaron las imágenes de relleno.",
+    "Tu cuenta de YouTube Music: El inicio de sesión ahora carga tu foto, tu nombre y tus playlists de verdad.",
+    "Letras que avanzan: Letras sincronizadas, nítidas y sin marco: la línea que suena se ilumina.",
+    "Reproductor de video nuevo: Episodios con miniaturas, ajustes con idioma del audio y opciones en un panel negro lateral.",
+    "Videos sin internet: Tus episodios descargados aparecen en Biblioteca y se reproducen sin conexión.",
+    "Animaciones y gestos: Transiciones nuevas en toda la app y desliza largo para cambiar de pestaña.",
+    "Nueva pantalla de bienvenida y nueva hoja “Tu cuenta”.",
+    "Menús de tres puntos rediseñados en música, video, manga y playlists.",
+    "La búsqueda y las fichas de episodios ya no muestran el fondo de pantalla.",
+    "Botones con esquinas suavizadas y estilo unificado.",
+    "Portadas de playlists descargadas en alta resolución.",
+    "“Continuar leyendo” de manga con proporciones correctas."
   ],
-  "changelogText": "• 57,975 obras en cuatro categorías separadas, con idiomas, episodios y arte disponible.\n• Actualización de Windows con aviso, descarga verificada e instalación desde Kmaron.",
+  "changelogText": "• Portadas reales en todo el catálogo: Más de 17 mil enlaces Tier 1 con su portada y banner propios. Se acabaron las imágenes de relleno.\n• Tu cuenta de YouTube Music: El inicio de sesión ahora carga tu foto, tu nombre y tus playlists de verdad.\n• Letras que avanzan: Letras sincronizadas, nítidas y sin marco: la línea que suena se ilumina.\n• Reproductor de video nuevo: Episodios con miniaturas, ajustes con idioma del audio y opciones en un panel negro lateral.\n• Videos sin internet: Tus episodios descargados aparecen en Biblioteca y se reproducen sin conexión.\n• Animaciones y gestos: Transiciones nuevas en toda la app y desliza largo para cambiar de pestaña.\n• Nueva pantalla de bienvenida y nueva hoja “Tu cuenta”.\n• Menús de tres puntos rediseñados en música, video, manga y playlists.\n• La búsqueda y las fichas de episodios ya no muestran el fondo de pantalla.\n• Botones con esquinas suavizadas y estilo unificado.\n• Portadas de playlists descargadas en alta resolución.\n• “Continuar leyendo” de manga con proporciones correctas.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "fileName": "Kmaron-v1.0.5-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-Android.apk",
-    "sha256": "78e6ef06c3839785a9f3067948b85d2eddecee219ee630cb34dd830bcdd855d3",
-    "sizeBytes": 70817278,
-    "sizeHuman": "67.54 MB"
+    "versionCode": 10101,
+    "fileName": "Kmaron-v1.0.6-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.6/Kmaron-v1.0.6-Android.apk",
+    "sha256": "6c1e214f55a91987506def42ebaf762799fbc22fc75fca9afe7932ea232b9ace",
+    "sizeBytes": 71184677,
+    "sizeHuman": "67.89 MB"
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "fileName": "Kmaron-v1.0.5-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-TV.apk",
-    "sha256": "15b9dbfa300d99ce7bcd40162dac3dab93dcad6b41ffb3c23f3db31dc179dccd",
-    "sizeBytes": 70817322,
-    "sizeHuman": "67.54 MB"
+    "versionCode": 10101,
+    "fileName": "Kmaron-v1.0.6-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.6/Kmaron-v1.0.6-TV.apk",
+    "sha256": "bed37cc1aa09280e4416e86c1652d6aae63485b3060b634629b1999afe13ba90",
+    "sizeBytes": 71184701,
+    "sizeHuman": "67.89 MB"
   },
   "windows": {
     "arch": "x64",

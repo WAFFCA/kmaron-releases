@@ -5,12 +5,12 @@
 
 ---
 
-## Descarga rápida — Última versión (`v1.0.5`)
+## Descarga rápida — Última versión (`v1.0.6`)
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.0.5-Android.apk` | 67.54 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-Android.apk) |
-| **Android TV / Google TV** | `Kmaron-v1.0.5-TV.apk` | 67.54 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-TV.apk) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.0.6-Android.apk` | 67.89 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.6/Kmaron-v1.0.6-Android.apk) |
+| **Android TV / Google TV** | `Kmaron-v1.0.6-TV.apk` | 67.89 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.6/Kmaron-v1.0.6-TV.apk) |
 | **Windows (x64 — Recomendado)** | `Kmaron-v1.0.5-Windows-setup.exe` | 144.82 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-Windows-setup.exe) |
 | **Windows (x64 — MSI)** | `Kmaron-v1.0.5-Windows.msi` | 177.42 MB | [Descargar MSI](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-Windows.msi) |
 
@@ -38,10 +38,20 @@ kmaron-releases/
 
 ---
 
-## Novedades de `v1.0.5`
+## Novedades de `v1.0.6`
 
-- 57,975 obras en cuatro categorías separadas, con idiomas, episodios y arte disponible.
-- Actualización de Windows con aviso, descarga verificada e instalación desde Kmaron.
+- Portadas reales en todo el catálogo: Más de 17 mil enlaces Tier 1 con su portada y banner propios. Se acabaron las imágenes de relleno.
+- Tu cuenta de YouTube Music: El inicio de sesión ahora carga tu foto, tu nombre y tus playlists de verdad.
+- Letras que avanzan: Letras sincronizadas, nítidas y sin marco: la línea que suena se ilumina.
+- Reproductor de video nuevo: Episodios con miniaturas, ajustes con idioma del audio y opciones en un panel negro lateral.
+- Videos sin internet: Tus episodios descargados aparecen en Biblioteca y se reproducen sin conexión.
+- Animaciones y gestos: Transiciones nuevas en toda la app y desliza largo para cambiar de pestaña.
+- Nueva pantalla de bienvenida y nueva hoja “Tu cuenta”.
+- Menús de tres puntos rediseñados en música, video, manga y playlists.
+- La búsqueda y las fichas de episodios ya no muestran el fondo de pantalla.
+- Botones con esquinas suavizadas y estilo unificado.
+- Portadas de playlists descargadas en alta resolución.
+- “Continuar leyendo” de manga con proporciones correctas.
 
 ---
 
@@ -57,5 +67,5 @@ kmaron-releases/
 Consulta [`checksums/v1.0.5-sha256.txt`](checksums/v1.0.5-sha256.txt) o valida en PowerShell:
 
 ```powershell
-Get-FileHash .\Kmaron-v1.0.5-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.0.6-Android.apk -Algorithm SHA256
 ```

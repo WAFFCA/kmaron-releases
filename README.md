@@ -81,5 +81,5 @@ Consulta [`checksums/v1.0.8-sha256.txt`](checksums/v1.0.8-sha256.txt) o valida e
 Get-FileHash .\Kmaron-v1.0.8-Android.apk -Algorithm SHA256
 ```
 ```bash
-sha256sum Kmaron-v1.0.8-Linux-amd64.deb
+sha256sum Kmaron-v1.0.7-Linux-amd64.deb
 ```

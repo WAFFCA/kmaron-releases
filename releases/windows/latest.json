@@ -1,44 +1,29 @@
 {
   "platform": "windows",
-  "versionName": "1.0.7",
-  "tag": "v1.0.7",
-  "releasedAt": "2026-12-08T02:41:13.513Z",
+  "versionName": "1.0.8",
+  "tag": "v1.0.8",
+  "releasedAt": "2026-12-08T04:09:00.813Z",
   "mandatory": false,
   "changelog": [
-    "La letra, a lo grande: Al abrir una canción entras directo a la letra: líneas grandes en negrita, difuminadas y con desplazamiento suave, sin recuadro. En PC la portada queda a la izquierda y la letra a la derecha; Cola y Ajustes la reemplazan cuando los abres.",
-    "Modo 16:9 rehecho: Al girar el teléfono o en un televisor, Kmaron usa el diseño de Android con riel lateral, reproductor en dos columnas y menús laterales, ahora sin tirones al rotar.",
-    "Cambia el idioma sin salir: En Ajustes del reproductor eliges Latino, Castellano o Subtitulado y el episodio sigue desde el mismo minuto.",
-    "Siguiente capítulo sin conexión: Los episodios descargados ya tienen lista de episodios y pasan solos al siguiente.",
-    "Kmaron para Windows y Linux, nuevo: La PC usa la misma app que Android: música más rápida, letras sincronizadas, video con paneles laterales y manga por géneros.",
-    "Tu cuenta, de verdad: El inicio de sesión espera a leer tu nombre y tu foto antes de cerrarse.",
-    "Televisores: menos desenfoques en vivo y filas fuera de pantalla sin pintar para moverse más fluido con el control.",
-    "PC: reproductor de video propio con pantalla completa real, episodios con portada, saltar intro y siguiente episodio automático.",
-    "PC: barra de música con volumen y posición, atajos de teclado (Espacio, Ctrl+K, Alt+1…5) y Discord en Windows y Linux.",
-    "PC: lector de manga centrado con flechas del teclado y modo pantalla completa.",
-    "Windows: nuevo instalador oscuro con la marca Kmaron; se retiraron el compresor de PDF y las vistas del bot.",
-    "PC: inicia sesión con YouTube Music y ves tu perfil, tus playlists y la sección «Para ti».",
-    "PC: imagen en imagen (PiP) y mini reproductor dentro de la app con la tecla P.",
-    "PC: las descargas de video avanzan de verdad y muestran los MB descargados; ya no se quedan en 0 %.",
-    "PC: elige la carpeta de música y descargas desde Ajustes.",
-    "PC: la actualización automática te muestra las novedades antes de instalar.",
-    "Todas: quita canciones de tus playlists y de las playlists descargadas desde el menú de la canción.",
-    "Android: la notificación de música muestra la portada, también en canciones descargadas.",
-    "Android: la hoja de tu cuenta se desplaza y se cierra deslizando hacia abajo.",
-    "Correcciones: los atajos con Ctrl ya no activan la pantalla completa ni el PiP del video y el volumen ya no se rompe con valores inválidos."
+    "Tus playlists y Me gusta vuelven: Si tu cuenta de YouTube Music mostraba tu foto pero 0 playlists y 0 Me gusta, toca tu foto y luego «Cambiar o reconectar cuenta»: Kmaron repara la sesión solo, sin pedirte la contraseña. Cerrar sesión ya no deja la cuenta a medias.",
+    "Primero la portada: Al abrir una canción en el teléfono ves primero la portada. La letra sigue a un toque, en el botón «Letra».",
+    "Portadas nítidas: Las portadas y tu foto de perfil se cargan en alta resolución: ya no se ven borrosas en pantallas grandes.",
+    "Sin parpadeos en PC: Conectar YouTube Music en Windows ya no hace parpadear la ventana, y el botón «Letra» del reproductor no da destellos.",
+    "Kmaron web: En Ajustes → Acerca de aparece Kmaron web. Todavía no está en línea: pronto podrás crear tu cuenta, obtener Premium y descargar la app desde ahí."
   ],
   "arch": "x64",
   "installerExe": {
-    "fileName": "Kmaron-v1.0.7-Windows-setup.exe",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Windows-setup.exe",
-    "sha256": "321b4477f890196323cd072fa1e005cd18b4e7c565f321698fa412487af5dccf",
-    "sizeBytes": 166385767,
-    "sizeHuman": "158.68 MB"
+    "fileName": "Kmaron-v1.0.8-Windows-setup.exe",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.8/Kmaron-v1.0.8-Windows-setup.exe",
+    "sha256": "37f623154757d9f53b04531d85bc4e5305b58bf3a7bc5d6b1e2e136d7e9a465a",
+    "sizeBytes": 166425010,
+    "sizeHuman": "158.72 MB"
   },
   "installerMsi": {
-    "fileName": "Kmaron-v1.0.7-Windows.msi",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Windows.msi",
-    "sha256": "e9b20dc8a6ef0f4d1d0b4227740bb1c011f8674c52ce74c1b8e4b936d6b2cb94",
-    "sizeBytes": 200290304,
-    "sizeHuman": "191.01 MB"
+    "fileName": "Kmaron-v1.0.8-Windows.msi",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.8/Kmaron-v1.0.8-Windows.msi",
+    "sha256": "3e53555e4dad1f34166f2e3a0f2077d116616172b28a945beae74f013df26549",
+    "sizeBytes": 200331264,
+    "sizeHuman": "191.05 MB"
   }
 }

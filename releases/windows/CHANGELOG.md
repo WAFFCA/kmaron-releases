@@ -1,5 +1,19 @@
 # Kmaron Windows — Historial de versiones
 
+## v1.0.8 (2026-12-08) — Actualización de emergencia
+
+- **Instalador EXE:** [`Kmaron-v1.0.8-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.8/Kmaron-v1.0.8-Windows-setup.exe) (158.72 MB)
+- **SHA-256:** `37f623154757d9f53b04531d85bc4e5305b58bf3a7bc5d6b1e2e136d7e9a465a`
+- **Instalador MSI:** [`Kmaron-v1.0.8-Windows.msi`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.8/Kmaron-v1.0.8-Windows.msi) (191.05 MB)
+- **SHA-256:** `3e53555e4dad1f34166f2e3a0f2077d116616172b28a945beae74f013df26549`
+
+### Novedades
+- Tus playlists y Me gusta vuelven: Si tu cuenta de YouTube Music mostraba tu foto pero 0 playlists y 0 Me gusta, toca tu foto y luego «Cambiar o reconectar cuenta»: Kmaron repara la sesión solo, sin pedirte la contraseña. Cerrar sesión ya no deja la cuenta a medias.
+- Primero la portada: Al abrir una canción en el teléfono ves primero la portada. La letra sigue a un toque, en el botón «Letra».
+- Portadas nítidas: Las portadas y tu foto de perfil se cargan en alta resolución: ya no se ven borrosas en pantallas grandes.
+- Sin parpadeos en PC: Conectar YouTube Music en Windows ya no hace parpadear la ventana, y el botón «Letra» del reproductor no da destellos.
+- Kmaron web: En Ajustes → Acerca de aparece Kmaron web. Todavía no está en línea: pronto podrás crear tu cuenta, obtener Premium y descargar la app desde ahí.
+
 ## v1.0.7 (2026-12-08) — Kmaron en pantalla grande y en tu PC
 
 - **Instalador EXE:** [`Kmaron-v1.0.7-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Windows-setup.exe) (158.68 MB)

@@ -1,5 +1,17 @@
 # Kmaron Android TV — Historial de versiones
 
+## v1.0.8 (2026-12-08) — Actualización de emergencia
+
+- **APK:** [`Kmaron-v1.0.8-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.8/Kmaron-v1.0.8-TV.apk) (67.98 MB)
+- **SHA-256:** `c142c2c782c507195f615e921bec2ff8ecb43bb4f3bd1c57ff3bb36c6115a38c`
+
+### Novedades
+- Tus playlists y Me gusta vuelven: Si tu cuenta de YouTube Music mostraba tu foto pero 0 playlists y 0 Me gusta, toca tu foto y luego «Cambiar o reconectar cuenta»: Kmaron repara la sesión solo, sin pedirte la contraseña. Cerrar sesión ya no deja la cuenta a medias.
+- Primero la portada: Al abrir una canción en el teléfono ves primero la portada. La letra sigue a un toque, en el botón «Letra».
+- Portadas nítidas: Las portadas y tu foto de perfil se cargan en alta resolución: ya no se ven borrosas en pantallas grandes.
+- Sin parpadeos en PC: Conectar YouTube Music en Windows ya no hace parpadear la ventana, y el botón «Letra» del reproductor no da destellos.
+- Kmaron web: En Ajustes → Acerca de aparece Kmaron web. Todavía no está en línea: pronto podrás crear tu cuenta, obtener Premium y descargar la app desde ahí.
+
 ## v1.0.7 (2026-12-08) — Kmaron en pantalla grande y en tu PC
 
 - **APK:** [`Kmaron-v1.0.7-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-TV.apk) (67.93 MB)

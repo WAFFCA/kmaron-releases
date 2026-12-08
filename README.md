@@ -1,18 +1,73 @@
 # Kmaron — Releases Oficiales
 
-> Repositorio público oficial de distribución y auto-actualización de **Kmaron** para **Android**, **Android TV** y **Windows**.
+> Repositorio público oficial de distribución y auto-actualización de **Kmaron** para **Android**, **Android TV**, **Windows** y **Linux**.
 > *(Solo contiene binarios firmados, manifiestos de actualización y checksums SHA-256.)*
+
+Música, películas, series, anime y manga en un solo lugar, con la misma app en el teléfono, el televisor y la PC.
 
 ---
 
-## Descarga rápida — Última versión (`v1.0.6`)
+## Descarga rápida — Última versión (`v1.0.7`)
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.0.6-Android.apk` | 67.89 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.6/Kmaron-v1.0.6-Android.apk) |
-| **Android TV / Google TV** | `Kmaron-v1.0.6-TV.apk` | 67.89 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.6/Kmaron-v1.0.6-TV.apk) |
-| **Windows (x64 — Recomendado)** | `Kmaron-v1.0.5-Windows-setup.exe` | 144.82 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-Windows-setup.exe) |
-| **Windows (x64 — MSI)** | `Kmaron-v1.0.5-Windows.msi` | 177.42 MB | [Descargar MSI](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-Windows.msi) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.0.7-Android.apk` | 67.93 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Android.apk) |
+| **Android TV / Google TV** | `Kmaron-v1.0.7-TV.apk` | 67.93 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-TV.apk) |
+| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.0.7-Windows-setup.exe` | 158.68 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Windows-setup.exe) |
+| **Windows 10/11 (x64 — MSI)** | `Kmaron-v1.0.7-Windows.msi` | 191.01 MB | [Descargar MSI](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Windows.msi) |
+| **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.0.7-Linux-amd64.deb` | 61.91 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Linux-amd64.deb) |
+| **Linux (cualquier distribución)** | `Kmaron-v1.0.7-Linux-x86_64.AppImage` | 155.67 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Linux-x86_64.AppImage) |
+
+Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.0.7](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.0.7)
+
+---
+
+## Novedades de `v1.0.7` — Kmaron en pantalla grande y en tu PC
+
+- La letra, a lo grande: Al abrir una canción entras directo a la letra: líneas grandes en negrita, difuminadas y con desplazamiento suave, sin recuadro. En PC la portada queda a la izquierda y la letra a la derecha; Cola y Ajustes la reemplazan cuando los abres.
+- Modo 16:9 rehecho: Al girar el teléfono o en un televisor, Kmaron usa el diseño de Android con riel lateral, reproductor en dos columnas y menús laterales, ahora sin tirones al rotar.
+- Cambia el idioma sin salir: En Ajustes del reproductor eliges Latino, Castellano o Subtitulado y el episodio sigue desde el mismo minuto.
+- Siguiente capítulo sin conexión: Los episodios descargados ya tienen lista de episodios y pasan solos al siguiente.
+- Kmaron para Windows y Linux, nuevo: La PC usa la misma app que Android: música más rápida, letras sincronizadas, video con paneles laterales y manga por géneros.
+- Tu cuenta, de verdad: El inicio de sesión espera a leer tu nombre y tu foto antes de cerrarse.
+- Televisores: menos desenfoques en vivo y filas fuera de pantalla sin pintar para moverse más fluido con el control.
+- PC: reproductor de video propio con pantalla completa real, episodios con portada, saltar intro y siguiente episodio automático.
+- PC: barra de música con volumen y posición, atajos de teclado (Espacio, Ctrl+K, Alt+1…5) y Discord en Windows y Linux.
+- PC: lector de manga centrado con flechas del teclado y modo pantalla completa.
+- Windows: nuevo instalador oscuro con la marca Kmaron; se retiraron el compresor de PDF y las vistas del bot.
+- PC: inicia sesión con YouTube Music y ves tu perfil, tus playlists y la sección «Para ti».
+- PC: imagen en imagen (PiP) y mini reproductor dentro de la app con la tecla P.
+- PC: las descargas de video avanzan de verdad y muestran los MB descargados; ya no se quedan en 0 %.
+- PC: elige la carpeta de música y descargas desde Ajustes.
+- PC: la actualización automática te muestra las novedades antes de instalar.
+- Todas: quita canciones de tus playlists y de las playlists descargadas desde el menú de la canción.
+- Android: la notificación de música muestra la portada, también en canciones descargadas.
+- Android: la hoja de tu cuenta se desplaza y se cierra deslizando hacia abajo.
+- Correcciones: los atajos con Ctrl ya no activan la pantalla completa ni el PiP del video y el volumen ya no se rompe con valores inválidos.
+
+---
+
+## Instalación
+
+- **Android / Android TV:** instala el APK (permite "Instalar apps desconocidas" la primera vez). Puedes instalarlo encima de la versión anterior y conservas tus datos.
+- **Windows:** ejecuta `Kmaron-v1.0.7-Windows-setup.exe` (o el `.msi`). Se instala encima de la versión anterior sin duplicarla y conserva tus playlists, descargas y ajustes.
+- **Linux (.deb):**
+  ```bash
+  sudo apt install ./Kmaron-v1.0.7-Linux-amd64.deb
+  ```
+- **Linux (AppImage):**
+  ```bash
+  chmod +x Kmaron-v1.0.7-Linux-x86_64.AppImage && ./Kmaron-v1.0.7-Linux-x86_64.AppImage
+  ```
+  Kmaron para Linux usa `ffmpeg` y `yt-dlp` del sistema (`sudo apt install ffmpeg yt-dlp`).
+
+---
+
+## Actualizaciones automáticas
+
+- **Android / Android TV:** la app consulta `releases/latest.json` y avisa cuando hay una versión nueva.
+- **Windows:** Kmaron consulta `releases/windows/latest.json` al abrirse y ofrece descargar e instalar la nueva versión (el instalador se verifica con SHA-256 antes de abrirse).
+- **Linux:** descarga la nueva versión desde esta página; `releases/linux/latest.json` indica siempre la última.
 
 ---
 
@@ -22,50 +77,24 @@
 kmaron-releases/
 ├── README.md
 ├── releases/
-│   ├── latest.json           # Manifiesto maestro para auto-actualización
-│   ├── android/
-│   │   ├── latest.json       # Metadatos Android Phone
-│   │   └── CHANGELOG.md      # Cambios de Android Phone
-│   ├── tv/
-│   │   ├── latest.json       # Metadatos Android TV
-│   │   └── CHANGELOG.md      # Cambios de Android TV
-│   └── windows/
-│       ├── latest.json       # Metadatos Windows (EXE y MSI)
-│       └── CHANGELOG.md      # Cambios de Windows
+│   ├── latest.json           # Manifiesto maestro (todas las plataformas)
+│   ├── android/              # latest.json + CHANGELOG.md del teléfono
+│   ├── tv/                   # latest.json + CHANGELOG.md de Android TV
+│   ├── windows/              # latest.json + CHANGELOG.md (EXE y MSI)
+│   └── linux/                # latest.json + CHANGELOG.md (.deb y AppImage)
 └── checksums/
-    └── v1.0.5-sha256.txt     # Hashes SHA-256 verificables
+    └── v1.0.7-sha256.txt     # Hashes SHA-256 verificables
 ```
-
----
-
-## Novedades de `v1.0.6`
-
-- Portadas reales en todo el catálogo: Más de 17 mil enlaces Tier 1 con su portada y banner propios. Se acabaron las imágenes de relleno.
-- Tu cuenta de YouTube Music: El inicio de sesión ahora carga tu foto, tu nombre y tus playlists de verdad.
-- Letras que avanzan: Letras sincronizadas, nítidas y sin marco: la línea que suena se ilumina.
-- Reproductor de video nuevo: Episodios con miniaturas, ajustes con idioma del audio y opciones en un panel negro lateral.
-- Videos sin internet: Tus episodios descargados aparecen en Biblioteca y se reproducen sin conexión.
-- Animaciones y gestos: Transiciones nuevas en toda la app y desliza largo para cambiar de pestaña.
-- Nueva pantalla de bienvenida y nueva hoja “Tu cuenta”.
-- Menús de tres puntos rediseñados en música, video, manga y playlists.
-- La búsqueda y las fichas de episodios ya no muestran el fondo de pantalla.
-- Botones con esquinas suavizadas y estilo unificado.
-- Portadas de playlists descargadas en alta resolución.
-- “Continuar leyendo” de manga con proporciones correctas.
-
----
-
-## Actualización desde versiones anteriores
-
-- **Android / Android TV:** Desde la v1.0.4, la app consulta automáticamente `releases/latest.json` para avisarte de nuevas versiones. También puedes instalar el APK encima de la versión actual y conservar tus datos.
-- **Windows:** Para pasar de la v1.0.1 a la v1.0.5, ejecuta `Kmaron-v1.0.5-Windows-setup.exe` (o el `.msi`) encima de la instalación existente. Desde la v1.0.5, Kmaron comprueba si hay actualizaciones al abrirse y ofrece **Buscar actualizaciones** junto a la versión instalada.
 
 ---
 
 ## Verificación de integridad (SHA-256)
 
-Consulta [`checksums/v1.0.5-sha256.txt`](checksums/v1.0.5-sha256.txt) o valida en PowerShell:
+Consulta [`checksums/v1.0.7-sha256.txt`](checksums/v1.0.7-sha256.txt) o valida el archivo descargado:
 
 ```powershell
-Get-FileHash .\Kmaron-v1.0.6-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.0.7-Android.apk -Algorithm SHA256
+```
+```bash
+sha256sum Kmaron-v1.0.7-Linux-amd64.deb
 ```

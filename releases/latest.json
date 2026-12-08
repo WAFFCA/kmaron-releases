@@ -1,60 +1,87 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10101,
-  "versionName": "1.0.6",
-  "tag": "v1.0.6",
-  "releasedAt": "2026-12-06T23:15:43.068Z",
+  "versionCode": 10102,
+  "versionName": "1.0.7",
+  "tag": "v1.0.7",
+  "releasedAt": "2026-12-08T02:41:13.513Z",
   "mandatory": false,
   "changelog": [
-    "Portadas reales en todo el catálogo: Más de 17 mil enlaces Tier 1 con su portada y banner propios. Se acabaron las imágenes de relleno.",
-    "Tu cuenta de YouTube Music: El inicio de sesión ahora carga tu foto, tu nombre y tus playlists de verdad.",
-    "Letras que avanzan: Letras sincronizadas, nítidas y sin marco: la línea que suena se ilumina.",
-    "Reproductor de video nuevo: Episodios con miniaturas, ajustes con idioma del audio y opciones en un panel negro lateral.",
-    "Videos sin internet: Tus episodios descargados aparecen en Biblioteca y se reproducen sin conexión.",
-    "Animaciones y gestos: Transiciones nuevas en toda la app y desliza largo para cambiar de pestaña.",
-    "Nueva pantalla de bienvenida y nueva hoja “Tu cuenta”.",
-    "Menús de tres puntos rediseñados en música, video, manga y playlists.",
-    "La búsqueda y las fichas de episodios ya no muestran el fondo de pantalla.",
-    "Botones con esquinas suavizadas y estilo unificado.",
-    "Portadas de playlists descargadas en alta resolución.",
-    "“Continuar leyendo” de manga con proporciones correctas."
+    "La letra, a lo grande: Al abrir una canción entras directo a la letra: líneas grandes en negrita, difuminadas y con desplazamiento suave, sin recuadro. En PC la portada queda a la izquierda y la letra a la derecha; Cola y Ajustes la reemplazan cuando los abres.",
+    "Modo 16:9 rehecho: Al girar el teléfono o en un televisor, Kmaron usa el diseño de Android con riel lateral, reproductor en dos columnas y menús laterales, ahora sin tirones al rotar.",
+    "Cambia el idioma sin salir: En Ajustes del reproductor eliges Latino, Castellano o Subtitulado y el episodio sigue desde el mismo minuto.",
+    "Siguiente capítulo sin conexión: Los episodios descargados ya tienen lista de episodios y pasan solos al siguiente.",
+    "Kmaron para Windows y Linux, nuevo: La PC usa la misma app que Android: música más rápida, letras sincronizadas, video con paneles laterales y manga por géneros.",
+    "Tu cuenta, de verdad: El inicio de sesión espera a leer tu nombre y tu foto antes de cerrarse.",
+    "Televisores: menos desenfoques en vivo y filas fuera de pantalla sin pintar para moverse más fluido con el control.",
+    "PC: reproductor de video propio con pantalla completa real, episodios con portada, saltar intro y siguiente episodio automático.",
+    "PC: barra de música con volumen y posición, atajos de teclado (Espacio, Ctrl+K, Alt+1…5) y Discord en Windows y Linux.",
+    "PC: lector de manga centrado con flechas del teclado y modo pantalla completa.",
+    "Windows: nuevo instalador oscuro con la marca Kmaron; se retiraron el compresor de PDF y las vistas del bot.",
+    "PC: inicia sesión con YouTube Music y ves tu perfil, tus playlists y la sección «Para ti».",
+    "PC: imagen en imagen (PiP) y mini reproductor dentro de la app con la tecla P.",
+    "PC: las descargas de video avanzan de verdad y muestran los MB descargados; ya no se quedan en 0 %.",
+    "PC: elige la carpeta de música y descargas desde Ajustes.",
+    "PC: la actualización automática te muestra las novedades antes de instalar.",
+    "Todas: quita canciones de tus playlists y de las playlists descargadas desde el menú de la canción.",
+    "Android: la notificación de música muestra la portada, también en canciones descargadas.",
+    "Android: la hoja de tu cuenta se desplaza y se cierra deslizando hacia abajo.",
+    "Correcciones: los atajos con Ctrl ya no activan la pantalla completa ni el PiP del video y el volumen ya no se rompe con valores inválidos."
   ],
-  "changelogText": "• Portadas reales en todo el catálogo: Más de 17 mil enlaces Tier 1 con su portada y banner propios. Se acabaron las imágenes de relleno.\n• Tu cuenta de YouTube Music: El inicio de sesión ahora carga tu foto, tu nombre y tus playlists de verdad.\n• Letras que avanzan: Letras sincronizadas, nítidas y sin marco: la línea que suena se ilumina.\n• Reproductor de video nuevo: Episodios con miniaturas, ajustes con idioma del audio y opciones en un panel negro lateral.\n• Videos sin internet: Tus episodios descargados aparecen en Biblioteca y se reproducen sin conexión.\n• Animaciones y gestos: Transiciones nuevas en toda la app y desliza largo para cambiar de pestaña.\n• Nueva pantalla de bienvenida y nueva hoja “Tu cuenta”.\n• Menús de tres puntos rediseñados en música, video, manga y playlists.\n• La búsqueda y las fichas de episodios ya no muestran el fondo de pantalla.\n• Botones con esquinas suavizadas y estilo unificado.\n• Portadas de playlists descargadas en alta resolución.\n• “Continuar leyendo” de manga con proporciones correctas.",
+  "changelogText": "• La letra, a lo grande: Al abrir una canción entras directo a la letra: líneas grandes en negrita, difuminadas y con desplazamiento suave, sin recuadro. En PC la portada queda a la izquierda y la letra a la derecha; Cola y Ajustes la reemplazan cuando los abres.\n• Modo 16:9 rehecho: Al girar el teléfono o en un televisor, Kmaron usa el diseño de Android con riel lateral, reproductor en dos columnas y menús laterales, ahora sin tirones al rotar.\n• Cambia el idioma sin salir: En Ajustes del reproductor eliges Latino, Castellano o Subtitulado y el episodio sigue desde el mismo minuto.\n• Siguiente capítulo sin conexión: Los episodios descargados ya tienen lista de episodios y pasan solos al siguiente.\n• Kmaron para Windows y Linux, nuevo: La PC usa la misma app que Android: música más rápida, letras sincronizadas, video con paneles laterales y manga por géneros.\n• Tu cuenta, de verdad: El inicio de sesión espera a leer tu nombre y tu foto antes de cerrarse.\n• Televisores: menos desenfoques en vivo y filas fuera de pantalla sin pintar para moverse más fluido con el control.\n• PC: reproductor de video propio con pantalla completa real, episodios con portada, saltar intro y siguiente episodio automático.\n• PC: barra de música con volumen y posición, atajos de teclado (Espacio, Ctrl+K, Alt+1…5) y Discord en Windows y Linux.\n• PC: lector de manga centrado con flechas del teclado y modo pantalla completa.\n• Windows: nuevo instalador oscuro con la marca Kmaron; se retiraron el compresor de PDF y las vistas del bot.\n• PC: inicia sesión con YouTube Music y ves tu perfil, tus playlists y la sección «Para ti».\n• PC: imagen en imagen (PiP) y mini reproductor dentro de la app con la tecla P.\n• PC: las descargas de video avanzan de verdad y muestran los MB descargados; ya no se quedan en 0 %.\n• PC: elige la carpeta de música y descargas desde Ajustes.\n• PC: la actualización automática te muestra las novedades antes de instalar.\n• Todas: quita canciones de tus playlists y de las playlists descargadas desde el menú de la canción.\n• Android: la notificación de música muestra la portada, también en canciones descargadas.\n• Android: la hoja de tu cuenta se desplaza y se cierra deslizando hacia abajo.\n• Correcciones: los atajos con Ctrl ya no activan la pantalla completa ni el PiP del video y el volumen ya no se rompe con valores inválidos.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10101,
-    "fileName": "Kmaron-v1.0.6-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.6/Kmaron-v1.0.6-Android.apk",
-    "sha256": "6c1e214f55a91987506def42ebaf762799fbc22fc75fca9afe7932ea232b9ace",
-    "sizeBytes": 71184677,
-    "sizeHuman": "67.89 MB"
+    "versionCode": 10102,
+    "fileName": "Kmaron-v1.0.7-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Android.apk",
+    "sha256": "fadde07379fb82b62c08f4ec93d9f6aafd5882bd8f5909bbd8c5a7349564b68a",
+    "sizeBytes": 71233228,
+    "sizeHuman": "67.93 MB"
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10101,
-    "fileName": "Kmaron-v1.0.6-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.6/Kmaron-v1.0.6-TV.apk",
-    "sha256": "bed37cc1aa09280e4416e86c1652d6aae63485b3060b634629b1999afe13ba90",
-    "sizeBytes": 71184701,
-    "sizeHuman": "67.89 MB"
+    "versionCode": 10102,
+    "fileName": "Kmaron-v1.0.7-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-TV.apk",
+    "sha256": "8e96153c62a1f9edb02937caded00d0ac9ac8fc61381bb59ef483f30805a91a9",
+    "sizeBytes": 71233248,
+    "sizeHuman": "67.93 MB"
   },
   "windows": {
     "arch": "x64",
+    "versionName": "1.0.7",
     "installerExe": {
-      "fileName": "Kmaron-v1.0.5-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-Windows-setup.exe",
-      "sha256": "329f7d61927ed4855c771001f64bc4480d238f9b44eee6572ad29568b17dd8ae",
-      "sizeBytes": 151857186,
-      "sizeHuman": "144.82 MB"
+      "fileName": "Kmaron-v1.0.7-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Windows-setup.exe",
+      "sha256": "321b4477f890196323cd072fa1e005cd18b4e7c565f321698fa412487af5dccf",
+      "sizeBytes": 166385767,
+      "sizeHuman": "158.68 MB"
     },
     "installerMsi": {
-      "fileName": "Kmaron-v1.0.5-Windows.msi",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.5/Kmaron-v1.0.5-Windows.msi",
-      "sha256": "af3073530cfbdd17b6cc6e33ab5cd969335592c80b5ed9c8dda0450aba15d457",
-      "sizeBytes": 186040320,
-      "sizeHuman": "177.42 MB"
+      "fileName": "Kmaron-v1.0.7-Windows.msi",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Windows.msi",
+      "sha256": "e9b20dc8a6ef0f4d1d0b4227740bb1c011f8674c52ce74c1b8e4b936d6b2cb94",
+      "sizeBytes": 200290304,
+      "sizeHuman": "191.01 MB"
+    }
+  },
+  "linux": {
+    "arch": "x86_64",
+    "versionName": "1.0.7",
+    "deb": {
+      "fileName": "Kmaron-v1.0.7-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Linux-amd64.deb",
+      "sha256": "28166635c280f850db62014f1b2955ac38af9699a6a7fcb4ed3aeec3b6332357",
+      "sizeBytes": 64913472,
+      "sizeHuman": "61.91 MB"
+    },
+    "appImage": {
+      "fileName": "Kmaron-v1.0.7-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Linux-x86_64.AppImage",
+      "sha256": "5a5f4658e19ec32ff258803ff10d948a8a88f49331138a7aa642a37bb08ae769",
+      "sizeBytes": 163230912,
+      "sizeHuman": "155.67 MB"
     }
   }
 }

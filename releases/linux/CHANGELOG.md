@@ -1,5 +1,24 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.0.9 (2026-12-10) — Radio inteligente, motor más rápido y vistas renovadas
+
+- **Paquete .deb:** [`Kmaron-v1.0.9-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-Linux-amd64.deb) (61.98 MB)
+- **SHA-256:** `4169f66742e32275488bceb0e05825470e8d748673e42263c0b91e80c123707c`
+- **AppImage:** [`Kmaron-v1.0.9-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-Linux-x86_64.AppImage) (155.74 MB)
+- **SHA-256:** `e9ff67f538cc5fa9987ee47c233d3b5356137fe142a905e73d39b4b9eeb5d977`
+
+### Novedades
+- Radio que sí se parece: La radio continua usa la radio real de YouTube Music (también en Android) y sigue la misma estación. Tus «Me gusta» ya no se cuelan como si fueran canciones parecidas, y se filtran recopilaciones y mixes de horas.
+- Motor de música más rápido: Kmaron reutiliza las conexiones, guarda los enlaces de audio mientras sigan vigentes y descarga por bloques. En Android ya no arranca un proceso extra al abrir la app: menos batería y memoria.
+- Sin depender de yt-dlp: En Windows y Linux el motor propio busca, reproduce y descarga. yt-dlp queda solo de respaldo: si no se instala en una PC nueva, la app sigue funcionando.
+- Perfil sin parpadeo en PC: Actualizar o reparar tu cuenta de YouTube Music ya no abre y cierra una ventana: solo aparece si Google te pide iniciar sesión.
+- Vistas como en las capturas: En el teléfono los álbumes y playlists tienen portada cuadrada, colores de la portada y botones en una fila. La cola ya no tiene recuadros: filas limpias como en Windows.
+- Álbumes y playlists nuevos: En PC, Linux y el modo 16:9 de Android las playlists y álbumes tienen portada grande, colores de la portada, botón de reproducir verde y una tabla ordenada con título, álbum y fecha.
+- Modo TV como en Windows: Android TV y el modo 16:9 ahora se ven como la versión de Windows: menú lateral, reproductor a dos columnas y cola al lado.
+- Cola y ventana pequeña: La lista en cola es más limpia y la ventana comprimida ya no rompe los tamaños del reproductor ni de la barra inferior.
+- Mi cuenta sin temblores: El panel de Mi cuenta ya no vibra ni se queda negro.
+- Descargas sin duplicados: Descargar o quitar descargas en Android ya no duplica canciones, y la animación del audio en la portada ya no sale doble.
+
 ## v1.0.7 (2026-12-08) — Kmaron en pantalla grande y en tu PC
 
 - **Paquete .deb:** [`Kmaron-v1.0.7-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.7/Kmaron-v1.0.7-Linux-amd64.deb) (61.91 MB)

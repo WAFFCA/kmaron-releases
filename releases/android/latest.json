@@ -1,22 +1,27 @@
 {
   "platform": "android",
-  "versionCode": 10103,
-  "versionName": "1.0.8",
-  "tag": "v1.0.8",
-  "releasedAt": "2026-12-08T04:09:00.813Z",
+  "versionCode": 10105,
+  "versionName": "1.0.9",
+  "tag": "v1.0.9",
+  "releasedAt": "2026-12-10T22:54:00.322Z",
   "mandatory": false,
   "changelog": [
-    "Tus playlists y Me gusta vuelven: Si tu cuenta de YouTube Music mostraba tu foto pero 0 playlists y 0 Me gusta, toca tu foto y luego «Cambiar o reconectar cuenta»: Kmaron repara la sesión solo, sin pedirte la contraseña. Cerrar sesión ya no deja la cuenta a medias.",
-    "Primero la portada: Al abrir una canción en el teléfono ves primero la portada. La letra sigue a un toque, en el botón «Letra».",
-    "Portadas nítidas: Las portadas y tu foto de perfil se cargan en alta resolución: ya no se ven borrosas en pantallas grandes.",
-    "Sin parpadeos en PC: Conectar YouTube Music en Windows ya no hace parpadear la ventana, y el botón «Letra» del reproductor no da destellos.",
-    "Kmaron web: En Ajustes → Acerca de aparece Kmaron web. Todavía no está en línea: pronto podrás crear tu cuenta, obtener Premium y descargar la app desde ahí."
+    "Radio que sí se parece: La radio continua usa la radio real de YouTube Music (también en Android) y sigue la misma estación. Tus «Me gusta» ya no se cuelan como si fueran canciones parecidas, y se filtran recopilaciones y mixes de horas.",
+    "Motor de música más rápido: Kmaron reutiliza las conexiones, guarda los enlaces de audio mientras sigan vigentes y descarga por bloques. En Android ya no arranca un proceso extra al abrir la app: menos batería y memoria.",
+    "Sin depender de yt-dlp: En Windows y Linux el motor propio busca, reproduce y descarga. yt-dlp queda solo de respaldo: si no se instala en una PC nueva, la app sigue funcionando.",
+    "Perfil sin parpadeo en PC: Actualizar o reparar tu cuenta de YouTube Music ya no abre y cierra una ventana: solo aparece si Google te pide iniciar sesión.",
+    "Vistas como en las capturas: En el teléfono los álbumes y playlists tienen portada cuadrada, colores de la portada y botones en una fila. La cola ya no tiene recuadros: filas limpias como en Windows.",
+    "Álbumes y playlists nuevos: En PC, Linux y el modo 16:9 de Android las playlists y álbumes tienen portada grande, colores de la portada, botón de reproducir verde y una tabla ordenada con título, álbum y fecha.",
+    "Modo TV como en Windows: Android TV y el modo 16:9 ahora se ven como la versión de Windows: menú lateral, reproductor a dos columnas y cola al lado.",
+    "Cola y ventana pequeña: La lista en cola es más limpia y la ventana comprimida ya no rompe los tamaños del reproductor ni de la barra inferior.",
+    "Mi cuenta sin temblores: El panel de Mi cuenta ya no vibra ni se queda negro.",
+    "Descargas sin duplicados: Descargar o quitar descargas en Android ya no duplica canciones, y la animación del audio en la portada ya no sale doble."
   ],
   "packageId": "com.kmaronbot.cinema",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.0.8-Android.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.8/Kmaron-v1.0.8-Android.apk",
-  "sha256": "fa995401964c099dcbb071a0989a4ad5e10c920afcf97bd630ab78e993ec8c79",
-  "sizeBytes": 71279156,
-  "sizeHuman": "67.98 MB"
+  "fileName": "Kmaron-v1.0.9-Android.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-Android.apk",
+  "sha256": "21037dd52793b5343d70d3b39ee9356cf4815135acb943a6a25bd20f629c6091",
+  "sizeBytes": 71294908,
+  "sizeHuman": "67.99 MB"
 }

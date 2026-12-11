@@ -1,5 +1,20 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.0 (2026-12-11) — Inicio como YouTube Music, red sin cortes y fondos en PC
+
+- **Paquete .deb:** [`Kmaron-v1.1.0-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Linux-amd64.deb) (61.98 MB)
+- **SHA-256:** `a17b19a27d8695f9110f1c6cbc477b6d302d115de8b2f155035da5773ab3088f`
+- **AppImage:** [`Kmaron-v1.1.0-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Linux-x86_64.AppImage) (155.75 MB)
+- **SHA-256:** `34f0bbd361494456a97c58fb62e0dbaff69ec141b5b7ff44d9b7151a6a28c36d`
+
+### Novedades
+- «Para ti» completo: Ahora ves todas las secciones de tu inicio de YouTube Music (antes solo 5), y las que YouTube Music carga al bajar. Los artistas salen en círculo y «Selección rápida» aparece en filas, como en la app oficial.
+- Edita tu inicio: Al final de «Para ti» toca «Editar inicio» para subir, bajar u ocultar secciones. Kmaron recuerda tu orden.
+- Cambiar de datos a wifi ya no corta la música: Al pasar de datos a wifi (o al revés) Kmaron renueva el audio solo y sigue en el mismo segundo. Si te quedas sin internet, la canción se reanuda cuando vuelve la conexión. En Android, Windows y Linux.
+- Fondos de pantalla en Windows y Linux: En Ajustes, «Fondo de Kmaron» ahora funciona: abre la galería 4K, elige tu propia foto, GIF o video desde la PC, o quítalo.
+- TV y pantallas grandes en proporción: El reproductor y el catálogo crecen con la pantalla: en televisores 1080p ya no se ve diminuto y en 720p la portada no se aplasta. El aviso y «Continuar en YouTube Music» ya no se enciman.
+- Barra lateral plegada sin cortes: En Windows, con la barra izquierda comprimida o la ventana pequeña, ya no aparece la franja oscura que cortaba los colores y el fondo.
+
 ## v1.0.9 (2026-12-10) — Radio inteligente, motor más rápido y vistas renovadas
 
 - **Paquete .deb:** [`Kmaron-v1.0.9-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-Linux-amd64.deb) (61.98 MB)

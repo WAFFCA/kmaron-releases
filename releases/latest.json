@@ -1,77 +1,73 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10105,
-  "versionName": "1.0.9",
-  "tag": "v1.0.9",
-  "releasedAt": "2026-12-10T22:54:00.322Z",
+  "versionCode": 10106,
+  "versionName": "1.1.0",
+  "tag": "v1.1.0",
+  "releasedAt": "2026-12-11T16:04:48.924Z",
   "mandatory": false,
   "changelog": [
-    "Radio que sí se parece: La radio continua usa la radio real de YouTube Music (también en Android) y sigue la misma estación. Tus «Me gusta» ya no se cuelan como si fueran canciones parecidas, y se filtran recopilaciones y mixes de horas.",
-    "Motor de música más rápido: Kmaron reutiliza las conexiones, guarda los enlaces de audio mientras sigan vigentes y descarga por bloques. En Android ya no arranca un proceso extra al abrir la app: menos batería y memoria.",
-    "Sin depender de yt-dlp: En Windows y Linux el motor propio busca, reproduce y descarga. yt-dlp queda solo de respaldo: si no se instala en una PC nueva, la app sigue funcionando.",
-    "Perfil sin parpadeo en PC: Actualizar o reparar tu cuenta de YouTube Music ya no abre y cierra una ventana: solo aparece si Google te pide iniciar sesión.",
-    "Vistas como en las capturas: En el teléfono los álbumes y playlists tienen portada cuadrada, colores de la portada y botones en una fila. La cola ya no tiene recuadros: filas limpias como en Windows.",
-    "Álbumes y playlists nuevos: En PC, Linux y el modo 16:9 de Android las playlists y álbumes tienen portada grande, colores de la portada, botón de reproducir verde y una tabla ordenada con título, álbum y fecha.",
-    "Modo TV como en Windows: Android TV y el modo 16:9 ahora se ven como la versión de Windows: menú lateral, reproductor a dos columnas y cola al lado.",
-    "Cola y ventana pequeña: La lista en cola es más limpia y la ventana comprimida ya no rompe los tamaños del reproductor ni de la barra inferior.",
-    "Mi cuenta sin temblores: El panel de Mi cuenta ya no vibra ni se queda negro.",
-    "Descargas sin duplicados: Descargar o quitar descargas en Android ya no duplica canciones, y la animación del audio en la portada ya no sale doble."
+    "«Para ti» completo: Ahora ves todas las secciones de tu inicio de YouTube Music (antes solo 5), y las que YouTube Music carga al bajar. Los artistas salen en círculo y «Selección rápida» aparece en filas, como en la app oficial.",
+    "Edita tu inicio: Al final de «Para ti» toca «Editar inicio» para subir, bajar u ocultar secciones. Kmaron recuerda tu orden.",
+    "Cambiar de datos a wifi ya no corta la música: Al pasar de datos a wifi (o al revés) Kmaron renueva el audio solo y sigue en el mismo segundo. Si te quedas sin internet, la canción se reanuda cuando vuelve la conexión. En Android, Windows y Linux.",
+    "Fondos de pantalla en Windows y Linux: En Ajustes, «Fondo de Kmaron» ahora funciona: abre la galería 4K, elige tu propia foto, GIF o video desde la PC, o quítalo.",
+    "TV y pantallas grandes en proporción: El reproductor y el catálogo crecen con la pantalla: en televisores 1080p ya no se ve diminuto y en 720p la portada no se aplasta. El aviso y «Continuar en YouTube Music» ya no se enciman.",
+    "Barra lateral plegada sin cortes: En Windows, con la barra izquierda comprimida o la ventana pequeña, ya no aparece la franja oscura que cortaba los colores y el fondo."
   ],
-  "changelogText": "• Radio que sí se parece: La radio continua usa la radio real de YouTube Music (también en Android) y sigue la misma estación. Tus «Me gusta» ya no se cuelan como si fueran canciones parecidas, y se filtran recopilaciones y mixes de horas.\n• Motor de música más rápido: Kmaron reutiliza las conexiones, guarda los enlaces de audio mientras sigan vigentes y descarga por bloques. En Android ya no arranca un proceso extra al abrir la app: menos batería y memoria.\n• Sin depender de yt-dlp: En Windows y Linux el motor propio busca, reproduce y descarga. yt-dlp queda solo de respaldo: si no se instala en una PC nueva, la app sigue funcionando.\n• Perfil sin parpadeo en PC: Actualizar o reparar tu cuenta de YouTube Music ya no abre y cierra una ventana: solo aparece si Google te pide iniciar sesión.\n• Vistas como en las capturas: En el teléfono los álbumes y playlists tienen portada cuadrada, colores de la portada y botones en una fila. La cola ya no tiene recuadros: filas limpias como en Windows.\n• Álbumes y playlists nuevos: En PC, Linux y el modo 16:9 de Android las playlists y álbumes tienen portada grande, colores de la portada, botón de reproducir verde y una tabla ordenada con título, álbum y fecha.\n• Modo TV como en Windows: Android TV y el modo 16:9 ahora se ven como la versión de Windows: menú lateral, reproductor a dos columnas y cola al lado.\n• Cola y ventana pequeña: La lista en cola es más limpia y la ventana comprimida ya no rompe los tamaños del reproductor ni de la barra inferior.\n• Mi cuenta sin temblores: El panel de Mi cuenta ya no vibra ni se queda negro.\n• Descargas sin duplicados: Descargar o quitar descargas en Android ya no duplica canciones, y la animación del audio en la portada ya no sale doble.",
+  "changelogText": "• «Para ti» completo: Ahora ves todas las secciones de tu inicio de YouTube Music (antes solo 5), y las que YouTube Music carga al bajar. Los artistas salen en círculo y «Selección rápida» aparece en filas, como en la app oficial.\n• Edita tu inicio: Al final de «Para ti» toca «Editar inicio» para subir, bajar u ocultar secciones. Kmaron recuerda tu orden.\n• Cambiar de datos a wifi ya no corta la música: Al pasar de datos a wifi (o al revés) Kmaron renueva el audio solo y sigue en el mismo segundo. Si te quedas sin internet, la canción se reanuda cuando vuelve la conexión. En Android, Windows y Linux.\n• Fondos de pantalla en Windows y Linux: En Ajustes, «Fondo de Kmaron» ahora funciona: abre la galería 4K, elige tu propia foto, GIF o video desde la PC, o quítalo.\n• TV y pantallas grandes en proporción: El reproductor y el catálogo crecen con la pantalla: en televisores 1080p ya no se ve diminuto y en 720p la portada no se aplasta. El aviso y «Continuar en YouTube Music» ya no se enciman.\n• Barra lateral plegada sin cortes: En Windows, con la barra izquierda comprimida o la ventana pequeña, ya no aparece la franja oscura que cortaba los colores y el fondo.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10105,
-    "fileName": "Kmaron-v1.0.9-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-Android.apk",
-    "sha256": "21037dd52793b5343d70d3b39ee9356cf4815135acb943a6a25bd20f629c6091",
-    "sizeBytes": 71294908,
-    "sizeHuman": "67.99 MB"
+    "versionCode": 10106,
+    "fileName": "Kmaron-v1.1.0-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Android.apk",
+    "sha256": "e43af99379cc25b401e8f0e4bb97a8f70e22c1e2ff504261a072cfa4165c258f",
+    "sizeBytes": 71302988,
+    "sizeHuman": "68.00 MB"
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10105,
-    "fileName": "Kmaron-v1.0.9-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-TV.apk",
-    "sha256": "9ac6b0122b79cd2a2f35639cb4c02c75b89055b602cb0478424ca3c0b512bae7",
-    "sizeBytes": 71294956,
-    "sizeHuman": "67.99 MB"
+    "versionCode": 10106,
+    "fileName": "Kmaron-v1.1.0-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-TV.apk",
+    "sha256": "c79664225e2b711688f69775ca7912775746e341ed43bc3fefd1d82d32be7a2c",
+    "sizeBytes": 71303028,
+    "sizeHuman": "68.00 MB"
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.0.9",
+    "versionName": "1.1.0",
     "installerExe": {
-      "fileName": "Kmaron-v1.0.9-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-Windows-setup.exe",
-      "sha256": "c965d831f01db95bc6c00194aff0eff8c62ef2583f6dba7db6eeada9e4b68372",
-      "sizeBytes": 166279063,
-      "sizeHuman": "158.58 MB"
+      "fileName": "Kmaron-v1.1.0-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Windows-setup.exe",
+      "sha256": "9f79c295ac6a2d8937f1eef0e74795b0517ee05a7bf5bff9dbee6eabbf2a554e",
+      "sizeBytes": 166314765,
+      "sizeHuman": "158.61 MB"
     },
     "installerMsi": {
-      "fileName": "Kmaron-v1.0.9-Windows.msi",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-Windows.msi",
-      "sha256": "e74a52c4311dd501c14b8fe5b984ac78eb2ddf8462ce5abdbb98dac603fa2ceb",
-      "sizeBytes": 200364032,
-      "sizeHuman": "191.08 MB"
+      "fileName": "Kmaron-v1.1.0-Windows.msi",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Windows.msi",
+      "sha256": "9eb56fa6beb3b40eb6e748a7658a6b96a2ad05bf1eab2de14fb6c39e62ee7b79",
+      "sizeBytes": 200368128,
+      "sizeHuman": "191.09 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.0.9",
+    "versionName": "1.1.0",
     "deb": {
-      "fileName": "Kmaron-v1.0.9-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-Linux-amd64.deb",
-      "sha256": "4169f66742e32275488bceb0e05825470e8d748673e42263c0b91e80c123707c",
-      "sizeBytes": 64989464,
+      "fileName": "Kmaron-v1.1.0-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Linux-amd64.deb",
+      "sha256": "a17b19a27d8695f9110f1c6cbc477b6d302d115de8b2f155035da5773ab3088f",
+      "sizeBytes": 64995828,
       "sizeHuman": "61.98 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.0.9-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.0.9/Kmaron-v1.0.9-Linux-x86_64.AppImage",
-      "sha256": "e9ff67f538cc5fa9987ee47c233d3b5356137fe142a905e73d39b4b9eeb5d977",
-      "sizeBytes": 163304640,
-      "sizeHuman": "155.74 MB"
+      "fileName": "Kmaron-v1.1.0-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Linux-x86_64.AppImage",
+      "sha256": "34f0bbd361494456a97c58fb62e0dbaff69ec141b5b7ff44d9b7151a6a28c36d",
+      "sizeBytes": 163312832,
+      "sizeHuman": "155.75 MB"
     }
   }
 }

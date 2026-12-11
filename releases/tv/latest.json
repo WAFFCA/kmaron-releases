@@ -1,23 +1,25 @@
 {
   "platform": "tv",
-  "versionCode": 10106,
-  "versionName": "1.1.0",
-  "tag": "v1.1.0",
-  "releasedAt": "2026-12-11T16:04:48.924Z",
-  "mandatory": false,
+  "versionCode": 10107,
+  "versionName": "1.1.1",
+  "tag": "v1.1.1",
+  "releasedAt": "2026-12-11T19:27:37.831Z",
+  "mandatory": true,
   "changelog": [
-    "«Para ti» completo: Ahora ves todas las secciones de tu inicio de YouTube Music (antes solo 5), y las que YouTube Music carga al bajar. Los artistas salen en círculo y «Selección rápida» aparece en filas, como en la app oficial.",
-    "Edita tu inicio: Al final de «Para ti» toca «Editar inicio» para subir, bajar u ocultar secciones. Kmaron recuerda tu orden.",
-    "Cambiar de datos a wifi ya no corta la música: Al pasar de datos a wifi (o al revés) Kmaron renueva el audio solo y sigue en el mismo segundo. Si te quedas sin internet, la canción se reanuda cuando vuelve la conexión. En Android, Windows y Linux.",
-    "Fondos de pantalla en Windows y Linux: En Ajustes, «Fondo de Kmaron» ahora funciona: abre la galería 4K, elige tu propia foto, GIF o video desde la PC, o quítalo.",
-    "TV y pantallas grandes en proporción: El reproductor y el catálogo crecen con la pantalla: en televisores 1080p ya no se ve diminuto y en 720p la portada no se aplasta. El aviso y «Continuar en YouTube Music» ya no se enciman.",
-    "Barra lateral plegada sin cortes: En Windows, con la barra izquierda comprimida o la ventana pequeña, ya no aparece la franja oscura que cortaba los colores y el fondo."
+    "Kmaron se actualiza solo: Las nuevas versiones son obligatorias y se instalan casi sin preguntar: en Android las mejoras de la interfaz se descargan solas y en Android 12 o más nuevo el APK se instala sin el cuadro de confirmación (después de esta). En Windows el instalador corre en silencio y Kmaron se vuelve a abrir. Kmaron revisa al abrir, al volver y cada 3 horas.",
+    "Música más fluida en Android: Las canciones sin portada ya no traban la lista ni el reproductor: usan una imagen fija en lugar del camarón animado.",
+    "Cinemaron sin lag al entrar: Los pósters ya no usan desenfoque ni animaciones infinitas en el teléfono y la TV, «Para ti» no se vuelve a dibujar si no cambió y las filas que no ves no se dibujan hasta que bajas.",
+    "Episodios y capítulos rediseñados: Cada episodio o capítulo es una tarjeta con el número, el título completo y la descarga dentro. «Reproducir» o «Leer» va a lo ancho, con dos botones iguales debajo, y todo responde al tocarlo.",
+    "PC: fondos, pantalla completa y cola: «Fondos de pantalla» aparece primero en Ajustes › Apariencia con la galería a la vista. La pantalla completa ahora tapa la barra de tareas. La cola y los botones del reproductor de video están pulidos, y el menú lateral ya responde con una ficha abierta.",
+    "PC: inicio de música como en el teléfono: «Selección rápida» en filas y los subtítulos de cada sección también en Windows y Linux. La foto de perfil y la lupa se mueven juntas al cambiar el tamaño de la ventana."
   ],
   "packageId": "com.kmaronbot.cinema.tv",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.0-TV.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-TV.apk",
-  "sha256": "c79664225e2b711688f69775ca7912775746e341ed43bc3fefd1d82d32be7a2c",
-  "sizeBytes": 71303028,
-  "sizeHuman": "68.00 MB"
+  "fileName": "Kmaron-v1.1.1-TV.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-TV.apk",
+  "sha256": "95f4a441d8c19349428e346d2640c918c2c6b66f7f3daf90ec9e8c4a0beba95c",
+  "sizeBytes": 71313359,
+  "sizeHuman": "68.01 MB",
+  "nativeHash": "2948e0713de8325f025df62869fd533e99c1273f5df894c7e2aa3a32faa28e5a",
+  "minVersionCode": 10107
 }

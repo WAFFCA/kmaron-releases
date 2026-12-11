@@ -1,5 +1,18 @@
 # Kmaron Android — Historial de versiones
 
+## v1.1.1 (2026-12-11) — Actualizaciones automáticas, más fluidez y mejor detalle de video y manga
+
+- **APK:** [`Kmaron-v1.1.1-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Android.apk) (68.01 MB)
+- **SHA-256:** `61275b6d46185ee9fb7160bfb0512e56a6b01199c5b5d139fe40635ae5326a35`
+
+### Novedades
+- Kmaron se actualiza solo: Las nuevas versiones son obligatorias y se instalan casi sin preguntar: en Android las mejoras de la interfaz se descargan solas y en Android 12 o más nuevo el APK se instala sin el cuadro de confirmación (después de esta). En Windows el instalador corre en silencio y Kmaron se vuelve a abrir. Kmaron revisa al abrir, al volver y cada 3 horas.
+- Música más fluida en Android: Las canciones sin portada ya no traban la lista ni el reproductor: usan una imagen fija en lugar del camarón animado.
+- Cinemaron sin lag al entrar: Los pósters ya no usan desenfoque ni animaciones infinitas en el teléfono y la TV, «Para ti» no se vuelve a dibujar si no cambió y las filas que no ves no se dibujan hasta que bajas.
+- Episodios y capítulos rediseñados: Cada episodio o capítulo es una tarjeta con el número, el título completo y la descarga dentro. «Reproducir» o «Leer» va a lo ancho, con dos botones iguales debajo, y todo responde al tocarlo.
+- PC: fondos, pantalla completa y cola: «Fondos de pantalla» aparece primero en Ajustes › Apariencia con la galería a la vista. La pantalla completa ahora tapa la barra de tareas. La cola y los botones del reproductor de video están pulidos, y el menú lateral ya responde con una ficha abierta.
+- PC: inicio de música como en el teléfono: «Selección rápida» en filas y los subtítulos de cada sección también en Windows y Linux. La foto de perfil y la lupa se mueven juntas al cambiar el tamaño de la ventana.
+
 ## v1.1.0 (2026-12-11) — Inicio como YouTube Music, red sin cortes y fondos en PC
 
 - **APK:** [`Kmaron-v1.1.0-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Android.apk) (68.00 MB)

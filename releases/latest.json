@@ -1,73 +1,77 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10106,
-  "versionName": "1.1.0",
-  "tag": "v1.1.0",
-  "releasedAt": "2026-12-11T16:04:48.924Z",
-  "mandatory": false,
+  "versionCode": 10107,
+  "versionName": "1.1.1",
+  "tag": "v1.1.1",
+  "releasedAt": "2026-12-11T19:27:37.831Z",
+  "mandatory": true,
   "changelog": [
-    "«Para ti» completo: Ahora ves todas las secciones de tu inicio de YouTube Music (antes solo 5), y las que YouTube Music carga al bajar. Los artistas salen en círculo y «Selección rápida» aparece en filas, como en la app oficial.",
-    "Edita tu inicio: Al final de «Para ti» toca «Editar inicio» para subir, bajar u ocultar secciones. Kmaron recuerda tu orden.",
-    "Cambiar de datos a wifi ya no corta la música: Al pasar de datos a wifi (o al revés) Kmaron renueva el audio solo y sigue en el mismo segundo. Si te quedas sin internet, la canción se reanuda cuando vuelve la conexión. En Android, Windows y Linux.",
-    "Fondos de pantalla en Windows y Linux: En Ajustes, «Fondo de Kmaron» ahora funciona: abre la galería 4K, elige tu propia foto, GIF o video desde la PC, o quítalo.",
-    "TV y pantallas grandes en proporción: El reproductor y el catálogo crecen con la pantalla: en televisores 1080p ya no se ve diminuto y en 720p la portada no se aplasta. El aviso y «Continuar en YouTube Music» ya no se enciman.",
-    "Barra lateral plegada sin cortes: En Windows, con la barra izquierda comprimida o la ventana pequeña, ya no aparece la franja oscura que cortaba los colores y el fondo."
+    "Kmaron se actualiza solo: Las nuevas versiones son obligatorias y se instalan casi sin preguntar: en Android las mejoras de la interfaz se descargan solas y en Android 12 o más nuevo el APK se instala sin el cuadro de confirmación (después de esta). En Windows el instalador corre en silencio y Kmaron se vuelve a abrir. Kmaron revisa al abrir, al volver y cada 3 horas.",
+    "Música más fluida en Android: Las canciones sin portada ya no traban la lista ni el reproductor: usan una imagen fija en lugar del camarón animado.",
+    "Cinemaron sin lag al entrar: Los pósters ya no usan desenfoque ni animaciones infinitas en el teléfono y la TV, «Para ti» no se vuelve a dibujar si no cambió y las filas que no ves no se dibujan hasta que bajas.",
+    "Episodios y capítulos rediseñados: Cada episodio o capítulo es una tarjeta con el número, el título completo y la descarga dentro. «Reproducir» o «Leer» va a lo ancho, con dos botones iguales debajo, y todo responde al tocarlo.",
+    "PC: fondos, pantalla completa y cola: «Fondos de pantalla» aparece primero en Ajustes › Apariencia con la galería a la vista. La pantalla completa ahora tapa la barra de tareas. La cola y los botones del reproductor de video están pulidos, y el menú lateral ya responde con una ficha abierta.",
+    "PC: inicio de música como en el teléfono: «Selección rápida» en filas y los subtítulos de cada sección también en Windows y Linux. La foto de perfil y la lupa se mueven juntas al cambiar el tamaño de la ventana."
   ],
-  "changelogText": "• «Para ti» completo: Ahora ves todas las secciones de tu inicio de YouTube Music (antes solo 5), y las que YouTube Music carga al bajar. Los artistas salen en círculo y «Selección rápida» aparece en filas, como en la app oficial.\n• Edita tu inicio: Al final de «Para ti» toca «Editar inicio» para subir, bajar u ocultar secciones. Kmaron recuerda tu orden.\n• Cambiar de datos a wifi ya no corta la música: Al pasar de datos a wifi (o al revés) Kmaron renueva el audio solo y sigue en el mismo segundo. Si te quedas sin internet, la canción se reanuda cuando vuelve la conexión. En Android, Windows y Linux.\n• Fondos de pantalla en Windows y Linux: En Ajustes, «Fondo de Kmaron» ahora funciona: abre la galería 4K, elige tu propia foto, GIF o video desde la PC, o quítalo.\n• TV y pantallas grandes en proporción: El reproductor y el catálogo crecen con la pantalla: en televisores 1080p ya no se ve diminuto y en 720p la portada no se aplasta. El aviso y «Continuar en YouTube Music» ya no se enciman.\n• Barra lateral plegada sin cortes: En Windows, con la barra izquierda comprimida o la ventana pequeña, ya no aparece la franja oscura que cortaba los colores y el fondo.",
+  "changelogText": "• Kmaron se actualiza solo: Las nuevas versiones son obligatorias y se instalan casi sin preguntar: en Android las mejoras de la interfaz se descargan solas y en Android 12 o más nuevo el APK se instala sin el cuadro de confirmación (después de esta). En Windows el instalador corre en silencio y Kmaron se vuelve a abrir. Kmaron revisa al abrir, al volver y cada 3 horas.\n• Música más fluida en Android: Las canciones sin portada ya no traban la lista ni el reproductor: usan una imagen fija en lugar del camarón animado.\n• Cinemaron sin lag al entrar: Los pósters ya no usan desenfoque ni animaciones infinitas en el teléfono y la TV, «Para ti» no se vuelve a dibujar si no cambió y las filas que no ves no se dibujan hasta que bajas.\n• Episodios y capítulos rediseñados: Cada episodio o capítulo es una tarjeta con el número, el título completo y la descarga dentro. «Reproducir» o «Leer» va a lo ancho, con dos botones iguales debajo, y todo responde al tocarlo.\n• PC: fondos, pantalla completa y cola: «Fondos de pantalla» aparece primero en Ajustes › Apariencia con la galería a la vista. La pantalla completa ahora tapa la barra de tareas. La cola y los botones del reproductor de video están pulidos, y el menú lateral ya responde con una ficha abierta.\n• PC: inicio de música como en el teléfono: «Selección rápida» en filas y los subtítulos de cada sección también en Windows y Linux. La foto de perfil y la lupa se mueven juntas al cambiar el tamaño de la ventana.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10106,
-    "fileName": "Kmaron-v1.1.0-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Android.apk",
-    "sha256": "e43af99379cc25b401e8f0e4bb97a8f70e22c1e2ff504261a072cfa4165c258f",
-    "sizeBytes": 71302988,
-    "sizeHuman": "68.00 MB"
+    "versionCode": 10107,
+    "fileName": "Kmaron-v1.1.1-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Android.apk",
+    "sha256": "61275b6d46185ee9fb7160bfb0512e56a6b01199c5b5d139fe40635ae5326a35",
+    "sizeBytes": 71313339,
+    "sizeHuman": "68.01 MB",
+    "nativeHash": "2948e0713de8325f025df62869fd533e99c1273f5df894c7e2aa3a32faa28e5a",
+    "minVersionCode": 10107
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10106,
-    "fileName": "Kmaron-v1.1.0-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-TV.apk",
-    "sha256": "c79664225e2b711688f69775ca7912775746e341ed43bc3fefd1d82d32be7a2c",
-    "sizeBytes": 71303028,
-    "sizeHuman": "68.00 MB"
+    "versionCode": 10107,
+    "fileName": "Kmaron-v1.1.1-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-TV.apk",
+    "sha256": "95f4a441d8c19349428e346d2640c918c2c6b66f7f3daf90ec9e8c4a0beba95c",
+    "sizeBytes": 71313359,
+    "sizeHuman": "68.01 MB",
+    "nativeHash": "2948e0713de8325f025df62869fd533e99c1273f5df894c7e2aa3a32faa28e5a",
+    "minVersionCode": 10107
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.0",
+    "versionName": "1.1.1",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.0-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Windows-setup.exe",
-      "sha256": "9f79c295ac6a2d8937f1eef0e74795b0517ee05a7bf5bff9dbee6eabbf2a554e",
-      "sizeBytes": 166314765,
-      "sizeHuman": "158.61 MB"
+      "fileName": "Kmaron-v1.1.1-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Windows-setup.exe",
+      "sha256": "2bd08852fc46aa6d6593d77eefb9ad7d915dee0c6cf73ace7e6a16e0ce33667a",
+      "sizeBytes": 166460334,
+      "sizeHuman": "158.75 MB"
     },
     "installerMsi": {
-      "fileName": "Kmaron-v1.1.0-Windows.msi",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Windows.msi",
-      "sha256": "9eb56fa6beb3b40eb6e748a7658a6b96a2ad05bf1eab2de14fb6c39e62ee7b79",
-      "sizeBytes": 200368128,
-      "sizeHuman": "191.09 MB"
+      "fileName": "Kmaron-v1.1.1-Windows.msi",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Windows.msi",
+      "sha256": "e35b6a858098f3305a739366a0608e2c6f6aa4f6278c37405a73be3f4e728a8b",
+      "sizeBytes": 200384512,
+      "sizeHuman": "191.10 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.0",
+    "versionName": "1.1.1",
     "deb": {
-      "fileName": "Kmaron-v1.1.0-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Linux-amd64.deb",
-      "sha256": "a17b19a27d8695f9110f1c6cbc477b6d302d115de8b2f155035da5773ab3088f",
-      "sizeBytes": 64995828,
-      "sizeHuman": "61.98 MB"
+      "fileName": "Kmaron-v1.1.1-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Linux-amd64.deb",
+      "sha256": "66af4bdcb663505f047d46d8659b1222b27f689a700b8d0de40d0effdfb21928",
+      "sizeBytes": 65030308,
+      "sizeHuman": "62.02 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.0-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.0/Kmaron-v1.1.0-Linux-x86_64.AppImage",
-      "sha256": "34f0bbd361494456a97c58fb62e0dbaff69ec141b5b7ff44d9b7151a6a28c36d",
-      "sizeBytes": 163312832,
-      "sizeHuman": "155.75 MB"
+      "fileName": "Kmaron-v1.1.1-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Linux-x86_64.AppImage",
+      "sha256": "a306b7fa5f553598b6d5452063b158a78679028b036d7731e79c44062a423889",
+      "sizeBytes": 163357888,
+      "sizeHuman": "155.79 MB"
     }
   }
 }

@@ -1,76 +1,70 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10107,
-  "versionName": "1.1.1",
-  "tag": "v1.1.1",
-  "releasedAt": "2026-12-11T19:27:37.831Z",
+  "versionCode": 10108,
+  "versionName": "1.1.2",
+  "tag": "v1.1.2",
+  "releasedAt": "2026-12-12T21:56:09.732Z",
   "mandatory": true,
   "changelog": [
-    "Kmaron se actualiza solo: Las nuevas versiones son obligatorias y se instalan casi sin preguntar: en Android las mejoras de la interfaz se descargan solas y en Android 12 o más nuevo el APK se instala sin el cuadro de confirmación (después de esta). En Windows el instalador corre en silencio y Kmaron se vuelve a abrir. Kmaron revisa al abrir, al volver y cada 3 horas.",
-    "Música más fluida en Android: Las canciones sin portada ya no traban la lista ni el reproductor: usan una imagen fija en lugar del camarón animado.",
-    "Cinemaron sin lag al entrar: Los pósters ya no usan desenfoque ni animaciones infinitas en el teléfono y la TV, «Para ti» no se vuelve a dibujar si no cambió y las filas que no ves no se dibujan hasta que bajas.",
-    "Episodios y capítulos rediseñados: Cada episodio o capítulo es una tarjeta con el número, el título completo y la descarga dentro. «Reproducir» o «Leer» va a lo ancho, con dos botones iguales debajo, y todo responde al tocarlo.",
-    "PC: fondos, pantalla completa y cola: «Fondos de pantalla» aparece primero en Ajustes › Apariencia con la galería a la vista. La pantalla completa ahora tapa la barra de tareas. La cola y los botones del reproductor de video están pulidos, y el menú lateral ya responde con una ficha abierta.",
-    "PC: inicio de música como en el teléfono: «Selección rápida» en filas y los subtítulos de cada sección también en Windows y Linux. La foto de perfil y la lupa se mueven juntas al cambiar el tamaño de la ventana."
+    "Artistas con su foto: Cada artista sugerido muestra la foto de su canal y al tocarlo abre su página con sus canciones.",
+    "Radio y sugerencias más listas: La radio también arranca después de tus descargas, no repite la misma canción en otra versión y deja para el final lo que ya escuchaste.",
+    "Portadas completas: Las portadas de tus mixes cargan y en Reproduciendo la portada se ve entera, sin esquinas borradas ni recortes.",
+    "Títulos largos que se mueven: Si el nombre de la canción no cabe en el reproductor, se desplaza solo para que lo leas completo.",
+    "Nuevo aviso de actualización: Una hoja más clara con lo nuevo, el tamaño, la velocidad y el tiempo que falta. Se verá a partir de la próxima versión.",
+    "Donar y Acerca de: Nueva sección «Donar» en Ajustes con Patreon y Ko-fi (PayPal llega pronto). En Acerca de puedes volver a ver las novedades, y se cierran deslizando hacia abajo.",
+    "Windows: instalador nuevo: Un instalador propio, más claro y rápido, que también se usa para las actualizaciones en silencio."
   ],
-  "changelogText": "• Kmaron se actualiza solo: Las nuevas versiones son obligatorias y se instalan casi sin preguntar: en Android las mejoras de la interfaz se descargan solas y en Android 12 o más nuevo el APK se instala sin el cuadro de confirmación (después de esta). En Windows el instalador corre en silencio y Kmaron se vuelve a abrir. Kmaron revisa al abrir, al volver y cada 3 horas.\n• Música más fluida en Android: Las canciones sin portada ya no traban la lista ni el reproductor: usan una imagen fija en lugar del camarón animado.\n• Cinemaron sin lag al entrar: Los pósters ya no usan desenfoque ni animaciones infinitas en el teléfono y la TV, «Para ti» no se vuelve a dibujar si no cambió y las filas que no ves no se dibujan hasta que bajas.\n• Episodios y capítulos rediseñados: Cada episodio o capítulo es una tarjeta con el número, el título completo y la descarga dentro. «Reproducir» o «Leer» va a lo ancho, con dos botones iguales debajo, y todo responde al tocarlo.\n• PC: fondos, pantalla completa y cola: «Fondos de pantalla» aparece primero en Ajustes › Apariencia con la galería a la vista. La pantalla completa ahora tapa la barra de tareas. La cola y los botones del reproductor de video están pulidos, y el menú lateral ya responde con una ficha abierta.\n• PC: inicio de música como en el teléfono: «Selección rápida» en filas y los subtítulos de cada sección también en Windows y Linux. La foto de perfil y la lupa se mueven juntas al cambiar el tamaño de la ventana.",
+  "changelogText": "• Artistas con su foto: Cada artista sugerido muestra la foto de su canal y al tocarlo abre su página con sus canciones.\n• Radio y sugerencias más listas: La radio también arranca después de tus descargas, no repite la misma canción en otra versión y deja para el final lo que ya escuchaste.\n• Portadas completas: Las portadas de tus mixes cargan y en Reproduciendo la portada se ve entera, sin esquinas borradas ni recortes.\n• Títulos largos que se mueven: Si el nombre de la canción no cabe en el reproductor, se desplaza solo para que lo leas completo.\n• Nuevo aviso de actualización: Una hoja más clara con lo nuevo, el tamaño, la velocidad y el tiempo que falta. Se verá a partir de la próxima versión.\n• Donar y Acerca de: Nueva sección «Donar» en Ajustes con Patreon y Ko-fi (PayPal llega pronto). En Acerca de puedes volver a ver las novedades, y se cierran deslizando hacia abajo.\n• Windows: instalador nuevo: Un instalador propio, más claro y rápido, que también se usa para las actualizaciones en silencio.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10107,
-    "fileName": "Kmaron-v1.1.1-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Android.apk",
-    "sha256": "61275b6d46185ee9fb7160bfb0512e56a6b01199c5b5d139fe40635ae5326a35",
-    "sizeBytes": 71313339,
-    "sizeHuman": "68.01 MB",
-    "nativeHash": "2948e0713de8325f025df62869fd533e99c1273f5df894c7e2aa3a32faa28e5a",
-    "minVersionCode": 10107
+    "versionCode": 10108,
+    "fileName": "Kmaron-v1.1.2-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Android.apk",
+    "sha256": "8c3eb89aff60acdbc908a569af9a46455a79d41f55f9a9e59a0a6d1c93d256ba",
+    "sizeBytes": 71323063,
+    "sizeHuman": "68.02 MB",
+    "nativeHash": "0f6692a6ed3510586e4e5ea677fd4a71f134fd7d2ce503961109a444e321607e",
+    "minVersionCode": 10108
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10107,
-    "fileName": "Kmaron-v1.1.1-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-TV.apk",
-    "sha256": "95f4a441d8c19349428e346d2640c918c2c6b66f7f3daf90ec9e8c4a0beba95c",
-    "sizeBytes": 71313359,
-    "sizeHuman": "68.01 MB",
-    "nativeHash": "2948e0713de8325f025df62869fd533e99c1273f5df894c7e2aa3a32faa28e5a",
-    "minVersionCode": 10107
+    "versionCode": 10108,
+    "fileName": "Kmaron-v1.1.2-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-TV.apk",
+    "sha256": "c225a56bcab97d961d34b578f5b70940299d88571e786b95e6232ce36123abff",
+    "sizeBytes": 71323087,
+    "sizeHuman": "68.02 MB",
+    "nativeHash": "0f6692a6ed3510586e4e5ea677fd4a71f134fd7d2ce503961109a444e321607e",
+    "minVersionCode": 10108
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.1",
+    "versionName": "1.1.2",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.1-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Windows-setup.exe",
-      "sha256": "2bd08852fc46aa6d6593d77eefb9ad7d915dee0c6cf73ace7e6a16e0ce33667a",
-      "sizeBytes": 166460334,
-      "sizeHuman": "158.75 MB"
-    },
-    "installerMsi": {
-      "fileName": "Kmaron-v1.1.1-Windows.msi",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Windows.msi",
-      "sha256": "e35b6a858098f3305a739366a0608e2c6f6aa4f6278c37405a73be3f4e728a8b",
-      "sizeBytes": 200384512,
-      "sizeHuman": "191.10 MB"
+      "fileName": "Kmaron-v1.1.2-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Windows-setup.exe",
+      "sha256": "e1e544cf1ffcccb540e9a2476edd0b14d734db3e0657e53286ca6772cddd94d2",
+      "sizeBytes": 166834889,
+      "sizeHuman": "159.11 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.1",
+    "versionName": "1.1.2",
     "deb": {
-      "fileName": "Kmaron-v1.1.1-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Linux-amd64.deb",
-      "sha256": "66af4bdcb663505f047d46d8659b1222b27f689a700b8d0de40d0effdfb21928",
-      "sizeBytes": 65030308,
-      "sizeHuman": "62.02 MB"
+      "fileName": "Kmaron-v1.1.2-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Linux-amd64.deb",
+      "sha256": "d3ee76068074b52dba4912b414a101b7c800f3814761cb899814e566e5cc3c33",
+      "sizeBytes": 65040636,
+      "sizeHuman": "62.03 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.1-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Linux-x86_64.AppImage",
-      "sha256": "a306b7fa5f553598b6d5452063b158a78679028b036d7731e79c44062a423889",
-      "sizeBytes": 163357888,
+      "fileName": "Kmaron-v1.1.2-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Linux-x86_64.AppImage",
+      "sha256": "f518e088d5b8022ae5fbe05e7b4323f5e64ba71278a1eec35eb740bc88d38d75",
+      "sizeBytes": 163353792,
       "sizeHuman": "155.79 MB"
     }
   }

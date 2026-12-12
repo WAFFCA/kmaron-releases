@@ -1,5 +1,19 @@
 # Kmaron Android — Historial de versiones
 
+## v1.1.2 (2026-12-12) — Artistas con su foto, radio más lista y nuevo instalador
+
+- **APK:** [`Kmaron-v1.1.2-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Android.apk) (68.02 MB)
+- **SHA-256:** `8c3eb89aff60acdbc908a569af9a46455a79d41f55f9a9e59a0a6d1c93d256ba`
+
+### Novedades
+- Artistas con su foto: Cada artista sugerido muestra la foto de su canal y al tocarlo abre su página con sus canciones.
+- Radio y sugerencias más listas: La radio también arranca después de tus descargas, no repite la misma canción en otra versión y deja para el final lo que ya escuchaste.
+- Portadas completas: Las portadas de tus mixes cargan y en Reproduciendo la portada se ve entera, sin esquinas borradas ni recortes.
+- Títulos largos que se mueven: Si el nombre de la canción no cabe en el reproductor, se desplaza solo para que lo leas completo.
+- Nuevo aviso de actualización: Una hoja más clara con lo nuevo, el tamaño, la velocidad y el tiempo que falta. Se verá a partir de la próxima versión.
+- Donar y Acerca de: Nueva sección «Donar» en Ajustes con Patreon y Ko-fi (PayPal llega pronto). En Acerca de puedes volver a ver las novedades, y se cierran deslizando hacia abajo.
+- Windows: instalador nuevo: Un instalador propio, más claro y rápido, que también se usa para las actualizaciones en silencio.
+
 ## v1.1.1 (2026-12-11) — Actualizaciones automáticas, más fluidez y mejor detalle de video y manga
 
 - **APK:** [`Kmaron-v1.1.1-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Android.apk) (68.01 MB)

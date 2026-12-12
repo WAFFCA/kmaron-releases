@@ -1,5 +1,21 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.2 (2026-12-12) — Artistas con su foto, radio más lista y nuevo instalador
+
+- **Paquete .deb:** [`Kmaron-v1.1.2-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Linux-amd64.deb) (62.03 MB)
+- **SHA-256:** `d3ee76068074b52dba4912b414a101b7c800f3814761cb899814e566e5cc3c33`
+- **AppImage:** [`Kmaron-v1.1.2-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Linux-x86_64.AppImage) (155.79 MB)
+- **SHA-256:** `f518e088d5b8022ae5fbe05e7b4323f5e64ba71278a1eec35eb740bc88d38d75`
+
+### Novedades
+- Artistas con su foto: Cada artista sugerido muestra la foto de su canal y al tocarlo abre su página con sus canciones.
+- Radio y sugerencias más listas: La radio también arranca después de tus descargas, no repite la misma canción en otra versión y deja para el final lo que ya escuchaste.
+- Portadas completas: Las portadas de tus mixes cargan y en Reproduciendo la portada se ve entera, sin esquinas borradas ni recortes.
+- Títulos largos que se mueven: Si el nombre de la canción no cabe en el reproductor, se desplaza solo para que lo leas completo.
+- Nuevo aviso de actualización: Una hoja más clara con lo nuevo, el tamaño, la velocidad y el tiempo que falta. Se verá a partir de la próxima versión.
+- Donar y Acerca de: Nueva sección «Donar» en Ajustes con Patreon y Ko-fi (PayPal llega pronto). En Acerca de puedes volver a ver las novedades, y se cierran deslizando hacia abajo.
+- Windows: instalador nuevo: Un instalador propio, más claro y rápido, que también se usa para las actualizaciones en silencio.
+
 ## v1.1.1 (2026-12-11) — Actualizaciones automáticas, más fluidez y mejor detalle de video y manga
 
 - **Paquete .deb:** [`Kmaron-v1.1.1-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.1/Kmaron-v1.1.1-Linux-amd64.deb) (62.02 MB)

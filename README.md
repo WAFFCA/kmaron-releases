@@ -7,35 +7,34 @@ Música, películas, series, anime y manga en un solo lugar, con la misma app en
 
 ---
 
-## Descarga rápida — Última versión (`v1.1.3`)
+## Descarga rápida — Última versión (`v1.1.4`)
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.3-Android.apk` | 68.04 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Android.apk) |
-| **Android TV / Google TV** | `Kmaron-v1.1.3-TV.apk` | 68.04 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-TV.apk) |
-| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.3-Windows-setup.exe` | 159.08 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Windows-setup.exe) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.4-Android.apk` | 68.04 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.4/Kmaron-v1.1.4-Android.apk) |
+| **Android TV / Google TV** | `Kmaron-v1.1.4-TV.apk` | 68.04 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.4/Kmaron-v1.1.4-TV.apk) |
+| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.4-Windows-setup.exe` | 159.08 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.4/Kmaron-v1.1.4-Windows-setup.exe) |
 | **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.3-Linux-amd64.deb` | 62.04 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-amd64.deb) |
 | **Linux (cualquier distribución)** | `Kmaron-v1.1.3-Linux-x86_64.AppImage` | 155.81 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-x86_64.AppImage) |
 
-Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.3](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.3)
+Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.4](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.4)
 
 ---
 
-## Novedades de `v1.1.3` — Nuevo Inicio, Video y Manga renovados
+## Novedades de `v1.1.4` — Interfaz fiel a los diseños, descargas arregladas y actualizaciones sin bucles
 
-- Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.
-- Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».
-- Manga más bonito: Portada destacada arriba y búsqueda con portadas.
-- Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».
-- Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.
-- Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar.
+- Hotbar unificado y sin duplicados: Mismo estilo negro opaco en Inicio, Música, Video y Manga, sin botones ni lupas repetidas en Windows.
+- Video más rápido y Ficha renovada: Carga al instante, botón de reproducir fijo abajo, título de Temporada arriba de los episodios y 3 puntitos simples junto al título.
+- Descargas sin errores y portadas HD: Quitar una descarga ya no duplica ni rompe la reproducción, las portadas antiguas se ven nítidas en HD y la vista de Descargas en Video quedó ordenada.
+- Actualizaciones sin bucles: Android y Windows ya no repiten el aviso de actualizar varias veces durante o después de la descarga.
+- Manga limpio y Windows pulido: Ocultas las tarjetas sin portada en Manga y restauradas las portadas y botones dentro de las fichas en Windows.
 
 ---
 
 ## Instalación
 
 - **Android / Android TV:** instala el APK (permite "Instalar apps desconocidas" la primera vez). Puedes instalarlo encima de la versión anterior y conservas tus datos.
-- **Windows:** ejecuta `Kmaron-v1.1.3-Windows-setup.exe`. Se instala encima de la versión anterior sin duplicarla y conserva tus playlists, descargas y ajustes.
+- **Windows:** ejecuta `Kmaron-v1.1.4-Windows-setup.exe`. Se instala encima de la versión anterior sin duplicarla y conserva tus playlists, descargas y ajustes.
 - **Linux (.deb):**
   ```bash
   sudo apt install ./Kmaron-v1.1.3-Linux-amd64.deb
@@ -69,18 +68,18 @@ kmaron-releases/
 │   ├── windows/              # latest.json + CHANGELOG.md (EXE y MSI)
 │   └── linux/                # latest.json + CHANGELOG.md (.deb y AppImage)
 └── checksums/
-    └── v1.1.3-sha256.txt     # Hashes SHA-256 verificables
+    └── v1.1.4-sha256.txt     # Hashes SHA-256 verificables
 ```
 
 ---
 
 ## Verificación de integridad (SHA-256)
 
-Consulta [`checksums/v1.1.3-sha256.txt`](checksums/v1.1.3-sha256.txt) o valida el archivo descargado:
+Consulta [`checksums/v1.1.4-sha256.txt`](checksums/v1.1.4-sha256.txt) o valida el archivo descargado:
 
 ```powershell
-Get-FileHash .\Kmaron-v1.1.3-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.1.4-Android.apk -Algorithm SHA256
 ```
 ```bash
-sha256sum Kmaron-v1.1.3-Linux-amd64.deb
+sha256sum Kmaron-v1.1.4-Linux-amd64.deb
 ```

@@ -1,5 +1,17 @@
 # Kmaron Android TV — Historial de versiones
 
+## v1.1.4 (2026-12-14) — Interfaz fiel a los diseños, descargas arregladas y actualizaciones sin bucles
+
+- **APK:** [`Kmaron-v1.1.4-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.4/Kmaron-v1.1.4-TV.apk) (68.04 MB)
+- **SHA-256:** `e4719321b31d7a7841d8d1eefe9d4af4173ef689af12b48de95273bc2627cd96`
+
+### Novedades
+- Hotbar unificado y sin duplicados: Mismo estilo negro opaco en Inicio, Música, Video y Manga, sin botones ni lupas repetidas en Windows.
+- Video más rápido y Ficha renovada: Carga al instante, botón de reproducir fijo abajo, título de Temporada arriba de los episodios y 3 puntitos simples junto al título.
+- Descargas sin errores y portadas HD: Quitar una descarga ya no duplica ni rompe la reproducción, las portadas antiguas se ven nítidas en HD y la vista de Descargas en Video quedó ordenada.
+- Actualizaciones sin bucles: Android y Windows ya no repiten el aviso de actualizar varias veces durante o después de la descarga.
+- Manga limpio y Windows pulido: Ocultas las tarjetas sin portada en Manga y restauradas las portadas y botones dentro de las fichas en Windows.
+
 ## v1.1.3 (2026-12-14) — Nuevo Inicio, Video y Manga renovados
 
 - **APK:** [`Kmaron-v1.1.3-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-TV.apk) (68.04 MB)

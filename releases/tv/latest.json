@@ -1,25 +1,24 @@
 {
   "platform": "tv",
-  "versionCode": 10111,
-  "versionName": "1.1.3",
-  "tag": "v1.1.3",
-  "releasedAt": "2026-12-14T18:59:26.921Z",
+  "versionCode": 10112,
+  "versionName": "1.1.4",
+  "tag": "v1.1.4",
+  "releasedAt": "2026-12-14T21:46:41.545Z",
   "mandatory": true,
   "changelog": [
-    "Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.",
-    "Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».",
-    "Manga más bonito: Portada destacada arriba y búsqueda con portadas.",
-    "Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».",
-    "Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.",
-    "Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar."
+    "Hotbar unificado y sin duplicados: Mismo estilo negro opaco en Inicio, Música, Video y Manga, sin botones ni lupas repetidas en Windows.",
+    "Video más rápido y Ficha renovada: Carga al instante, botón de reproducir fijo abajo, título de Temporada arriba de los episodios y 3 puntitos simples junto al título.",
+    "Descargas sin errores y portadas HD: Quitar una descarga ya no duplica ni rompe la reproducción, las portadas antiguas se ven nítidas en HD y la vista de Descargas en Video quedó ordenada.",
+    "Actualizaciones sin bucles: Android y Windows ya no repiten el aviso de actualizar varias veces durante o después de la descarga.",
+    "Manga limpio y Windows pulido: Ocultas las tarjetas sin portada en Manga y restauradas las portadas y botones dentro de las fichas en Windows."
   ],
   "packageId": "com.kmaronbot.cinema.tv",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.3-TV.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-TV.apk",
-  "sha256": "f50b291894e151b485b1940c09c51c1f4b7f2caa6cf092f3238ea4b01603f350",
-  "sizeBytes": 71341882,
+  "fileName": "Kmaron-v1.1.4-TV.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.4/Kmaron-v1.1.4-TV.apk",
+  "sha256": "e4719321b31d7a7841d8d1eefe9d4af4173ef689af12b48de95273bc2627cd96",
+  "sizeBytes": 71346270,
   "sizeHuman": "68.04 MB",
-  "nativeHash": "b5ff866d2d7641dfbd79bd1d8d628f227d92a7fd5b476c2a53f50635f7e34e7b",
-  "minVersionCode": 10111
+  "nativeHash": "04ea347582e4ae9401493bbef5fb358a7d093e86ac192460e44291085b99b316",
+  "minVersionCode": 10112
 }

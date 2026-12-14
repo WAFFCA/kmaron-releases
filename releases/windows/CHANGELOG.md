@@ -2,8 +2,8 @@
 
 ## v1.1.3 (2026-12-14) — Nuevo Inicio, Video y Manga renovados
 
-- **Instalador EXE:** [`Kmaron-v1.1.3-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Windows-setup.exe) (159.06 MB)
-- **SHA-256:** `130d2df8f483fa8b3c2de3d5ea2640c5dbdaa840341548fca1d646e55032aacb`
+- **Instalador EXE:** [`Kmaron-v1.1.3-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Windows-setup.exe) (159.08 MB)
+- **SHA-256:** `c2b34f4856d67389893bffc4d9c048e70a01239668b0f780f11a3e3337903d24`
 
 ### Novedades
 - Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.

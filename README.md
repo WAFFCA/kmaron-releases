@@ -11,11 +11,11 @@ Música, películas, series, anime y manga en un solo lugar, con la misma app en
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.3-Android.apk` | 68.03 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Android.apk) |
-| **Android TV / Google TV** | `Kmaron-v1.1.3-TV.apk` | 68.03 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-TV.apk) |
-| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.3-Windows-setup.exe` | 159.06 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Windows-setup.exe) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.3-Android.apk` | 68.04 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Android.apk) |
+| **Android TV / Google TV** | `Kmaron-v1.1.3-TV.apk` | 68.04 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-TV.apk) |
+| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.3-Windows-setup.exe` | 159.08 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Windows-setup.exe) |
 | **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.3-Linux-amd64.deb` | 62.04 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-amd64.deb) |
-| **Linux (cualquier distribución)** | `Kmaron-v1.1.3-Linux-x86_64.AppImage` | 155.80 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-x86_64.AppImage) |
+| **Linux (cualquier distribución)** | `Kmaron-v1.1.3-Linux-x86_64.AppImage` | 155.81 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-x86_64.AppImage) |
 
 Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.3](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.3)
 

@@ -2,7 +2,7 @@
   "platform": "windows",
   "versionName": "1.1.3",
   "tag": "v1.1.3",
-  "releasedAt": "2026-12-14T18:01:14.346Z",
+  "releasedAt": "2026-12-14T18:59:26.921Z",
   "mandatory": true,
   "changelog": [
     "Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.",
@@ -16,8 +16,8 @@
   "installerExe": {
     "fileName": "Kmaron-v1.1.3-Windows-setup.exe",
     "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Windows-setup.exe",
-    "sha256": "130d2df8f483fa8b3c2de3d5ea2640c5dbdaa840341548fca1d646e55032aacb",
-    "sizeBytes": 166786513,
-    "sizeHuman": "159.06 MB"
+    "sha256": "c2b34f4856d67389893bffc4d9c048e70a01239668b0f780f11a3e3337903d24",
+    "sizeBytes": 166811087,
+    "sizeHuman": "159.08 MB"
   }
 }

@@ -2,8 +2,8 @@
 
 ## v1.1.3 (2026-12-14) — Nuevo Inicio, Video y Manga renovados
 
-- **APK:** [`Kmaron-v1.1.3-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-TV.apk) (68.03 MB)
-- **SHA-256:** `0c0a7c61505d3f61e42bb5bf63333146cebcb2215be1210b0c1608dadcdcc2e5`
+- **APK:** [`Kmaron-v1.1.3-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-TV.apk) (68.04 MB)
+- **SHA-256:** `f50b291894e151b485b1940c09c51c1f4b7f2caa6cf092f3238ea4b01603f350`
 
 ### Novedades
 - Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.

@@ -3,9 +3,9 @@
 ## v1.1.3 (2026-12-14) — Nuevo Inicio, Video y Manga renovados
 
 - **Paquete .deb:** [`Kmaron-v1.1.3-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-amd64.deb) (62.04 MB)
-- **SHA-256:** `4eb84f7f2300012d28f98fbad9309dbbc1927b1f171e12c8f696148b7351f926`
-- **AppImage:** [`Kmaron-v1.1.3-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-x86_64.AppImage) (155.80 MB)
-- **SHA-256:** `d9d08543bc7a7fd286c8f432adde3920f09b3d34202bf935729dcdf59d35dd3f`
+- **SHA-256:** `4fc8ad19c3eb58280a32ce1eadb351bfbaee023fe7b372fc4cfeb688c568bf40`
+- **AppImage:** [`Kmaron-v1.1.3-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-x86_64.AppImage) (155.81 MB)
+- **SHA-256:** `5cd679c37fc23776f43e7b9b2b78e01fad8c7fc903ebdac5f5f529199a16a5c0`
 
 ### Novedades
 - Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.

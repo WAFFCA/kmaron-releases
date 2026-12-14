@@ -1,5 +1,20 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.3 (2026-12-14) — Nuevo Inicio, Video y Manga renovados
+
+- **Paquete .deb:** [`Kmaron-v1.1.3-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-amd64.deb) (62.04 MB)
+- **SHA-256:** `4eb84f7f2300012d28f98fbad9309dbbc1927b1f171e12c8f696148b7351f926`
+- **AppImage:** [`Kmaron-v1.1.3-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-x86_64.AppImage) (155.80 MB)
+- **SHA-256:** `d9d08543bc7a7fd286c8f432adde3920f09b3d34202bf935729dcdf59d35dd3f`
+
+### Novedades
+- Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.
+- Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».
+- Manga más bonito: Portada destacada arriba y búsqueda con portadas.
+- Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».
+- Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.
+- Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar.
+
 ## v1.1.2 (2026-12-12) — Artistas con su foto, radio más lista y nuevo instalador
 
 - **Paquete .deb:** [`Kmaron-v1.1.2-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Linux-amd64.deb) (62.03 MB)

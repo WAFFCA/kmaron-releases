@@ -1,71 +1,70 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10108,
-  "versionName": "1.1.2",
-  "tag": "v1.1.2",
-  "releasedAt": "2026-12-12T21:56:09.732Z",
+  "versionCode": 10109,
+  "versionName": "1.1.3",
+  "tag": "v1.1.3",
+  "releasedAt": "2026-12-14T18:01:14.346Z",
   "mandatory": true,
   "changelog": [
-    "Artistas con su foto: Cada artista sugerido muestra la foto de su canal y al tocarlo abre su página con sus canciones.",
-    "Radio y sugerencias más listas: La radio también arranca después de tus descargas, no repite la misma canción en otra versión y deja para el final lo que ya escuchaste.",
-    "Portadas completas: Las portadas de tus mixes cargan y en Reproduciendo la portada se ve entera, sin esquinas borradas ni recortes.",
-    "Títulos largos que se mueven: Si el nombre de la canción no cabe en el reproductor, se desplaza solo para que lo leas completo.",
-    "Nuevo aviso de actualización: Una hoja más clara con lo nuevo, el tamaño, la velocidad y el tiempo que falta. Se verá a partir de la próxima versión.",
-    "Donar y Acerca de: Nueva sección «Donar» en Ajustes con Patreon y Ko-fi (PayPal llega pronto). En Acerca de puedes volver a ver las novedades, y se cierran deslizando hacia abajo.",
-    "Windows: instalador nuevo: Un instalador propio, más claro y rápido, que también se usa para las actualizaciones en silencio."
+    "Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.",
+    "Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».",
+    "Manga más bonito: Portada destacada arriba y búsqueda con portadas.",
+    "Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».",
+    "Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.",
+    "Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar."
   ],
-  "changelogText": "• Artistas con su foto: Cada artista sugerido muestra la foto de su canal y al tocarlo abre su página con sus canciones.\n• Radio y sugerencias más listas: La radio también arranca después de tus descargas, no repite la misma canción en otra versión y deja para el final lo que ya escuchaste.\n• Portadas completas: Las portadas de tus mixes cargan y en Reproduciendo la portada se ve entera, sin esquinas borradas ni recortes.\n• Títulos largos que se mueven: Si el nombre de la canción no cabe en el reproductor, se desplaza solo para que lo leas completo.\n• Nuevo aviso de actualización: Una hoja más clara con lo nuevo, el tamaño, la velocidad y el tiempo que falta. Se verá a partir de la próxima versión.\n• Donar y Acerca de: Nueva sección «Donar» en Ajustes con Patreon y Ko-fi (PayPal llega pronto). En Acerca de puedes volver a ver las novedades, y se cierran deslizando hacia abajo.\n• Windows: instalador nuevo: Un instalador propio, más claro y rápido, que también se usa para las actualizaciones en silencio.",
+  "changelogText": "• Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.\n• Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».\n• Manga más bonito: Portada destacada arriba y búsqueda con portadas.\n• Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».\n• Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.\n• Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10108,
-    "fileName": "Kmaron-v1.1.2-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Android.apk",
-    "sha256": "8c3eb89aff60acdbc908a569af9a46455a79d41f55f9a9e59a0a6d1c93d256ba",
-    "sizeBytes": 71323063,
-    "sizeHuman": "68.02 MB",
-    "nativeHash": "0f6692a6ed3510586e4e5ea677fd4a71f134fd7d2ce503961109a444e321607e",
-    "minVersionCode": 10108
+    "versionCode": 10109,
+    "fileName": "Kmaron-v1.1.3-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Android.apk",
+    "sha256": "8be6ed2a8af3e35f8ff4fb3968710c5c52b813382f979484c6378dbac0d69e72",
+    "sizeBytes": 71338986,
+    "sizeHuman": "68.03 MB",
+    "nativeHash": "cc007060b39dbd8966317e9e8c5e13aa0cf494bc4ac9f1937bd22fac17ef1958",
+    "minVersionCode": 10109
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10108,
-    "fileName": "Kmaron-v1.1.2-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-TV.apk",
-    "sha256": "c225a56bcab97d961d34b578f5b70940299d88571e786b95e6232ce36123abff",
-    "sizeBytes": 71323087,
-    "sizeHuman": "68.02 MB",
-    "nativeHash": "0f6692a6ed3510586e4e5ea677fd4a71f134fd7d2ce503961109a444e321607e",
-    "minVersionCode": 10108
+    "versionCode": 10109,
+    "fileName": "Kmaron-v1.1.3-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-TV.apk",
+    "sha256": "0c0a7c61505d3f61e42bb5bf63333146cebcb2215be1210b0c1608dadcdcc2e5",
+    "sizeBytes": 71339010,
+    "sizeHuman": "68.03 MB",
+    "nativeHash": "cc007060b39dbd8966317e9e8c5e13aa0cf494bc4ac9f1937bd22fac17ef1958",
+    "minVersionCode": 10109
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.2",
+    "versionName": "1.1.3",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.2-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Windows-setup.exe",
-      "sha256": "e1e544cf1ffcccb540e9a2476edd0b14d734db3e0657e53286ca6772cddd94d2",
-      "sizeBytes": 166834889,
-      "sizeHuman": "159.11 MB"
+      "fileName": "Kmaron-v1.1.3-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Windows-setup.exe",
+      "sha256": "130d2df8f483fa8b3c2de3d5ea2640c5dbdaa840341548fca1d646e55032aacb",
+      "sizeBytes": 166786513,
+      "sizeHuman": "159.06 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.2",
+    "versionName": "1.1.3",
     "deb": {
-      "fileName": "Kmaron-v1.1.2-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Linux-amd64.deb",
-      "sha256": "d3ee76068074b52dba4912b414a101b7c800f3814761cb899814e566e5cc3c33",
-      "sizeBytes": 65040636,
-      "sizeHuman": "62.03 MB"
+      "fileName": "Kmaron-v1.1.3-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-amd64.deb",
+      "sha256": "4eb84f7f2300012d28f98fbad9309dbbc1927b1f171e12c8f696148b7351f926",
+      "sizeBytes": 65056160,
+      "sizeHuman": "62.04 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.2-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Linux-x86_64.AppImage",
-      "sha256": "f518e088d5b8022ae5fbe05e7b4323f5e64ba71278a1eec35eb740bc88d38d75",
-      "sizeBytes": 163353792,
-      "sizeHuman": "155.79 MB"
+      "fileName": "Kmaron-v1.1.3-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-x86_64.AppImage",
+      "sha256": "d9d08543bc7a7fd286c8f432adde3920f09b3d34202bf935729dcdf59d35dd3f",
+      "sizeBytes": 163370176,
+      "sizeHuman": "155.80 MB"
     }
   }
 }

@@ -1,0 +1,5 @@
+8be6ed2a8af3e35f8ff4fb3968710c5c52b813382f979484c6378dbac0d69e72  Kmaron-v1.1.3-Android.apk
+0c0a7c61505d3f61e42bb5bf63333146cebcb2215be1210b0c1608dadcdcc2e5  Kmaron-v1.1.3-TV.apk
+130d2df8f483fa8b3c2de3d5ea2640c5dbdaa840341548fca1d646e55032aacb  Kmaron-v1.1.3-Windows-setup.exe
+4eb84f7f2300012d28f98fbad9309dbbc1927b1f171e12c8f696148b7351f926  Kmaron-v1.1.3-Linux-amd64.deb
+d9d08543bc7a7fd286c8f432adde3920f09b3d34202bf935729dcdf59d35dd3f  Kmaron-v1.1.3-Linux-x86_64.AppImage

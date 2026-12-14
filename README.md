@@ -7,43 +7,42 @@ Música, películas, series, anime y manga en un solo lugar, con la misma app en
 
 ---
 
-## Descarga rápida — Última versión (`v1.1.2`)
+## Descarga rápida — Última versión (`v1.1.3`)
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.2-Android.apk` | 68.02 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Android.apk) |
-| **Android TV / Google TV** | `Kmaron-v1.1.2-TV.apk` | 68.02 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-TV.apk) |
-| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.2-Windows-setup.exe` | 159.11 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Windows-setup.exe) |
-| **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.2-Linux-amd64.deb` | 62.03 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Linux-amd64.deb) |
-| **Linux (cualquier distribución)** | `Kmaron-v1.1.2-Linux-x86_64.AppImage` | 155.79 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Linux-x86_64.AppImage) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.3-Android.apk` | 68.03 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Android.apk) |
+| **Android TV / Google TV** | `Kmaron-v1.1.3-TV.apk` | 68.03 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-TV.apk) |
+| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.3-Windows-setup.exe` | 159.06 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Windows-setup.exe) |
+| **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.3-Linux-amd64.deb` | 62.04 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-amd64.deb) |
+| **Linux (cualquier distribución)** | `Kmaron-v1.1.3-Linux-x86_64.AppImage` | 155.80 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-x86_64.AppImage) |
 
-Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.2](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.2)
+Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.3](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.3)
 
 ---
 
-## Novedades de `v1.1.2` — Artistas con su foto, radio más lista y nuevo instalador
+## Novedades de `v1.1.3` — Nuevo Inicio, Video y Manga renovados
 
-- Artistas con su foto: Cada artista sugerido muestra la foto de su canal y al tocarlo abre su página con sus canciones.
-- Radio y sugerencias más listas: La radio también arranca después de tus descargas, no repite la misma canción en otra versión y deja para el final lo que ya escuchaste.
-- Portadas completas: Las portadas de tus mixes cargan y en Reproduciendo la portada se ve entera, sin esquinas borradas ni recortes.
-- Títulos largos que se mueven: Si el nombre de la canción no cabe en el reproductor, se desplaza solo para que lo leas completo.
-- Nuevo aviso de actualización: Una hoja más clara con lo nuevo, el tamaño, la velocidad y el tiempo que falta. Se verá a partir de la próxima versión.
-- Donar y Acerca de: Nueva sección «Donar» en Ajustes con Patreon y Ko-fi (PayPal llega pronto). En Acerca de puedes volver a ver las novedades, y se cierran deslizando hacia abajo.
-- Windows: instalador nuevo: Un instalador propio, más claro y rápido, que también se usa para las actualizaciones en silencio.
+- Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.
+- Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».
+- Manga más bonito: Portada destacada arriba y búsqueda con portadas.
+- Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».
+- Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.
+- Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar.
 
 ---
 
 ## Instalación
 
 - **Android / Android TV:** instala el APK (permite "Instalar apps desconocidas" la primera vez). Puedes instalarlo encima de la versión anterior y conservas tus datos.
-- **Windows:** ejecuta `Kmaron-v1.1.2-Windows-setup.exe`. Se instala encima de la versión anterior sin duplicarla y conserva tus playlists, descargas y ajustes.
+- **Windows:** ejecuta `Kmaron-v1.1.3-Windows-setup.exe`. Se instala encima de la versión anterior sin duplicarla y conserva tus playlists, descargas y ajustes.
 - **Linux (.deb):**
   ```bash
-  sudo apt install ./Kmaron-v1.1.2-Linux-amd64.deb
+  sudo apt install ./Kmaron-v1.1.3-Linux-amd64.deb
   ```
 - **Linux (AppImage):**
   ```bash
-  chmod +x Kmaron-v1.1.2-Linux-x86_64.AppImage && ./Kmaron-v1.1.2-Linux-x86_64.AppImage
+  chmod +x Kmaron-v1.1.3-Linux-x86_64.AppImage && ./Kmaron-v1.1.3-Linux-x86_64.AppImage
   ```
   Kmaron para Linux usa `ffmpeg` y `yt-dlp` del sistema (`sudo apt install ffmpeg yt-dlp`).
 
@@ -70,18 +69,18 @@ kmaron-releases/
 │   ├── windows/              # latest.json + CHANGELOG.md (EXE y MSI)
 │   └── linux/                # latest.json + CHANGELOG.md (.deb y AppImage)
 └── checksums/
-    └── v1.1.2-sha256.txt     # Hashes SHA-256 verificables
+    └── v1.1.3-sha256.txt     # Hashes SHA-256 verificables
 ```
 
 ---
 
 ## Verificación de integridad (SHA-256)
 
-Consulta [`checksums/v1.1.2-sha256.txt`](checksums/v1.1.2-sha256.txt) o valida el archivo descargado:
+Consulta [`checksums/v1.1.3-sha256.txt`](checksums/v1.1.3-sha256.txt) o valida el archivo descargado:
 
 ```powershell
-Get-FileHash .\Kmaron-v1.1.2-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.1.3-Android.apk -Algorithm SHA256
 ```
 ```bash
-sha256sum Kmaron-v1.1.2-Linux-amd64.deb
+sha256sum Kmaron-v1.1.3-Linux-amd64.deb
 ```

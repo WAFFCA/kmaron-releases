@@ -1,5 +1,18 @@
 # Kmaron Windows — Historial de versiones
 
+## v1.1.3 (2026-12-14) — Nuevo Inicio, Video y Manga renovados
+
+- **Instalador EXE:** [`Kmaron-v1.1.3-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Windows-setup.exe) (159.06 MB)
+- **SHA-256:** `130d2df8f483fa8b3c2de3d5ea2640c5dbdaa840341548fca1d646e55032aacb`
+
+### Novedades
+- Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.
+- Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».
+- Manga más bonito: Portada destacada arriba y búsqueda con portadas.
+- Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».
+- Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.
+- Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar.
+
 ## v1.1.2 (2026-12-12) — Artistas con su foto, radio más lista y nuevo instalador
 
 - **Instalador EXE:** [`Kmaron-v1.1.2-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Windows-setup.exe) (159.11 MB)

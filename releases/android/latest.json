@@ -1,26 +1,25 @@
 {
   "platform": "android",
-  "versionCode": 10108,
-  "versionName": "1.1.2",
-  "tag": "v1.1.2",
-  "releasedAt": "2026-12-12T21:56:09.732Z",
+  "versionCode": 10109,
+  "versionName": "1.1.3",
+  "tag": "v1.1.3",
+  "releasedAt": "2026-12-14T18:01:14.346Z",
   "mandatory": true,
   "changelog": [
-    "Artistas con su foto: Cada artista sugerido muestra la foto de su canal y al tocarlo abre su página con sus canciones.",
-    "Radio y sugerencias más listas: La radio también arranca después de tus descargas, no repite la misma canción en otra versión y deja para el final lo que ya escuchaste.",
-    "Portadas completas: Las portadas de tus mixes cargan y en Reproduciendo la portada se ve entera, sin esquinas borradas ni recortes.",
-    "Títulos largos que se mueven: Si el nombre de la canción no cabe en el reproductor, se desplaza solo para que lo leas completo.",
-    "Nuevo aviso de actualización: Una hoja más clara con lo nuevo, el tamaño, la velocidad y el tiempo que falta. Se verá a partir de la próxima versión.",
-    "Donar y Acerca de: Nueva sección «Donar» en Ajustes con Patreon y Ko-fi (PayPal llega pronto). En Acerca de puedes volver a ver las novedades, y se cierran deslizando hacia abajo.",
-    "Windows: instalador nuevo: Un instalador propio, más claro y rápido, que también se usa para las actualizaciones en silencio."
+    "Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.",
+    "Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».",
+    "Manga más bonito: Portada destacada arriba y búsqueda con portadas.",
+    "Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».",
+    "Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.",
+    "Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar."
   ],
   "packageId": "com.kmaronbot.cinema",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.2-Android.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Android.apk",
-  "sha256": "8c3eb89aff60acdbc908a569af9a46455a79d41f55f9a9e59a0a6d1c93d256ba",
-  "sizeBytes": 71323063,
-  "sizeHuman": "68.02 MB",
-  "nativeHash": "0f6692a6ed3510586e4e5ea677fd4a71f134fd7d2ce503961109a444e321607e",
-  "minVersionCode": 10108
+  "fileName": "Kmaron-v1.1.3-Android.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Android.apk",
+  "sha256": "8be6ed2a8af3e35f8ff4fb3968710c5c52b813382f979484c6378dbac0d69e72",
+  "sizeBytes": 71338986,
+  "sizeHuman": "68.03 MB",
+  "nativeHash": "cc007060b39dbd8966317e9e8c5e13aa0cf494bc4ac9f1937bd22fac17ef1958",
+  "minVersionCode": 10109
 }

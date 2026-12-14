@@ -1,5 +1,18 @@
 # Kmaron Android — Historial de versiones
 
+## v1.1.3 (2026-12-14) — Nuevo Inicio, Video y Manga renovados
+
+- **APK:** [`Kmaron-v1.1.3-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Android.apk) (68.03 MB)
+- **SHA-256:** `8be6ed2a8af3e35f8ff4fb3968710c5c52b813382f979484c6378dbac0d69e72`
+
+### Novedades
+- Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.
+- Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».
+- Manga más bonito: Portada destacada arriba y búsqueda con portadas.
+- Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».
+- Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.
+- Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar.
+
 ## v1.1.2 (2026-12-12) — Artistas con su foto, radio más lista y nuevo instalador
 
 - **APK:** [`Kmaron-v1.1.2-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.2/Kmaron-v1.1.2-Android.apk) (68.02 MB)

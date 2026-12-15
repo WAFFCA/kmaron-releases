@@ -1,5 +1,18 @@
 # Kmaron Windows — Historial de versiones
 
+## v1.1.5 (2026-12-15) — Diseño nuevo, descargas por idioma y una app más rápida
+
+- **Instalador EXE:** [`Kmaron-v1.1.5-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Windows-setup.exe) (159.15 MB)
+- **SHA-256:** `8f464b9157343eb01f647f104cea79f216908ce71cdb6c75281425160f349f2c`
+
+### Novedades
+- Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.
+- Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.
+- Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.
+- Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.
+- Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.
+- Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio.
+
 ## v1.1.4 (2026-12-14) — Interfaz fiel a los diseños, descargas arregladas y actualizaciones sin bucles
 
 - **Instalador EXE:** [`Kmaron-v1.1.4-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.4/Kmaron-v1.1.4-Windows-setup.exe) (159.08 MB)

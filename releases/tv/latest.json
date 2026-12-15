@@ -1,24 +1,25 @@
 {
   "platform": "tv",
-  "versionCode": 10112,
-  "versionName": "1.1.4",
-  "tag": "v1.1.4",
-  "releasedAt": "2026-12-14T21:46:41.545Z",
+  "versionCode": 10113,
+  "versionName": "1.1.5",
+  "tag": "v1.1.5",
+  "releasedAt": "2026-12-15T15:54:30.500Z",
   "mandatory": true,
   "changelog": [
-    "Hotbar unificado y sin duplicados: Mismo estilo negro opaco en Inicio, Música, Video y Manga, sin botones ni lupas repetidas en Windows.",
-    "Video más rápido y Ficha renovada: Carga al instante, botón de reproducir fijo abajo, título de Temporada arriba de los episodios y 3 puntitos simples junto al título.",
-    "Descargas sin errores y portadas HD: Quitar una descarga ya no duplica ni rompe la reproducción, las portadas antiguas se ven nítidas en HD y la vista de Descargas en Video quedó ordenada.",
-    "Actualizaciones sin bucles: Android y Windows ya no repiten el aviso de actualizar varias veces durante o después de la descarga.",
-    "Manga limpio y Windows pulido: Ocultas las tarjetas sin portada en Manga y restauradas las portadas y botones dentro de las fichas en Windows."
+    "Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.",
+    "Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.",
+    "Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.",
+    "Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.",
+    "Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.",
+    "Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio."
   ],
   "packageId": "com.kmaronbot.cinema.tv",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.4-TV.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.4/Kmaron-v1.1.4-TV.apk",
-  "sha256": "e4719321b31d7a7841d8d1eefe9d4af4173ef689af12b48de95273bc2627cd96",
-  "sizeBytes": 71346270,
-  "sizeHuman": "68.04 MB",
-  "nativeHash": "04ea347582e4ae9401493bbef5fb358a7d093e86ac192460e44291085b99b316",
-  "minVersionCode": 10112
+  "fileName": "Kmaron-v1.1.5-TV.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-TV.apk",
+  "sha256": "26f9e1c68bc053a573c44731e23214b38299522ee4b4307fa7fd819160cb55e6",
+  "sizeBytes": 71398820,
+  "sizeHuman": "68.09 MB",
+  "nativeHash": "19482ce54b8794fe50d967bf2bf8adc5f44db533755e00c4518baffab0e0b777",
+  "minVersionCode": 10113
 }

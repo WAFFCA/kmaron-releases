@@ -1,30 +1,30 @@
 {
   "platform": "linux",
-  "versionName": "1.1.3",
-  "tag": "v1.1.3",
-  "releasedAt": "2026-12-14T18:59:26.921Z",
+  "versionName": "1.1.5",
+  "tag": "v1.1.5",
+  "releasedAt": "2026-12-15T15:54:30.500Z",
   "mandatory": true,
   "changelog": [
-    "Nuevo Inicio: Una portada destacada que cambia sola y filas de películas, series, anime y doramas, más lo que estabas viendo y leyendo.",
-    "Video renovado: Portada grande, entra sin trabas y la búsqueda muestra portadas mientras escribes. Se quitaron los «Clásicos».",
-    "Manga más bonito: Portada destacada arriba y búsqueda con portadas.",
-    "Barra y biblioteca por sección: Música, Video y Manga tienen su propia barra y su biblioteca. Crea tus listas, como «Quiero ver» o «Para el finde».",
-    "Windows: música sin saltos: La canción ya no vuelve atrás a los pocos segundos y el título largo se desliza despacio, solo el texto.",
-    "Acerca de ordenado: Botones del mismo tamaño y enlaces claros a la web y a Donar."
+    "Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.",
+    "Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.",
+    "Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.",
+    "Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.",
+    "Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.",
+    "Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio."
   ],
   "arch": "x86_64",
   "deb": {
-    "fileName": "Kmaron-v1.1.3-Linux-amd64.deb",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-amd64.deb",
-    "sha256": "4fc8ad19c3eb58280a32ce1eadb351bfbaee023fe7b372fc4cfeb688c568bf40",
-    "sizeBytes": 65057428,
-    "sizeHuman": "62.04 MB"
+    "fileName": "Kmaron-v1.1.5-Linux-amd64.deb",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-amd64.deb",
+    "sha256": "cb5c7b8421ad7efc271ca9e9f2d526fb31360518653d3b99b623108ad567dc1c",
+    "sizeBytes": 65111284,
+    "sizeHuman": "62.09 MB"
   },
   "appImage": {
-    "fileName": "Kmaron-v1.1.3-Linux-x86_64.AppImage",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-x86_64.AppImage",
-    "sha256": "5cd679c37fc23776f43e7b9b2b78e01fad8c7fc903ebdac5f5f529199a16a5c0",
-    "sizeBytes": 163374272,
-    "sizeHuman": "155.81 MB"
+    "fileName": "Kmaron-v1.1.5-Linux-x86_64.AppImage",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-x86_64.AppImage",
+    "sha256": "15bb9195e134fcff9bf3eabd4d3f6a942feec0cd497c29043310aece2572c002",
+    "sizeBytes": 163431616,
+    "sizeHuman": "155.86 MB"
   }
 }

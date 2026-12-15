@@ -1,22 +1,23 @@
 {
   "platform": "windows",
-  "versionName": "1.1.4",
-  "tag": "v1.1.4",
-  "releasedAt": "2026-12-14T21:46:41.545Z",
+  "versionName": "1.1.5",
+  "tag": "v1.1.5",
+  "releasedAt": "2026-12-15T15:54:30.500Z",
   "mandatory": true,
   "changelog": [
-    "Hotbar unificado y sin duplicados: Mismo estilo negro opaco en Inicio, Música, Video y Manga, sin botones ni lupas repetidas en Windows.",
-    "Video más rápido y Ficha renovada: Carga al instante, botón de reproducir fijo abajo, título de Temporada arriba de los episodios y 3 puntitos simples junto al título.",
-    "Descargas sin errores y portadas HD: Quitar una descarga ya no duplica ni rompe la reproducción, las portadas antiguas se ven nítidas en HD y la vista de Descargas en Video quedó ordenada.",
-    "Actualizaciones sin bucles: Android y Windows ya no repiten el aviso de actualizar varias veces durante o después de la descarga.",
-    "Manga limpio y Windows pulido: Ocultas las tarjetas sin portada en Manga y restauradas las portadas y botones dentro de las fichas en Windows."
+    "Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.",
+    "Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.",
+    "Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.",
+    "Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.",
+    "Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.",
+    "Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio."
   ],
   "arch": "x64",
   "installerExe": {
-    "fileName": "Kmaron-v1.1.4-Windows-setup.exe",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.4/Kmaron-v1.1.4-Windows-setup.exe",
-    "sha256": "585712dcdd8294a2af90200f254f30d5277623f8a2b8f2cd693e732e132c7de4",
-    "sizeBytes": 166812127,
-    "sizeHuman": "159.08 MB"
+    "fileName": "Kmaron-v1.1.5-Windows-setup.exe",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Windows-setup.exe",
+    "sha256": "8f464b9157343eb01f647f104cea79f216908ce71cdb6c75281425160f349f2c",
+    "sizeBytes": 166881570,
+    "sizeHuman": "159.15 MB"
   }
 }

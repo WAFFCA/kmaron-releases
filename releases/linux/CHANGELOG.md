@@ -1,5 +1,20 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.5 (2026-12-15) — Diseño nuevo, descargas por idioma y una app más rápida
+
+- **Paquete .deb:** [`Kmaron-v1.1.5-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-amd64.deb) (62.09 MB)
+- **SHA-256:** `cb5c7b8421ad7efc271ca9e9f2d526fb31360518653d3b99b623108ad567dc1c`
+- **AppImage:** [`Kmaron-v1.1.5-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-x86_64.AppImage) (155.86 MB)
+- **SHA-256:** `15bb9195e134fcff9bf3eabd4d3f6a942feec0cd497c29043310aece2572c002`
+
+### Novedades
+- Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.
+- Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.
+- Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.
+- Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.
+- Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.
+- Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio.
+
 ## v1.1.3 (2026-12-14) — Nuevo Inicio, Video y Manga renovados
 
 - **Paquete .deb:** [`Kmaron-v1.1.3-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.3/Kmaron-v1.1.3-Linux-amd64.deb) (62.04 MB)

@@ -1,5 +1,18 @@
 # Kmaron Android — Historial de versiones
 
+## v1.1.5 (2026-12-15) — Diseño nuevo, descargas por idioma y una app más rápida
+
+- **APK:** [`Kmaron-v1.1.5-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Android.apk) (68.09 MB)
+- **SHA-256:** `e6aa1cb427f055ee98d3bbea9122297a0fa5375d161368f7abc5a5f8e170ebb7`
+
+### Novedades
+- Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.
+- Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.
+- Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.
+- Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.
+- Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.
+- Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio.
+
 ## v1.1.4 (2026-12-14) — Interfaz fiel a los diseños, descargas arregladas y actualizaciones sin bucles
 
 - **APK:** [`Kmaron-v1.1.4-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.4/Kmaron-v1.1.4-Android.apk) (68.04 MB)

@@ -7,28 +7,25 @@ Música, películas, series, anime y manga en un solo lugar, con la misma app en
 
 ---
 
-## Descarga rápida — Última versión (`v1.1.5`)
+## Descarga rápida — Última versión (`v1.1.6`)
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.5-Android.apk` | 68.09 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Android.apk) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.6-Android.apk` | 68.09 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Android.apk) |
 | **Android TV / Google TV** | `Kmaron-v1.1.5-TV.apk` | 68.09 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-TV.apk) |
 | **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.5-Windows-setup.exe` | 159.15 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Windows-setup.exe) |
 | **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.5-Linux-amd64.deb` | 62.09 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-amd64.deb) |
 | **Linux (cualquier distribución)** | `Kmaron-v1.1.5-Linux-x86_64.AppImage` | 155.86 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-x86_64.AppImage) |
 
-Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.5](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.5)
+Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.6](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.6)
 
 ---
 
-## Novedades de `v1.1.5` — Diseño nuevo, descargas por idioma y una app más rápida
+## Novedades de `v1.1.6` — Arreglos para Android
 
-- Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.
-- Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.
-- Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.
-- Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.
-- Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.
-- Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio.
+- La pantalla ya no se agranda sola: El zoom con dos dedos queda bloqueado en toda la app, así la barra de abajo y los botones no se mueven de su sitio.
+- Mi lista funciona siempre: En Manga, el menú de tres puntos guardaba en Me gusta. Ahora guarda en Mi lista, y el marcador se rellena al guardar.
+- Lupa de Manga más clara: Al abrir el teclado, el texto de ayuda ya no tapa Por título, Por etiqueta y Por autor.
 
 ---
 
@@ -69,18 +66,18 @@ kmaron-releases/
 │   ├── windows/              # latest.json + CHANGELOG.md (EXE y MSI)
 │   └── linux/                # latest.json + CHANGELOG.md (.deb y AppImage)
 └── checksums/
-    └── v1.1.5-sha256.txt     # Hashes SHA-256 verificables
+    └── v1.1.6-sha256.txt     # Hashes SHA-256 verificables
 ```
 
 ---
 
 ## Verificación de integridad (SHA-256)
 
-Consulta [`checksums/v1.1.5-sha256.txt`](checksums/v1.1.5-sha256.txt) o valida el archivo descargado:
+Consulta [`checksums/v1.1.6-sha256.txt`](checksums/v1.1.6-sha256.txt) o valida el archivo descargado:
 
 ```powershell
-Get-FileHash .\Kmaron-v1.1.5-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.1.6-Android.apk -Algorithm SHA256
 ```
 ```bash
-sha256sum Kmaron-v1.1.5-Linux-amd64.deb
+sha256sum Kmaron-v1.1.6-Linux-amd64.deb
 ```

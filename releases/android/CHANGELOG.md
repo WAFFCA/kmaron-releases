@@ -1,5 +1,15 @@
 # Kmaron Android — Historial de versiones
 
+## v1.1.6 (2026-12-15) — Arreglos para Android
+
+- **APK:** [`Kmaron-v1.1.6-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Android.apk) (68.09 MB)
+- **SHA-256:** `4af1541b59699b1ab0bec23c0c295cc3e4b63ed5b0870624d5683e698270a614`
+
+### Novedades
+- La pantalla ya no se agranda sola: El zoom con dos dedos queda bloqueado en toda la app, así la barra de abajo y los botones no se mueven de su sitio.
+- Mi lista funciona siempre: En Manga, el menú de tres puntos guardaba en Me gusta. Ahora guarda en Mi lista, y el marcador se rellena al guardar.
+- Lupa de Manga más clara: Al abrir el teclado, el texto de ayuda ya no tapa Por título, Por etiqueta y Por autor.
+
 ## v1.1.5 (2026-12-15) — Diseño nuevo, descargas por idioma y una app más rápida
 
 - **APK:** [`Kmaron-v1.1.5-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Android.apk) (68.09 MB)

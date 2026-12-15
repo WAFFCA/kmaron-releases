@@ -1,25 +1,22 @@
 {
   "platform": "android",
-  "versionCode": 10113,
-  "versionName": "1.1.5",
-  "tag": "v1.1.5",
-  "releasedAt": "2026-12-15T15:54:30.500Z",
+  "versionCode": 10114,
+  "versionName": "1.1.6",
+  "tag": "v1.1.6",
+  "releasedAt": "2026-12-15T18:16:05.911Z",
   "mandatory": true,
   "changelog": [
-    "Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.",
-    "Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.",
-    "Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.",
-    "Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.",
-    "Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.",
-    "Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio."
+    "La pantalla ya no se agranda sola: El zoom con dos dedos queda bloqueado en toda la app, así la barra de abajo y los botones no se mueven de su sitio.",
+    "Mi lista funciona siempre: En Manga, el menú de tres puntos guardaba en Me gusta. Ahora guarda en Mi lista, y el marcador se rellena al guardar.",
+    "Lupa de Manga más clara: Al abrir el teclado, el texto de ayuda ya no tapa Por título, Por etiqueta y Por autor."
   ],
   "packageId": "com.kmaronbot.cinema",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.5-Android.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Android.apk",
-  "sha256": "e6aa1cb427f055ee98d3bbea9122297a0fa5375d161368f7abc5a5f8e170ebb7",
-  "sizeBytes": 71398800,
+  "fileName": "Kmaron-v1.1.6-Android.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Android.apk",
+  "sha256": "4af1541b59699b1ab0bec23c0c295cc3e4b63ed5b0870624d5683e698270a614",
+  "sizeBytes": 71399892,
   "sizeHuman": "68.09 MB",
-  "nativeHash": "19482ce54b8794fe50d967bf2bf8adc5f44db533755e00c4518baffab0e0b777",
-  "minVersionCode": 10113
+  "nativeHash": "22cd05edebda94f675e439710f9bce3be137178683d72c1a7acaaec14e856e90",
+  "minVersionCode": 10114
 }

@@ -1,27 +1,30 @@
 {
   "platform": "linux",
-  "versionName": "1.1.6",
-  "tag": "v1.1.6",
-  "releasedAt": "2026-12-19T02:02:07.279Z",
+  "versionName": "1.1.7",
+  "tag": "v1.1.7",
+  "releasedAt": "2026-12-19T18:50:17.102Z",
   "mandatory": true,
   "changelog": [
-    "Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.",
-    "Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.",
-    "Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos."
+    "Ver series, anime y películas juntos: En Kmaroneando, quien pone el video elige cualquier título del catálogo y todos lo ven al mismo segundo. Si pausa, adelanta o atrasa, cambia para todos. Se ve en vertical dentro de la sala o en pantalla completa con el botón de maximizar.",
+    "Pedir canciones, cantar y leer juntos: Propón canciones y vota las de los demás: suena primero la más votada. El turno de poner música se puede pasar o rotar solo. La letra aparece en la sala y en manga todos siguen la misma página.",
+    "Fotos y GIF en el chat: Manda fotos y GIF en el chat de la sala. Si usas datos móviles, en Ajustes puedes hacer que solo se carguen al tocarlas.",
+    "Foto de perfil: En Tu cuenta, ponle a tu perfil una foto, un GIF o un video corto. Se ve en el chat y en la lista de personas de la sala.",
+    "Salas para más tarde: Programa una sala con fecha y hora. Si vinculaste tu número con el bot de WhatsApp, te avisa 10 minutos antes.",
+    "Música, radio y Ajustes: La portada se ve cuadrada y completa, y la radio gira como un disco mientras suena. Ajustes tiene una sección Kmaroneando y ya no tiene la sección Experimental."
   ],
   "arch": "x86_64",
   "deb": {
-    "fileName": "Kmaron-v1.1.6-Linux-amd64.deb",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-amd64.deb",
-    "sha256": "39ccb3a1471acf90f5ff30004d883aaa4c87cf681475adf8d59678e617275321",
-    "sizeBytes": 65838556,
-    "sizeHuman": "62.79 MB"
+    "fileName": "Kmaron-v1.1.7-Linux-amd64.deb",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Linux-amd64.deb",
+    "sha256": "f48ae417776847031222d9f70129f8b56c5a005745d4a5bf071689c625d8c00b",
+    "sizeBytes": 65885830,
+    "sizeHuman": "62.83 MB"
   },
   "appImage": {
-    "fileName": "Kmaron-v1.1.6-Linux-x86_64.AppImage",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-x86_64.AppImage",
-    "sha256": "60da815428d4f50f7a1ddc07e1b6b8170ee592d5272aefe04d54f28ce379bc16",
-    "sizeBytes": 164152512,
-    "sizeHuman": "156.55 MB"
+    "fileName": "Kmaron-v1.1.7-Linux-x86_64.AppImage",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Linux-x86_64.AppImage",
+    "sha256": "77b45d1dc7bf422f330b38e5952d610bc34bb4605412581632465389bcc642f4",
+    "sizeBytes": 164209856,
+    "sizeHuman": "156.60 MB"
   }
 }

@@ -1,20 +1,23 @@
 {
   "platform": "windows",
-  "versionName": "1.1.6",
-  "tag": "v1.1.6",
-  "releasedAt": "2026-12-19T02:02:07.279Z",
+  "versionName": "1.1.7",
+  "tag": "v1.1.7",
+  "releasedAt": "2026-12-19T18:50:17.102Z",
   "mandatory": true,
   "changelog": [
-    "Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.",
-    "Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.",
-    "Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos."
+    "Ver series, anime y películas juntos: En Kmaroneando, quien pone el video elige cualquier título del catálogo y todos lo ven al mismo segundo. Si pausa, adelanta o atrasa, cambia para todos. Se ve en vertical dentro de la sala o en pantalla completa con el botón de maximizar.",
+    "Pedir canciones, cantar y leer juntos: Propón canciones y vota las de los demás: suena primero la más votada. El turno de poner música se puede pasar o rotar solo. La letra aparece en la sala y en manga todos siguen la misma página.",
+    "Fotos y GIF en el chat: Manda fotos y GIF en el chat de la sala. Si usas datos móviles, en Ajustes puedes hacer que solo se carguen al tocarlas.",
+    "Foto de perfil: En Tu cuenta, ponle a tu perfil una foto, un GIF o un video corto. Se ve en el chat y en la lista de personas de la sala.",
+    "Salas para más tarde: Programa una sala con fecha y hora. Si vinculaste tu número con el bot de WhatsApp, te avisa 10 minutos antes.",
+    "Música, radio y Ajustes: La portada se ve cuadrada y completa, y la radio gira como un disco mientras suena. Ajustes tiene una sección Kmaroneando y ya no tiene la sección Experimental."
   ],
   "arch": "x64",
   "installerExe": {
-    "fileName": "Kmaron-v1.1.6-Windows-setup.exe",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Windows-setup.exe",
-    "sha256": "fb00ffbb5fcbfe38c29c58ad2fdb01ec42331e2e07614414188a7d81abd58484",
-    "sizeBytes": 167634349,
-    "sizeHuman": "159.87 MB"
+    "fileName": "Kmaron-v1.1.7-Windows-setup.exe",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Windows-setup.exe",
+    "sha256": "9d46cc0e95076e14098a6841920b816f293a05b18f954b7848b522b535bdcd13",
+    "sizeBytes": 167678204,
+    "sizeHuman": "159.91 MB"
   }
 }

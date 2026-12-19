@@ -1,5 +1,16 @@
 # Kmaron Android TV — Historial de versiones
 
+## v1.1.9 (2026-12-19) — Cambios: arreglos de la 1.1.8 (inicio de sesión, Kmaroneando y actualizaciones)
+
+- **APK:** [`Kmaron-v1.1.9-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-TV.apk) (69.08 MB)
+- **SHA-256:** `4ee3a55301efef0d03fd44abed07be3bf9c38ae0d481e892a37bb787c1b5389b`
+
+### Novedades
+- Inicio de sesión y Kmaroneando vuelven a funcionar: La versión anterior salió sin la dirección del servidor y mostraba «servidor no disponible». Ahora puedes iniciar sesión, crear salas y unirte en Android, TV, Windows y Linux.
+- Actualizar en PC ya no se queda en la versión anterior: En Windows y Linux la app pensaba que seguía en la versión vieja y volvía a pedir la misma actualización. Además, el aviso de actualización ahora tiene el botón «Ahora no».
+- Radio con sus propios ajustes: En la radio, Ajustes ya no muestra Descargar: ahora tiene «Otra emisora», «Apagar en 15, 30 o 60 minutos» y «Compartir». El disco del tocadiscos gira y se nota mientras suena.
+- Portadas en la notificación de música: Ya no salen cuadros negros en la notificación cuando la portada o el logo de la radio tenía fondo transparente.
+
 ## v1.1.7 (2026-12-19) — Cambios: series y anime con amigos, fotos en el chat y foto de perfil
 
 - **APK:** [`Kmaron-v1.1.7-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-TV.apk) (69.08 MB)

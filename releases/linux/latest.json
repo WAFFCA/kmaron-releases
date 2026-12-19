@@ -1,29 +1,27 @@
 {
   "platform": "linux",
-  "versionName": "1.1.7",
-  "tag": "v1.1.7",
-  "releasedAt": "2026-12-19T18:50:17.102Z",
-  "mandatory": true,
+  "versionName": "1.1.9",
+  "tag": "v1.1.9",
+  "releasedAt": "2026-12-19T21:35:36.901Z",
+  "mandatory": false,
   "changelog": [
-    "Ver series, anime y películas juntos: En Kmaroneando, quien pone el video elige cualquier título del catálogo y todos lo ven al mismo segundo. Si pausa, adelanta o atrasa, cambia para todos. Se ve en vertical dentro de la sala o en pantalla completa con el botón de maximizar.",
-    "Pedir canciones, cantar y leer juntos: Propón canciones y vota las de los demás: suena primero la más votada. El turno de poner música se puede pasar o rotar solo. La letra aparece en la sala y en manga todos siguen la misma página.",
-    "Fotos y GIF en el chat: Manda fotos y GIF en el chat de la sala. Si usas datos móviles, en Ajustes puedes hacer que solo se carguen al tocarlas.",
-    "Foto de perfil: En Tu cuenta, ponle a tu perfil una foto, un GIF o un video corto. Se ve en el chat y en la lista de personas de la sala.",
-    "Salas para más tarde: Programa una sala con fecha y hora. Si vinculaste tu número con el bot de WhatsApp, te avisa 10 minutos antes.",
-    "Música, radio y Ajustes: La portada se ve cuadrada y completa, y la radio gira como un disco mientras suena. Ajustes tiene una sección Kmaroneando y ya no tiene la sección Experimental."
+    "Inicio de sesión y Kmaroneando vuelven a funcionar: La versión anterior salió sin la dirección del servidor y mostraba «servidor no disponible». Ahora puedes iniciar sesión, crear salas y unirte en Android, TV, Windows y Linux.",
+    "Actualizar en PC ya no se queda en la versión anterior: En Windows y Linux la app pensaba que seguía en la versión vieja y volvía a pedir la misma actualización. Además, el aviso de actualización ahora tiene el botón «Ahora no».",
+    "Radio con sus propios ajustes: En la radio, Ajustes ya no muestra Descargar: ahora tiene «Otra emisora», «Apagar en 15, 30 o 60 minutos» y «Compartir». El disco del tocadiscos gira y se nota mientras suena.",
+    "Portadas en la notificación de música: Ya no salen cuadros negros en la notificación cuando la portada o el logo de la radio tenía fondo transparente."
   ],
   "arch": "x86_64",
   "deb": {
-    "fileName": "Kmaron-v1.1.7-Linux-amd64.deb",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Linux-amd64.deb",
-    "sha256": "f48ae417776847031222d9f70129f8b56c5a005745d4a5bf071689c625d8c00b",
-    "sizeBytes": 65885830,
-    "sizeHuman": "62.83 MB"
+    "fileName": "Kmaron-v1.1.9-Linux-amd64.deb",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Linux-amd64.deb",
+    "sha256": "39178920f24ca7f7d69503b48da4d138af7360bf93b14f0cdadf0b5f4c1fb521",
+    "sizeBytes": 65888036,
+    "sizeHuman": "62.84 MB"
   },
   "appImage": {
-    "fileName": "Kmaron-v1.1.7-Linux-x86_64.AppImage",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Linux-x86_64.AppImage",
-    "sha256": "77b45d1dc7bf422f330b38e5952d610bc34bb4605412581632465389bcc642f4",
+    "fileName": "Kmaron-v1.1.9-Linux-x86_64.AppImage",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Linux-x86_64.AppImage",
+    "sha256": "1e6fbc4bcbfe2b7f535feb7f4ed4af4ded8b6c3e69376361a5115429e062ca34",
     "sizeBytes": 164209856,
     "sizeHuman": "156.60 MB"
   }

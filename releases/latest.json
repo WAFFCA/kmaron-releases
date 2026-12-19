@@ -1,68 +1,66 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10117,
-  "versionName": "1.1.8",
-  "tag": "v1.1.8",
-  "releasedAt": "2026-12-19T19:04:17.345Z",
-  "mandatory": true,
+  "versionCode": 10118,
+  "versionName": "1.1.9",
+  "tag": "v1.1.9",
+  "releasedAt": "2026-12-19T21:35:36.901Z",
+  "mandatory": false,
   "changelog": [
-    "Ver series, anime y películas juntos: En Kmaroneando, quien pone el video elige cualquier título del catálogo y todos lo ven al mismo segundo. Si pausa, adelanta o atrasa, cambia para todos. Se ve en vertical dentro de la sala o en pantalla completa con el botón de maximizar.",
-    "Pedir canciones, cantar y leer juntos: Propón canciones y vota las de los demás: suena primero la más votada. El turno de poner música se puede pasar o rotar solo. La letra aparece en la sala y en manga todos siguen la misma página.",
-    "Fotos y GIF en el chat: Manda fotos y GIF en el chat de la sala. Si usas datos móviles, en Ajustes puedes hacer que solo se carguen al tocarlas.",
-    "Foto de perfil: En Tu cuenta, ponle a tu perfil una foto, un GIF o un video corto. Se ve en el chat y en la lista de personas de la sala.",
-    "Salas para más tarde: Programa una sala con fecha y hora. Si vinculaste tu número con el bot de WhatsApp, te avisa 10 minutos antes.",
-    "Música, radio y Ajustes: La portada se ve cuadrada y completa, y la radio gira como un disco mientras suena. Ajustes tiene una sección Kmaroneando y ya no tiene la sección Experimental."
+    "Inicio de sesión y Kmaroneando vuelven a funcionar: La versión anterior salió sin la dirección del servidor y mostraba «servidor no disponible». Ahora puedes iniciar sesión, crear salas y unirte en Android, TV, Windows y Linux.",
+    "Actualizar en PC ya no se queda en la versión anterior: En Windows y Linux la app pensaba que seguía en la versión vieja y volvía a pedir la misma actualización. Además, el aviso de actualización ahora tiene el botón «Ahora no».",
+    "Radio con sus propios ajustes: En la radio, Ajustes ya no muestra Descargar: ahora tiene «Otra emisora», «Apagar en 15, 30 o 60 minutos» y «Compartir». El disco del tocadiscos gira y se nota mientras suena.",
+    "Portadas en la notificación de música: Ya no salen cuadros negros en la notificación cuando la portada o el logo de la radio tenía fondo transparente."
   ],
-  "changelogText": "• Ver series, anime y películas juntos: En Kmaroneando, quien pone el video elige cualquier título del catálogo y todos lo ven al mismo segundo. Si pausa, adelanta o atrasa, cambia para todos. Se ve en vertical dentro de la sala o en pantalla completa con el botón de maximizar.\n• Pedir canciones, cantar y leer juntos: Propón canciones y vota las de los demás: suena primero la más votada. El turno de poner música se puede pasar o rotar solo. La letra aparece en la sala y en manga todos siguen la misma página.\n• Fotos y GIF en el chat: Manda fotos y GIF en el chat de la sala. Si usas datos móviles, en Ajustes puedes hacer que solo se carguen al tocarlas.\n• Foto de perfil: En Tu cuenta, ponle a tu perfil una foto, un GIF o un video corto. Se ve en el chat y en la lista de personas de la sala.\n• Salas para más tarde: Programa una sala con fecha y hora. Si vinculaste tu número con el bot de WhatsApp, te avisa 10 minutos antes.\n• Música, radio y Ajustes: La portada se ve cuadrada y completa, y la radio gira como un disco mientras suena. Ajustes tiene una sección Kmaroneando y ya no tiene la sección Experimental.",
+  "changelogText": "• Inicio de sesión y Kmaroneando vuelven a funcionar: La versión anterior salió sin la dirección del servidor y mostraba «servidor no disponible». Ahora puedes iniciar sesión, crear salas y unirte en Android, TV, Windows y Linux.\n• Actualizar en PC ya no se queda en la versión anterior: En Windows y Linux la app pensaba que seguía en la versión vieja y volvía a pedir la misma actualización. Además, el aviso de actualización ahora tiene el botón «Ahora no».\n• Radio con sus propios ajustes: En la radio, Ajustes ya no muestra Descargar: ahora tiene «Otra emisora», «Apagar en 15, 30 o 60 minutos» y «Compartir». El disco del tocadiscos gira y se nota mientras suena.\n• Portadas en la notificación de música: Ya no salen cuadros negros en la notificación cuando la portada o el logo de la radio tenía fondo transparente.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10117,
-    "fileName": "Kmaron-v1.1.8-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.8/Kmaron-v1.1.8-Android.apk",
-    "sha256": "d25f47d5da2a2b121dd527d6f9921e3e4eff16450489322bd8bef6583ebf79d3",
-    "sizeBytes": 72433772,
+    "versionCode": 10118,
+    "fileName": "Kmaron-v1.1.9-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Android.apk",
+    "sha256": "9198e713c33a7e23f2e4dcc111b5e450b05c8c403c4fa8f2ac4ea61c5bad9b80",
+    "sizeBytes": 72435740,
     "sizeHuman": "69.08 MB",
-    "nativeHash": "6b1f2785f30acd76bbad1d967d05318985827234d524c7582ca4899436e6a198",
-    "minVersionCode": 10117
+    "nativeHash": "d03299e3c3db80ef90904da7305a4d6dbabe91d1b9cf19604f865478fbcb3b61",
+    "minVersionCode": 10118
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10116,
-    "fileName": "Kmaron-v1.1.7-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-TV.apk",
-    "sha256": "7661f20e01cdde08e53a27d99588fff2f6825f63bc2a93d7dc6ecf7b9cbc23c6",
-    "sizeBytes": 72433796,
+    "versionCode": 10118,
+    "fileName": "Kmaron-v1.1.9-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-TV.apk",
+    "sha256": "4ee3a55301efef0d03fd44abed07be3bf9c38ae0d481e892a37bb787c1b5389b",
+    "sizeBytes": 72435756,
     "sizeHuman": "69.08 MB",
-    "nativeHash": "6b1f2785f30acd76bbad1d967d05318985827234d524c7582ca4899436e6a198",
-    "minVersionCode": 10116
+    "nativeHash": "d03299e3c3db80ef90904da7305a4d6dbabe91d1b9cf19604f865478fbcb3b61",
+    "minVersionCode": 10118
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.7",
+    "versionName": "1.1.9",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.7-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Windows-setup.exe",
-      "sha256": "9d46cc0e95076e14098a6841920b816f293a05b18f954b7848b522b535bdcd13",
-      "sizeBytes": 167678204,
-      "sizeHuman": "159.91 MB"
+      "fileName": "Kmaron-v1.1.9-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Windows-setup.exe",
+      "sha256": "073d39da35ad9f3e141cf3405d91743b86e730a65f6238dae6edfbf5c10f9be9",
+      "sizeBytes": 167666430,
+      "sizeHuman": "159.90 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.7",
+    "versionName": "1.1.9",
     "deb": {
-      "fileName": "Kmaron-v1.1.7-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Linux-amd64.deb",
-      "sha256": "f48ae417776847031222d9f70129f8b56c5a005745d4a5bf071689c625d8c00b",
-      "sizeBytes": 65885830,
-      "sizeHuman": "62.83 MB"
+      "fileName": "Kmaron-v1.1.9-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Linux-amd64.deb",
+      "sha256": "39178920f24ca7f7d69503b48da4d138af7360bf93b14f0cdadf0b5f4c1fb521",
+      "sizeBytes": 65888036,
+      "sizeHuman": "62.84 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.7-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Linux-x86_64.AppImage",
-      "sha256": "77b45d1dc7bf422f330b38e5952d610bc34bb4605412581632465389bcc642f4",
+      "fileName": "Kmaron-v1.1.9-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Linux-x86_64.AppImage",
+      "sha256": "1e6fbc4bcbfe2b7f535feb7f4ed4af4ded8b6c3e69376361a5115429e062ca34",
       "sizeBytes": 164209856,
       "sizeHuman": "156.60 MB"
     }

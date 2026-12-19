@@ -1,25 +1,23 @@
 {
   "platform": "tv",
-  "versionCode": 10116,
-  "versionName": "1.1.7",
-  "tag": "v1.1.7",
-  "releasedAt": "2026-12-19T18:50:17.102Z",
-  "mandatory": true,
+  "versionCode": 10118,
+  "versionName": "1.1.9",
+  "tag": "v1.1.9",
+  "releasedAt": "2026-12-19T21:35:36.901Z",
+  "mandatory": false,
   "changelog": [
-    "Ver series, anime y películas juntos: En Kmaroneando, quien pone el video elige cualquier título del catálogo y todos lo ven al mismo segundo. Si pausa, adelanta o atrasa, cambia para todos. Se ve en vertical dentro de la sala o en pantalla completa con el botón de maximizar.",
-    "Pedir canciones, cantar y leer juntos: Propón canciones y vota las de los demás: suena primero la más votada. El turno de poner música se puede pasar o rotar solo. La letra aparece en la sala y en manga todos siguen la misma página.",
-    "Fotos y GIF en el chat: Manda fotos y GIF en el chat de la sala. Si usas datos móviles, en Ajustes puedes hacer que solo se carguen al tocarlas.",
-    "Foto de perfil: En Tu cuenta, ponle a tu perfil una foto, un GIF o un video corto. Se ve en el chat y en la lista de personas de la sala.",
-    "Salas para más tarde: Programa una sala con fecha y hora. Si vinculaste tu número con el bot de WhatsApp, te avisa 10 minutos antes.",
-    "Música, radio y Ajustes: La portada se ve cuadrada y completa, y la radio gira como un disco mientras suena. Ajustes tiene una sección Kmaroneando y ya no tiene la sección Experimental."
+    "Inicio de sesión y Kmaroneando vuelven a funcionar: La versión anterior salió sin la dirección del servidor y mostraba «servidor no disponible». Ahora puedes iniciar sesión, crear salas y unirte en Android, TV, Windows y Linux.",
+    "Actualizar en PC ya no se queda en la versión anterior: En Windows y Linux la app pensaba que seguía en la versión vieja y volvía a pedir la misma actualización. Además, el aviso de actualización ahora tiene el botón «Ahora no».",
+    "Radio con sus propios ajustes: En la radio, Ajustes ya no muestra Descargar: ahora tiene «Otra emisora», «Apagar en 15, 30 o 60 minutos» y «Compartir». El disco del tocadiscos gira y se nota mientras suena.",
+    "Portadas en la notificación de música: Ya no salen cuadros negros en la notificación cuando la portada o el logo de la radio tenía fondo transparente."
   ],
   "packageId": "com.kmaronbot.cinema.tv",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.7-TV.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-TV.apk",
-  "sha256": "7661f20e01cdde08e53a27d99588fff2f6825f63bc2a93d7dc6ecf7b9cbc23c6",
-  "sizeBytes": 72433796,
+  "fileName": "Kmaron-v1.1.9-TV.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-TV.apk",
+  "sha256": "4ee3a55301efef0d03fd44abed07be3bf9c38ae0d481e892a37bb787c1b5389b",
+  "sizeBytes": 72435756,
   "sizeHuman": "69.08 MB",
-  "nativeHash": "6b1f2785f30acd76bbad1d967d05318985827234d524c7582ca4899436e6a198",
-  "minVersionCode": 10116
+  "nativeHash": "d03299e3c3db80ef90904da7305a4d6dbabe91d1b9cf19604f865478fbcb3b61",
+  "minVersionCode": 10118
 }

@@ -38,29 +38,29 @@
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.9",
+    "versionName": "1.1.10",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.9-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Windows-setup.exe",
-      "sha256": "073d39da35ad9f3e141cf3405d91743b86e730a65f6238dae6edfbf5c10f9be9",
-      "sizeBytes": 167666430,
+      "fileName": "Kmaron-v1.1.10-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Windows-setup.exe",
+      "sha256": "a721ceb67fe051b09eddd856c80971777437f74116112cdea1bc0c84d4fecbe9",
+      "sizeBytes": 167664870,
       "sizeHuman": "159.90 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.9",
+    "versionName": "1.1.10",
     "deb": {
-      "fileName": "Kmaron-v1.1.9-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Linux-amd64.deb",
-      "sha256": "39178920f24ca7f7d69503b48da4d138af7360bf93b14f0cdadf0b5f4c1fb521",
-      "sizeBytes": 65888036,
+      "fileName": "Kmaron-v1.1.10-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Linux-amd64.deb",
+      "sha256": "9c679ec680734190d765293b7291b2296c9dff64cfdbb430ccfee491aba7a546",
+      "sizeBytes": 65888504,
       "sizeHuman": "62.84 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.9-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Linux-x86_64.AppImage",
-      "sha256": "1e6fbc4bcbfe2b7f535feb7f4ed4af4ded8b6c3e69376361a5115429e062ca34",
+      "fileName": "Kmaron-v1.1.10-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Linux-x86_64.AppImage",
+      "sha256": "ec57972df0f54ced9956e9c89b1c39b960261ac611ecbfb9317be35e272dbb28",
       "sizeBytes": 164209856,
       "sizeHuman": "156.60 MB"
     }

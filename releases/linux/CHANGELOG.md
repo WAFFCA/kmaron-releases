@@ -1,5 +1,16 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.10 (2026-12-19) — Cambios: Windows y Linux muestran la versión correcta
+
+- **Paquete .deb:** [`Kmaron-v1.1.10-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Linux-amd64.deb) (62.84 MB)
+- **SHA-256:** `9c679ec680734190d765293b7291b2296c9dff64cfdbb430ccfee491aba7a546`
+- **AppImage:** [`Kmaron-v1.1.10-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Linux-x86_64.AppImage) (156.60 MB)
+- **SHA-256:** `ec57972df0f54ced9956e9c89b1c39b960261ac611ecbfb9317be35e272dbb28`
+
+### Novedades
+- La versión instalada se ve bien: En Windows y Linux, Ajustes mostraba «1.1.6» aunque tuvieras una versión más nueva. Ahora muestra la versión que tienes instalada.
+- Aviso más claro al actualizar: Al actualizar en PC, Kmaron avisa que se cerrará, se instalará y se volverá a abrir sola, y que no la abras mientras tanto (en un PC lento puede tardar 1 o 2 minutos).
+
 ## v1.1.9 (2026-12-19) — Cambios: arreglos de la 1.1.8 (inicio de sesión, Kmaroneando y actualizaciones)
 
 - **Paquete .deb:** [`Kmaron-v1.1.9-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Linux-amd64.deb) (62.84 MB)

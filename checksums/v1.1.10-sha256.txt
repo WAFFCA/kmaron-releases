@@ -1,0 +1,3 @@
+a721ceb67fe051b09eddd856c80971777437f74116112cdea1bc0c84d4fecbe9  Kmaron-v1.1.10-Windows-setup.exe
+9c679ec680734190d765293b7291b2296c9dff64cfdbb430ccfee491aba7a546  Kmaron-v1.1.10-Linux-amd64.deb
+ec57972df0f54ced9956e9c89b1c39b960261ac611ecbfb9317be35e272dbb28  Kmaron-v1.1.10-Linux-x86_64.AppImage

@@ -1,21 +1,19 @@
 {
   "platform": "windows",
-  "versionName": "1.1.9",
-  "tag": "v1.1.9",
-  "releasedAt": "2026-12-19T21:35:36.901Z",
+  "versionName": "1.1.10",
+  "tag": "v1.1.10",
+  "releasedAt": "2026-12-19T23:04:27.022Z",
   "mandatory": false,
   "changelog": [
-    "Inicio de sesión y Kmaroneando vuelven a funcionar: La versión anterior salió sin la dirección del servidor y mostraba «servidor no disponible». Ahora puedes iniciar sesión, crear salas y unirte en Android, TV, Windows y Linux.",
-    "Actualizar en PC ya no se queda en la versión anterior: En Windows y Linux la app pensaba que seguía en la versión vieja y volvía a pedir la misma actualización. Además, el aviso de actualización ahora tiene el botón «Ahora no».",
-    "Radio con sus propios ajustes: En la radio, Ajustes ya no muestra Descargar: ahora tiene «Otra emisora», «Apagar en 15, 30 o 60 minutos» y «Compartir». El disco del tocadiscos gira y se nota mientras suena.",
-    "Portadas en la notificación de música: Ya no salen cuadros negros en la notificación cuando la portada o el logo de la radio tenía fondo transparente."
+    "La versión instalada se ve bien: En Windows y Linux, Ajustes mostraba «1.1.6» aunque tuvieras una versión más nueva. Ahora muestra la versión que tienes instalada.",
+    "Aviso más claro al actualizar: Al actualizar en PC, Kmaron avisa que se cerrará, se instalará y se volverá a abrir sola, y que no la abras mientras tanto (en un PC lento puede tardar 1 o 2 minutos)."
   ],
   "arch": "x64",
   "installerExe": {
-    "fileName": "Kmaron-v1.1.9-Windows-setup.exe",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Windows-setup.exe",
-    "sha256": "073d39da35ad9f3e141cf3405d91743b86e730a65f6238dae6edfbf5c10f9be9",
-    "sizeBytes": 167666430,
+    "fileName": "Kmaron-v1.1.10-Windows-setup.exe",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Windows-setup.exe",
+    "sha256": "a721ceb67fe051b09eddd856c80971777437f74116112cdea1bc0c84d4fecbe9",
+    "sizeBytes": 167664870,
     "sizeHuman": "159.90 MB"
   }
 }

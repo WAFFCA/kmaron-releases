@@ -1,5 +1,14 @@
 # Kmaron Windows — Historial de versiones
 
+## v1.1.10 (2026-12-19) — Cambios: Windows y Linux muestran la versión correcta
+
+- **Instalador EXE:** [`Kmaron-v1.1.10-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Windows-setup.exe) (159.90 MB)
+- **SHA-256:** `a721ceb67fe051b09eddd856c80971777437f74116112cdea1bc0c84d4fecbe9`
+
+### Novedades
+- La versión instalada se ve bien: En Windows y Linux, Ajustes mostraba «1.1.6» aunque tuvieras una versión más nueva. Ahora muestra la versión que tienes instalada.
+- Aviso más claro al actualizar: Al actualizar en PC, Kmaron avisa que se cerrará, se instalará y se volverá a abrir sola, y que no la abras mientras tanto (en un PC lento puede tardar 1 o 2 minutos).
+
 ## v1.1.9 (2026-12-19) — Cambios: arreglos de la 1.1.8 (inicio de sesión, Kmaroneando y actualizaciones)
 
 - **Instalador EXE:** [`Kmaron-v1.1.9-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Windows-setup.exe) (159.90 MB)

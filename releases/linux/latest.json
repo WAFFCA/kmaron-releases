@@ -1,27 +1,25 @@
 {
   "platform": "linux",
-  "versionName": "1.1.9",
-  "tag": "v1.1.9",
-  "releasedAt": "2026-12-19T21:35:36.901Z",
+  "versionName": "1.1.10",
+  "tag": "v1.1.10",
+  "releasedAt": "2026-12-19T23:04:27.022Z",
   "mandatory": false,
   "changelog": [
-    "Inicio de sesión y Kmaroneando vuelven a funcionar: La versión anterior salió sin la dirección del servidor y mostraba «servidor no disponible». Ahora puedes iniciar sesión, crear salas y unirte en Android, TV, Windows y Linux.",
-    "Actualizar en PC ya no se queda en la versión anterior: En Windows y Linux la app pensaba que seguía en la versión vieja y volvía a pedir la misma actualización. Además, el aviso de actualización ahora tiene el botón «Ahora no».",
-    "Radio con sus propios ajustes: En la radio, Ajustes ya no muestra Descargar: ahora tiene «Otra emisora», «Apagar en 15, 30 o 60 minutos» y «Compartir». El disco del tocadiscos gira y se nota mientras suena.",
-    "Portadas en la notificación de música: Ya no salen cuadros negros en la notificación cuando la portada o el logo de la radio tenía fondo transparente."
+    "La versión instalada se ve bien: En Windows y Linux, Ajustes mostraba «1.1.6» aunque tuvieras una versión más nueva. Ahora muestra la versión que tienes instalada.",
+    "Aviso más claro al actualizar: Al actualizar en PC, Kmaron avisa que se cerrará, se instalará y se volverá a abrir sola, y que no la abras mientras tanto (en un PC lento puede tardar 1 o 2 minutos)."
   ],
   "arch": "x86_64",
   "deb": {
-    "fileName": "Kmaron-v1.1.9-Linux-amd64.deb",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Linux-amd64.deb",
-    "sha256": "39178920f24ca7f7d69503b48da4d138af7360bf93b14f0cdadf0b5f4c1fb521",
-    "sizeBytes": 65888036,
+    "fileName": "Kmaron-v1.1.10-Linux-amd64.deb",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Linux-amd64.deb",
+    "sha256": "9c679ec680734190d765293b7291b2296c9dff64cfdbb430ccfee491aba7a546",
+    "sizeBytes": 65888504,
     "sizeHuman": "62.84 MB"
   },
   "appImage": {
-    "fileName": "Kmaron-v1.1.9-Linux-x86_64.AppImage",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Linux-x86_64.AppImage",
-    "sha256": "1e6fbc4bcbfe2b7f535feb7f4ed4af4ded8b6c3e69376361a5115429e062ca34",
+    "fileName": "Kmaron-v1.1.10-Linux-x86_64.AppImage",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Linux-x86_64.AppImage",
+    "sha256": "ec57972df0f54ced9956e9c89b1c39b960261ac611ecbfb9317be35e272dbb28",
     "sizeBytes": 164209856,
     "sizeHuman": "156.60 MB"
   }

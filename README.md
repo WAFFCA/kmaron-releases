@@ -7,21 +7,21 @@ Música, películas, series, anime y manga en un solo lugar, con la misma app en
 
 ---
 
-## Descarga rápida — Última versión (`v1.1.7`)
+## Descarga rápida — Última versión (`v1.1.8`)
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.7-Android.apk` | 69.05 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Android.apk) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.8-Android.apk` | 69.08 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.8/Kmaron-v1.1.8-Android.apk) |
 | **Android TV / Google TV** | `Kmaron-v1.1.7-TV.apk` | 69.08 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-TV.apk) |
 | **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.7-Windows-setup.exe` | 159.91 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Windows-setup.exe) |
 | **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.7-Linux-amd64.deb` | 62.83 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Linux-amd64.deb) |
 | **Linux (cualquier distribución)** | `Kmaron-v1.1.7-Linux-x86_64.AppImage` | 156.60 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Linux-x86_64.AppImage) |
 
-Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.7](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.7)
+Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.8](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.8)
 
 ---
 
-## Novedades de `v1.1.7` — Cambios: series y anime con amigos, fotos en el chat y foto de perfil
+## Novedades de `v1.1.8` — Cambios: series y anime con amigos, fotos en el chat y foto de perfil
 
 - Ver series, anime y películas juntos: En Kmaroneando, quien pone el video elige cualquier título del catálogo y todos lo ven al mismo segundo. Si pausa, adelanta o atrasa, cambia para todos. Se ve en vertical dentro de la sala o en pantalla completa con el botón de maximizar.
 - Pedir canciones, cantar y leer juntos: Propón canciones y vota las de los demás: suena primero la más votada. El turno de poner música se puede pasar o rotar solo. La letra aparece en la sala y en manga todos siguen la misma página.
@@ -69,17 +69,17 @@ kmaron-releases/
 │   ├── windows/              # latest.json + CHANGELOG.md (EXE y MSI)
 │   └── linux/                # latest.json + CHANGELOG.md (.deb y AppImage)
 └── checksums/
-    └── v1.1.7-sha256.txt     # Hashes SHA-256 verificables
+    └── v1.1.8-sha256.txt     # Hashes SHA-256 verificables
 ```
 
 ---
 
 ## Verificación de integridad (SHA-256)
 
-Consulta [`checksums/v1.1.7-sha256.txt`](checksums/v1.1.7-sha256.txt) o valida el archivo descargado:
+Consulta [`checksums/v1.1.8-sha256.txt`](checksums/v1.1.8-sha256.txt) o valida el archivo descargado:
 
 ```powershell
-Get-FileHash .\Kmaron-v1.1.7-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.1.8-Android.apk -Algorithm SHA256
 ```
 ```bash
 sha256sum Kmaron-v1.1.7-Linux-amd64.deb

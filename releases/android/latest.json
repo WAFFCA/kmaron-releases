@@ -1,9 +1,9 @@
 {
   "platform": "android",
-  "versionCode": 10116,
-  "versionName": "1.1.7",
-  "tag": "v1.1.7",
-  "releasedAt": "2026-12-19T18:50:17.102Z",
+  "versionCode": 10117,
+  "versionName": "1.1.8",
+  "tag": "v1.1.8",
+  "releasedAt": "2026-12-19T19:04:17.345Z",
   "mandatory": true,
   "changelog": [
     "Ver series, anime y películas juntos: En Kmaroneando, quien pone el video elige cualquier título del catálogo y todos lo ven al mismo segundo. Si pausa, adelanta o atrasa, cambia para todos. Se ve en vertical dentro de la sala o en pantalla completa con el botón de maximizar.",
@@ -15,11 +15,11 @@
   ],
   "packageId": "com.kmaronbot.cinema",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.7-Android.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Android.apk",
-  "sha256": "ef54d091b22da3186875d5828134464016a3f880d6b2dc8b3f1f50792c47ca87",
-  "sizeBytes": 72402441,
-  "sizeHuman": "69.05 MB",
+  "fileName": "Kmaron-v1.1.8-Android.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.8/Kmaron-v1.1.8-Android.apk",
+  "sha256": "d25f47d5da2a2b121dd527d6f9921e3e4eff16450489322bd8bef6583ebf79d3",
+  "sizeBytes": 72433772,
+  "sizeHuman": "69.08 MB",
   "nativeHash": "6b1f2785f30acd76bbad1d967d05318985827234d524c7582ca4899436e6a198",
-  "minVersionCode": 10116
+  "minVersionCode": 10117
 }

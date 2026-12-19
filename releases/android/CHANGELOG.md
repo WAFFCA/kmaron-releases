@@ -1,5 +1,18 @@
 # Kmaron Android — Historial de versiones
 
+## v1.1.8 (2026-12-19) — Cambios: series y anime con amigos, fotos en el chat y foto de perfil
+
+- **APK:** [`Kmaron-v1.1.8-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.8/Kmaron-v1.1.8-Android.apk) (69.08 MB)
+- **SHA-256:** `d25f47d5da2a2b121dd527d6f9921e3e4eff16450489322bd8bef6583ebf79d3`
+
+### Novedades
+- Ver series, anime y películas juntos: En Kmaroneando, quien pone el video elige cualquier título del catálogo y todos lo ven al mismo segundo. Si pausa, adelanta o atrasa, cambia para todos. Se ve en vertical dentro de la sala o en pantalla completa con el botón de maximizar.
+- Pedir canciones, cantar y leer juntos: Propón canciones y vota las de los demás: suena primero la más votada. El turno de poner música se puede pasar o rotar solo. La letra aparece en la sala y en manga todos siguen la misma página.
+- Fotos y GIF en el chat: Manda fotos y GIF en el chat de la sala. Si usas datos móviles, en Ajustes puedes hacer que solo se carguen al tocarlas.
+- Foto de perfil: En Tu cuenta, ponle a tu perfil una foto, un GIF o un video corto. Se ve en el chat y en la lista de personas de la sala.
+- Salas para más tarde: Programa una sala con fecha y hora. Si vinculaste tu número con el bot de WhatsApp, te avisa 10 minutos antes.
+- Música, radio y Ajustes: La portada se ve cuadrada y completa, y la radio gira como un disco mientras suena. Ajustes tiene una sección Kmaroneando y ya no tiene la sección Experimental.
+
 ## v1.1.7 (2026-12-19) — Cambios: series y anime con amigos, fotos en el chat y foto de perfil
 
 - **APK:** [`Kmaron-v1.1.7-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Android.apk) (69.05 MB)

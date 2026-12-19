@@ -1,5 +1,15 @@
 # Kmaron Android — Historial de versiones
 
+## v1.1.7 (2026-12-19) — Cuenta Kmaron, Kmaroneando y TV en vivo
+
+- **APK:** [`Kmaron-v1.1.7-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Android.apk) (69.05 MB)
+- **SHA-256:** `ef54d091b22da3186875d5828134464016a3f880d6b2dc8b3f1f50792c47ca87`
+
+### Novedades
+- Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.
+- Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.
+- Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos.
+
 ## v1.1.6 (2026-12-19) — Cuenta Kmaron, Kmaroneando y TV en vivo
 
 - **APK:** [`Kmaron-v1.1.6-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Android.apk) (68.09 MB)

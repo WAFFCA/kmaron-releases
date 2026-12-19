@@ -1,9 +1,9 @@
 {
   "platform": "android",
-  "versionCode": 10114,
-  "versionName": "1.1.6",
-  "tag": "v1.1.6",
-  "releasedAt": "2026-12-19T02:02:07.279Z",
+  "versionCode": 10116,
+  "versionName": "1.1.7",
+  "tag": "v1.1.7",
+  "releasedAt": "2026-12-19T02:57:28.000Z",
   "mandatory": true,
   "changelog": [
     "Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.",
@@ -12,11 +12,11 @@
   ],
   "packageId": "com.kmaronbot.cinema",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.6-Android.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Android.apk",
-  "sha256": "4af1541b59699b1ab0bec23c0c295cc3e4b63ed5b0870624d5683e698270a614",
-  "sizeBytes": 71399892,
-  "sizeHuman": "68.09 MB",
-  "nativeHash": "22cd05edebda94f675e439710f9bce3be137178683d72c1a7acaaec14e856e90",
-  "minVersionCode": 10114
+  "fileName": "Kmaron-v1.1.7-Android.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Android.apk",
+  "sha256": "ef54d091b22da3186875d5828134464016a3f880d6b2dc8b3f1f50792c47ca87",
+  "sizeBytes": 72402441,
+  "sizeHuman": "69.05 MB",
+  "nativeHash": "7cd75eb41a0c8c31c5e8101aed0b465b1789a40cc784aee5d41b59b5b011f0cd",
+  "minVersionCode": 10116
 }

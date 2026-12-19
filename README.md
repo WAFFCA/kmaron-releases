@@ -7,21 +7,21 @@ Música, películas, series, anime y manga en un solo lugar, con la misma app en
 
 ---
 
-## Descarga rápida — Última versión (`v1.1.6`)
+## Descarga rápida — Última versión (`v1.1.7`)
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.6-Android.apk` | 68.09 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Android.apk) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.7-Android.apk` | 69.05 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.7/Kmaron-v1.1.7-Android.apk) |
 | **Android TV / Google TV** | `Kmaron-v1.1.6-TV.apk` | 69.05 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-TV.apk) |
 | **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.6-Windows-setup.exe` | 159.87 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Windows-setup.exe) |
 | **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.6-Linux-amd64.deb` | 62.79 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-amd64.deb) |
 | **Linux (cualquier distribución)** | `Kmaron-v1.1.6-Linux-x86_64.AppImage` | 156.55 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-x86_64.AppImage) |
 
-Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.6](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.6)
+Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.7](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.7)
 
 ---
 
-## Novedades de `v1.1.6` — Cuenta Kmaron, Kmaroneando y TV en vivo
+## Novedades de `v1.1.7` — Cuenta Kmaron, Kmaroneando y TV en vivo
 
 - Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.
 - Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.
@@ -66,18 +66,18 @@ kmaron-releases/
 │   ├── windows/              # latest.json + CHANGELOG.md (EXE y MSI)
 │   └── linux/                # latest.json + CHANGELOG.md (.deb y AppImage)
 └── checksums/
-    └── v1.1.6-sha256.txt     # Hashes SHA-256 verificables
+    └── v1.1.7-sha256.txt     # Hashes SHA-256 verificables
 ```
 
 ---
 
 ## Verificación de integridad (SHA-256)
 
-Consulta [`checksums/v1.1.6-sha256.txt`](checksums/v1.1.6-sha256.txt) o valida el archivo descargado:
+Consulta [`checksums/v1.1.7-sha256.txt`](checksums/v1.1.7-sha256.txt) o valida el archivo descargado:
 
 ```powershell
-Get-FileHash .\Kmaron-v1.1.6-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.1.7-Android.apk -Algorithm SHA256
 ```
 ```bash
-sha256sum Kmaron-v1.1.6-Linux-amd64.deb
+sha256sum Kmaron-v1.1.7-Linux-amd64.deb
 ```

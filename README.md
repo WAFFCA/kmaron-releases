@@ -12,34 +12,34 @@ Música, películas, series, anime y manga en un solo lugar, con la misma app en
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
 | **Android (Teléfono / Tablet)** | `Kmaron-v1.1.6-Android.apk` | 68.09 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Android.apk) |
-| **Android TV / Google TV** | `Kmaron-v1.1.5-TV.apk` | 68.09 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-TV.apk) |
-| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.5-Windows-setup.exe` | 159.15 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Windows-setup.exe) |
-| **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.5-Linux-amd64.deb` | 62.09 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-amd64.deb) |
-| **Linux (cualquier distribución)** | `Kmaron-v1.1.5-Linux-x86_64.AppImage` | 155.86 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-x86_64.AppImage) |
+| **Android TV / Google TV** | `Kmaron-v1.1.6-TV.apk` | 69.05 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-TV.apk) |
+| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.6-Windows-setup.exe` | 159.87 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Windows-setup.exe) |
+| **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.6-Linux-amd64.deb` | 62.79 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-amd64.deb) |
+| **Linux (cualquier distribución)** | `Kmaron-v1.1.6-Linux-x86_64.AppImage` | 156.55 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-x86_64.AppImage) |
 
 Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.6](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.6)
 
 ---
 
-## Novedades de `v1.1.6` — Arreglos para Android
+## Novedades de `v1.1.6` — Cuenta Kmaron, Kmaroneando y TV en vivo
 
-- La pantalla ya no se agranda sola: El zoom con dos dedos queda bloqueado en toda la app, así la barra de abajo y los botones no se mueven de su sitio.
-- Mi lista funciona siempre: En Manga, el menú de tres puntos guardaba en Me gusta. Ahora guarda en Mi lista, y el marcador se rellena al guardar.
-- Lupa de Manga más clara: Al abrir el teclado, el texto de ayuda ya no tapa Por título, Por etiqueta y Por autor.
+- Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.
+- Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.
+- Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos.
 
 ---
 
 ## Instalación
 
 - **Android / Android TV:** instala el APK (permite "Instalar apps desconocidas" la primera vez). Puedes instalarlo encima de la versión anterior y conservas tus datos.
-- **Windows:** ejecuta `Kmaron-v1.1.5-Windows-setup.exe`. Se instala encima de la versión anterior sin duplicarla y conserva tus playlists, descargas y ajustes.
+- **Windows:** ejecuta `Kmaron-v1.1.6-Windows-setup.exe`. Se instala encima de la versión anterior sin duplicarla y conserva tus playlists, descargas y ajustes.
 - **Linux (.deb):**
   ```bash
-  sudo apt install ./Kmaron-v1.1.5-Linux-amd64.deb
+  sudo apt install ./Kmaron-v1.1.6-Linux-amd64.deb
   ```
 - **Linux (AppImage):**
   ```bash
-  chmod +x Kmaron-v1.1.5-Linux-x86_64.AppImage && ./Kmaron-v1.1.5-Linux-x86_64.AppImage
+  chmod +x Kmaron-v1.1.6-Linux-x86_64.AppImage && ./Kmaron-v1.1.6-Linux-x86_64.AppImage
   ```
   Kmaron para Linux usa `ffmpeg` y `yt-dlp` del sistema (`sudo apt install ffmpeg yt-dlp`).
 

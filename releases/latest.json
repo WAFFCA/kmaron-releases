@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10114,
+  "versionCode": 10115,
   "versionName": "1.1.6",
   "tag": "v1.1.6",
-  "releasedAt": "2026-12-15T18:16:05.911Z",
+  "releasedAt": "2026-12-19T02:02:07.279Z",
   "mandatory": true,
   "changelog": [
-    "La pantalla ya no se agranda sola: El zoom con dos dedos queda bloqueado en toda la app, así la barra de abajo y los botones no se mueven de su sitio.",
-    "Mi lista funciona siempre: En Manga, el menú de tres puntos guardaba en Me gusta. Ahora guarda en Mi lista, y el marcador se rellena al guardar.",
-    "Lupa de Manga más clara: Al abrir el teclado, el texto de ayuda ya no tapa Por título, Por etiqueta y Por autor."
+    "Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.",
+    "Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.",
+    "Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos."
   ],
-  "changelogText": "• La pantalla ya no se agranda sola: El zoom con dos dedos queda bloqueado en toda la app, así la barra de abajo y los botones no se mueven de su sitio.\n• Mi lista funciona siempre: En Manga, el menú de tres puntos guardaba en Me gusta. Ahora guarda en Mi lista, y el marcador se rellena al guardar.\n• Lupa de Manga más clara: Al abrir el teclado, el texto de ayuda ya no tapa Por título, Por etiqueta y Por autor.",
+  "changelogText": "• Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.\n• Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.\n• Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
@@ -26,42 +26,42 @@
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10113,
-    "fileName": "Kmaron-v1.1.5-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-TV.apk",
-    "sha256": "26f9e1c68bc053a573c44731e23214b38299522ee4b4307fa7fd819160cb55e6",
-    "sizeBytes": 71398820,
-    "sizeHuman": "68.09 MB",
-    "nativeHash": "19482ce54b8794fe50d967bf2bf8adc5f44db533755e00c4518baffab0e0b777",
-    "minVersionCode": 10113
+    "versionCode": 10115,
+    "fileName": "Kmaron-v1.1.6-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-TV.apk",
+    "sha256": "28ef6984837b382e21bfa83e0a2a336b4d5f94459ffe0d62070c019f3e2b5227",
+    "sizeBytes": 72402477,
+    "sizeHuman": "69.05 MB",
+    "nativeHash": "7cd75eb41a0c8c31c5e8101aed0b465b1789a40cc784aee5d41b59b5b011f0cd",
+    "minVersionCode": 10115
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.5",
+    "versionName": "1.1.6",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.5-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Windows-setup.exe",
-      "sha256": "8f464b9157343eb01f647f104cea79f216908ce71cdb6c75281425160f349f2c",
-      "sizeBytes": 166881570,
-      "sizeHuman": "159.15 MB"
+      "fileName": "Kmaron-v1.1.6-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Windows-setup.exe",
+      "sha256": "fb00ffbb5fcbfe38c29c58ad2fdb01ec42331e2e07614414188a7d81abd58484",
+      "sizeBytes": 167634349,
+      "sizeHuman": "159.87 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.5",
+    "versionName": "1.1.6",
     "deb": {
-      "fileName": "Kmaron-v1.1.5-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-amd64.deb",
-      "sha256": "cb5c7b8421ad7efc271ca9e9f2d526fb31360518653d3b99b623108ad567dc1c",
-      "sizeBytes": 65111284,
-      "sizeHuman": "62.09 MB"
+      "fileName": "Kmaron-v1.1.6-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-amd64.deb",
+      "sha256": "39ccb3a1471acf90f5ff30004d883aaa4c87cf681475adf8d59678e617275321",
+      "sizeBytes": 65838556,
+      "sizeHuman": "62.79 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.5-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-x86_64.AppImage",
-      "sha256": "15bb9195e134fcff9bf3eabd4d3f6a942feec0cd497c29043310aece2572c002",
-      "sizeBytes": 163431616,
-      "sizeHuman": "155.86 MB"
+      "fileName": "Kmaron-v1.1.6-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-x86_64.AppImage",
+      "sha256": "60da815428d4f50f7a1ddc07e1b6b8170ee592d5272aefe04d54f28ce379bc16",
+      "sizeBytes": 164152512,
+      "sizeHuman": "156.55 MB"
     }
   }
 }

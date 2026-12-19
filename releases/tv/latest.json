@@ -1,25 +1,22 @@
 {
   "platform": "tv",
-  "versionCode": 10113,
-  "versionName": "1.1.5",
-  "tag": "v1.1.5",
-  "releasedAt": "2026-12-15T15:54:30.500Z",
+  "versionCode": 10115,
+  "versionName": "1.1.6",
+  "tag": "v1.1.6",
+  "releasedAt": "2026-12-19T02:02:07.279Z",
   "mandatory": true,
   "changelog": [
-    "Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.",
-    "Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.",
-    "Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.",
-    "Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.",
-    "Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.",
-    "Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio."
+    "Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.",
+    "Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.",
+    "Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos."
   ],
   "packageId": "com.kmaronbot.cinema.tv",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.5-TV.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-TV.apk",
-  "sha256": "26f9e1c68bc053a573c44731e23214b38299522ee4b4307fa7fd819160cb55e6",
-  "sizeBytes": 71398820,
-  "sizeHuman": "68.09 MB",
-  "nativeHash": "19482ce54b8794fe50d967bf2bf8adc5f44db533755e00c4518baffab0e0b777",
-  "minVersionCode": 10113
+  "fileName": "Kmaron-v1.1.6-TV.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-TV.apk",
+  "sha256": "28ef6984837b382e21bfa83e0a2a336b4d5f94459ffe0d62070c019f3e2b5227",
+  "sizeBytes": 72402477,
+  "sizeHuman": "69.05 MB",
+  "nativeHash": "7cd75eb41a0c8c31c5e8101aed0b465b1789a40cc784aee5d41b59b5b011f0cd",
+  "minVersionCode": 10115
 }

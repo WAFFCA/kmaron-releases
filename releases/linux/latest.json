@@ -1,30 +1,27 @@
 {
   "platform": "linux",
-  "versionName": "1.1.5",
-  "tag": "v1.1.5",
-  "releasedAt": "2026-12-15T15:54:30.500Z",
+  "versionName": "1.1.6",
+  "tag": "v1.1.6",
+  "releasedAt": "2026-12-19T02:02:07.279Z",
   "mandatory": true,
   "changelog": [
-    "Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.",
-    "Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.",
-    "Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.",
-    "Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.",
-    "Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.",
-    "Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio."
+    "Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.",
+    "Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.",
+    "Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos."
   ],
   "arch": "x86_64",
   "deb": {
-    "fileName": "Kmaron-v1.1.5-Linux-amd64.deb",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-amd64.deb",
-    "sha256": "cb5c7b8421ad7efc271ca9e9f2d526fb31360518653d3b99b623108ad567dc1c",
-    "sizeBytes": 65111284,
-    "sizeHuman": "62.09 MB"
+    "fileName": "Kmaron-v1.1.6-Linux-amd64.deb",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-amd64.deb",
+    "sha256": "39ccb3a1471acf90f5ff30004d883aaa4c87cf681475adf8d59678e617275321",
+    "sizeBytes": 65838556,
+    "sizeHuman": "62.79 MB"
   },
   "appImage": {
-    "fileName": "Kmaron-v1.1.5-Linux-x86_64.AppImage",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-x86_64.AppImage",
-    "sha256": "15bb9195e134fcff9bf3eabd4d3f6a942feec0cd497c29043310aece2572c002",
-    "sizeBytes": 163431616,
-    "sizeHuman": "155.86 MB"
+    "fileName": "Kmaron-v1.1.6-Linux-x86_64.AppImage",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-x86_64.AppImage",
+    "sha256": "60da815428d4f50f7a1ddc07e1b6b8170ee592d5272aefe04d54f28ce379bc16",
+    "sizeBytes": 164152512,
+    "sizeHuman": "156.55 MB"
   }
 }

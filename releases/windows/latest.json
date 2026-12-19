@@ -1,23 +1,20 @@
 {
   "platform": "windows",
-  "versionName": "1.1.5",
-  "tag": "v1.1.5",
-  "releasedAt": "2026-12-15T15:54:30.500Z",
+  "versionName": "1.1.6",
+  "tag": "v1.1.6",
+  "releasedAt": "2026-12-19T02:02:07.279Z",
   "mandatory": true,
   "changelog": [
-    "Descarga en tu idioma y con la red que elijas: Escoge el idioma al bajar un video y decide en Ajustes si descargas solo con WiFi. Con datos móviles, la app pregunta antes.",
-    "Colores nuevos y más rápida: Turquesa en Música, violeta en Video y verde en Manga. Las portadas pesan menos al desplazarte, sobre todo en la PC.",
-    "Lupas arregladas: La de Video guarda y muestra tus búsquedas, Manga y Video ya tienen lupa en la PC y lo que escribes reemplaza la búsqueda anterior.",
-    "Música más clara: Música local, Seguir escuchando y el reproductor rediseñados. Aleatorio y Repetir se pintan al activarlos.",
-    "Portadas y banners nítidos: Se usa la imagen más grande disponible, y Continuar leyendo y Descargas muestran las portadas completas.",
-    "Actualizaciones y PC: Android reutiliza la actualización ya descargada en lugar de bajarla otra vez. En la PC, la ventana cabe en la pantalla y los botones del video quedan en su sitio."
+    "Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.",
+    "Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.",
+    "Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos."
   ],
   "arch": "x64",
   "installerExe": {
-    "fileName": "Kmaron-v1.1.5-Windows-setup.exe",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Windows-setup.exe",
-    "sha256": "8f464b9157343eb01f647f104cea79f216908ce71cdb6c75281425160f349f2c",
-    "sizeBytes": 166881570,
-    "sizeHuman": "159.15 MB"
+    "fileName": "Kmaron-v1.1.6-Windows-setup.exe",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Windows-setup.exe",
+    "sha256": "fb00ffbb5fcbfe38c29c58ad2fdb01ec42331e2e07614414188a7d81abd58484",
+    "sizeBytes": 167634349,
+    "sizeHuman": "159.87 MB"
   }
 }

@@ -1,5 +1,17 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.6 (2026-12-19) — Cuenta Kmaron, Kmaroneando y TV en vivo
+
+- **Paquete .deb:** [`Kmaron-v1.1.6-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-amd64.deb) (62.79 MB)
+- **SHA-256:** `39ccb3a1471acf90f5ff30004d883aaa4c87cf681475adf8d59678e617275321`
+- **AppImage:** [`Kmaron-v1.1.6-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.6/Kmaron-v1.1.6-Linux-x86_64.AppImage) (156.55 MB)
+- **SHA-256:** `60da815428d4f50f7a1ddc07e1b6b8170ee592d5272aefe04d54f28ce379bc16`
+
+### Novedades
+- Tu cuenta Kmaron en todos tus equipos: Crea tu cuenta con usuario y contraseña. Tus Me gusta, historial, Mi lista, listas y favoritos de manga se sincronizan solos entre teléfono, TV y PC.
+- Sigue la música donde la dejaste: Abre la app en otro equipo y toca «Continuar aquí»: la canción sigue en el mismo segundo.
+- Kmaroneando y TV en vivo: Nueva sección para escuchar música con amigos al mismo tiempo, con chat. Y los canales en vivo ahora se ven como canales, con los de tu país incluidos.
+
 ## v1.1.5 (2026-12-15) — Diseño nuevo, descargas por idioma y una app más rápida
 
 - **Paquete .deb:** [`Kmaron-v1.1.5-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.5/Kmaron-v1.1.5-Linux-amd64.deb) (62.09 MB)

@@ -1,68 +1,70 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10118,
-  "versionName": "1.1.9",
-  "tag": "v1.1.9",
-  "releasedAt": "2026-12-19T21:35:36.901Z",
+  "versionCode": 10119,
+  "versionName": "1.1.10",
+  "tag": "v1.1.11",
+  "releasedAt": "2026-12-21T03:28:46.244Z",
   "mandatory": false,
   "changelog": [
-    "Inicio de sesión y Kmaroneando vuelven a funcionar: La versión anterior salió sin la dirección del servidor y mostraba «servidor no disponible». Ahora puedes iniciar sesión, crear salas y unirte en Android, TV, Windows y Linux.",
-    "Actualizar en PC ya no se queda en la versión anterior: En Windows y Linux la app pensaba que seguía en la versión vieja y volvía a pedir la misma actualización. Además, el aviso de actualización ahora tiene el botón «Ahora no».",
-    "Radio con sus propios ajustes: En la radio, Ajustes ya no muestra Descargar: ahora tiene «Otra emisora», «Apagar en 15, 30 o 60 minutos» y «Compartir». El disco del tocadiscos gira y se nota mientras suena.",
-    "Portadas en la notificación de música: Ya no salen cuadros negros en la notificación cuando la portada o el logo de la radio tenía fondo transparente."
+    "Saltar el opening: En anime aparece «Saltar intro» justo durante el opening y te lleva al final exacto. En las demás series aparece «Saltar 85 s» al empezar el capítulo; si lo usas, Kmaron recuerda dónde termina la intro y en los siguientes capítulos de esa temporada te ofrece el salto exacto.",
+    "Kmaroneando sin saltos ni pantallas congeladas: Con internet lento el video o la música ya no se queda quieto ni salta a cada rato: Kmaron espera a que cargue y solo corrige cuando de verdad vas atrasado. Los turnos de DJ ya no se pasan en bucle y un usuario expulsado no puede volver a entrar a la misma sala.",
+    "Español Latino primero: Las series y películas que tienen Latino y Castellano ahora muestran los dos y eligen Latino por defecto. El portugués ya no aparece como «español». Si un servidor falla, el de respaldo usa sus propios enlaces y no repite el mismo enlace roto.",
+    "Manga descargado: Los capítulos descargados vuelven a marcarse como descargados, la pestaña de descargas muestra bien cuántas páginas tienen y, si una descarga falla a mitad, ya no queda un capítulo incompleto. Al volver a abrir un capítulo se mantiene la página donde ibas.",
+    "Música: Los botones Siguiente y Anterior de la notificación vuelven a funcionar, la música descargada suena al avanzar en la cola y, al cambiar de wifi a datos, la canción ya no se reintenta sin parar.",
+    "Arreglos generales: La pantalla del teléfono ya no se queda siempre encendida ni Kmaron se muestra sobre la pantalla de bloqueo. En TV, Atrás y las flechas funcionan en los interruptores de Ajustes, el lector de manga se desplaza con el control y el foco no se escapa de los menús."
   ],
-  "changelogText": "• Inicio de sesión y Kmaroneando vuelven a funcionar: La versión anterior salió sin la dirección del servidor y mostraba «servidor no disponible». Ahora puedes iniciar sesión, crear salas y unirte en Android, TV, Windows y Linux.\n• Actualizar en PC ya no se queda en la versión anterior: En Windows y Linux la app pensaba que seguía en la versión vieja y volvía a pedir la misma actualización. Además, el aviso de actualización ahora tiene el botón «Ahora no».\n• Radio con sus propios ajustes: En la radio, Ajustes ya no muestra Descargar: ahora tiene «Otra emisora», «Apagar en 15, 30 o 60 minutos» y «Compartir». El disco del tocadiscos gira y se nota mientras suena.\n• Portadas en la notificación de música: Ya no salen cuadros negros en la notificación cuando la portada o el logo de la radio tenía fondo transparente.",
+  "changelogText": "• Saltar el opening: En anime aparece «Saltar intro» justo durante el opening y te lleva al final exacto. En las demás series aparece «Saltar 85 s» al empezar el capítulo; si lo usas, Kmaron recuerda dónde termina la intro y en los siguientes capítulos de esa temporada te ofrece el salto exacto.\n• Kmaroneando sin saltos ni pantallas congeladas: Con internet lento el video o la música ya no se queda quieto ni salta a cada rato: Kmaron espera a que cargue y solo corrige cuando de verdad vas atrasado. Los turnos de DJ ya no se pasan en bucle y un usuario expulsado no puede volver a entrar a la misma sala.\n• Español Latino primero: Las series y películas que tienen Latino y Castellano ahora muestran los dos y eligen Latino por defecto. El portugués ya no aparece como «español». Si un servidor falla, el de respaldo usa sus propios enlaces y no repite el mismo enlace roto.\n• Manga descargado: Los capítulos descargados vuelven a marcarse como descargados, la pestaña de descargas muestra bien cuántas páginas tienen y, si una descarga falla a mitad, ya no queda un capítulo incompleto. Al volver a abrir un capítulo se mantiene la página donde ibas.\n• Música: Los botones Siguiente y Anterior de la notificación vuelven a funcionar, la música descargada suena al avanzar en la cola y, al cambiar de wifi a datos, la canción ya no se reintenta sin parar.\n• Arreglos generales: La pantalla del teléfono ya no se queda siempre encendida ni Kmaron se muestra sobre la pantalla de bloqueo. En TV, Atrás y las flechas funcionan en los interruptores de Ajustes, el lector de manga se desplaza con el control y el foco no se escapa de los menús.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10118,
-    "fileName": "Kmaron-v1.1.9-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-Android.apk",
-    "sha256": "9198e713c33a7e23f2e4dcc111b5e450b05c8c403c4fa8f2ac4ea61c5bad9b80",
-    "sizeBytes": 72435740,
-    "sizeHuman": "69.08 MB",
-    "nativeHash": "d03299e3c3db80ef90904da7305a4d6dbabe91d1b9cf19604f865478fbcb3b61",
-    "minVersionCode": 10118
+    "versionCode": 10119,
+    "fileName": "Kmaron-v1.1.10-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.10-Android.apk",
+    "sha256": "98b0d98e0970a840cc22219fb0261dd1694648e649ccd1e8c26bd81fcaef4696",
+    "sizeBytes": 72447756,
+    "sizeHuman": "69.09 MB",
+    "nativeHash": "db73ee3047cf1dcb2391f2de6bddac48dc67803d46402706de8de583673716e5",
+    "minVersionCode": 10119
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10118,
-    "fileName": "Kmaron-v1.1.9-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.9/Kmaron-v1.1.9-TV.apk",
-    "sha256": "4ee3a55301efef0d03fd44abed07be3bf9c38ae0d481e892a37bb787c1b5389b",
-    "sizeBytes": 72435756,
-    "sizeHuman": "69.08 MB",
-    "nativeHash": "d03299e3c3db80ef90904da7305a4d6dbabe91d1b9cf19604f865478fbcb3b61",
-    "minVersionCode": 10118
+    "versionCode": 10119,
+    "fileName": "Kmaron-v1.1.10-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.10-TV.apk",
+    "sha256": "81f3f3144b53a82507f0c0e82cdbbb28b0097fd21c8428fd9722a335df0f7a31",
+    "sizeBytes": 72447920,
+    "sizeHuman": "69.09 MB",
+    "nativeHash": "db73ee3047cf1dcb2391f2de6bddac48dc67803d46402706de8de583673716e5",
+    "minVersionCode": 10119
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.10",
+    "versionName": "1.1.11",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.10-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Windows-setup.exe",
-      "sha256": "a721ceb67fe051b09eddd856c80971777437f74116112cdea1bc0c84d4fecbe9",
-      "sizeBytes": 167664870,
-      "sizeHuman": "159.90 MB"
+      "fileName": "Kmaron-v1.1.11-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Windows-setup.exe",
+      "sha256": "b91d2a7e6327f0c0a749a2b7d881b2b394e8a0ba053c0c73c744c32a0ead6482",
+      "sizeBytes": 167692487,
+      "sizeHuman": "159.92 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.10",
+    "versionName": "1.1.11",
     "deb": {
-      "fileName": "Kmaron-v1.1.10-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Linux-amd64.deb",
-      "sha256": "9c679ec680734190d765293b7291b2296c9dff64cfdbb430ccfee491aba7a546",
-      "sizeBytes": 65888504,
-      "sizeHuman": "62.84 MB"
+      "fileName": "Kmaron-v1.1.11-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Linux-amd64.deb",
+      "sha256": "323a0a4e1a28f808a381d6968d73ea9ac8080c51ac34e794ca0c678ff453ebc6",
+      "sizeBytes": 65903570,
+      "sizeHuman": "62.85 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.10-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Linux-x86_64.AppImage",
-      "sha256": "ec57972df0f54ced9956e9c89b1c39b960261ac611ecbfb9317be35e272dbb28",
-      "sizeBytes": 164209856,
-      "sizeHuman": "156.60 MB"
+      "fileName": "Kmaron-v1.1.11-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Linux-x86_64.AppImage",
+      "sha256": "53af48acd57d03c151559e934a958fa982fb9fbca749602a52126d955553ebcc",
+      "sizeBytes": 164218048,
+      "sizeHuman": "156.61 MB"
     }
   }
 }

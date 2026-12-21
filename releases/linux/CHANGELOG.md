@@ -1,5 +1,21 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.11 (2026-12-21) — Cambios: saltar opening, Ajustes completos en PC, Kmaroneando más estable y Latino primero
+
+- **Paquete .deb:** [`Kmaron-v1.1.11-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Linux-amd64.deb) (62.85 MB)
+- **SHA-256:** `323a0a4e1a28f808a381d6968d73ea9ac8080c51ac34e794ca0c678ff453ebc6`
+- **AppImage:** [`Kmaron-v1.1.11-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Linux-x86_64.AppImage) (156.61 MB)
+- **SHA-256:** `53af48acd57d03c151559e934a958fa982fb9fbca749602a52126d955553ebcc`
+
+### Novedades
+- Saltar el opening: En anime aparece «Saltar intro» justo durante el opening y te lleva al final exacto. En las demás series aparece «Saltar 85 s» al empezar el capítulo; si lo usas, Kmaron recuerda dónde termina la intro y en los siguientes capítulos de esa temporada te ofrece el salto exacto.
+- Ajustes completos en PC: El botón Ajustes ahora abre los mismos ajustes que en Android: Kmaroneando, recomendaciones, idioma de audio, lector de manga, uso de disco y limpiar caché. Lo propio de PC (ventana, carpeta y formato de música, Discord y atajos) está en la sección Windows o Linux. El uso de disco ya muestra el espacio libre real y cuenta tus canciones descargadas.
+- Kmaroneando sin saltos ni pantallas congeladas: Con internet lento el video o la música ya no se queda quieto ni salta a cada rato: Kmaron espera a que cargue y solo corrige cuando de verdad vas atrasado. Los turnos de DJ ya no se pasan en bucle y un usuario expulsado no puede volver a entrar a la misma sala.
+- Español Latino primero: Las series y películas que tienen Latino y Castellano ahora muestran los dos y eligen Latino por defecto. El portugués ya no aparece como «español». Si un servidor falla, el de respaldo usa sus propios enlaces y no repite el mismo enlace roto.
+- Música en PC más confiable: Si una canción no se puede reproducir, el aviso sale al momento en vez de quedarse 20 segundos cargando. Borrar música descargada vuelve a funcionar, y la radio ya no deja ocultas la barra de progreso y las letras al pasar a otra canción.
+- Arreglos generales: «Continuar viendo» recuerda el idioma, el carrusel de Videos avanza solo, Atrás cierra la ventana de Novedades, el temporizador de la radio vuelve a tener 15 minutos y tu sesión de Kmaron ya no se cierra sola al renovarse en dos sitios a la vez. En Linux el bot vuelve a encontrar sus programas.
+- Actualizaciones y descargas más seguras: Sin internet, Kmaron ya no se salta durante 6 horas los avisos de actualización obligatoria. El reproductor local solo abre servidores de video públicos.
+
 ## v1.1.10 (2026-12-19) — Cambios: Windows y Linux muestran la versión correcta
 
 - **Paquete .deb:** [`Kmaron-v1.1.10-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.10/Kmaron-v1.1.10-Linux-amd64.deb) (62.84 MB)

@@ -11,7 +11,7 @@ Música, películas, series, anime y manga en un solo lugar, con la misma app en
 
 | Plataforma | Archivo | Tamaño | Descarga |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.10-Android.apk` | 69.09 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.10-Android.apk) |
+| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.11-Android.apk` | 69.09 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Android.apk) |
 | **Android TV / Google TV** | `Kmaron-v1.1.10-TV.apk` | 69.09 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.10-TV.apk) |
 | **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.11-Windows-setup.exe` | 159.92 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Windows-setup.exe) |
 | **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.11-Linux-amd64.deb` | 62.85 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Linux-amd64.deb) |
@@ -80,7 +80,7 @@ kmaron-releases/
 Consulta [`checksums/v1.1.11-sha256.txt`](checksums/v1.1.11-sha256.txt) o valida el archivo descargado:
 
 ```powershell
-Get-FileHash .\Kmaron-v1.1.10-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.1.11-Android.apk -Algorithm SHA256
 ```
 ```bash
 sha256sum Kmaron-v1.1.11-Linux-amd64.deb

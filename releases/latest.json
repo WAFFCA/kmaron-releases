@@ -1,30 +1,25 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10119,
-  "versionName": "1.1.10",
+  "versionCode": 10120,
+  "versionName": "1.1.11",
   "tag": "v1.1.11",
-  "releasedAt": "2026-12-21T03:28:46.244Z",
+  "releasedAt": "2026-12-21T05:45:24.096Z",
   "mandatory": false,
   "changelog": [
-    "Saltar el opening: En anime aparece «Saltar intro» justo durante el opening y te lleva al final exacto. En las demás series aparece «Saltar 85 s» al empezar el capítulo; si lo usas, Kmaron recuerda dónde termina la intro y en los siguientes capítulos de esa temporada te ofrece el salto exacto.",
-    "Kmaroneando sin saltos ni pantallas congeladas: Con internet lento el video o la música ya no se queda quieto ni salta a cada rato: Kmaron espera a que cargue y solo corrige cuando de verdad vas atrasado. Los turnos de DJ ya no se pasan en bucle y un usuario expulsado no puede volver a entrar a la misma sala.",
-    "Español Latino primero: Las series y películas que tienen Latino y Castellano ahora muestran los dos y eligen Latino por defecto. El portugués ya no aparece como «español». Si un servidor falla, el de respaldo usa sus propios enlaces y no repite el mismo enlace roto.",
-    "Manga descargado: Los capítulos descargados vuelven a marcarse como descargados, la pestaña de descargas muestra bien cuántas páginas tienen y, si una descarga falla a mitad, ya no queda un capítulo incompleto. Al volver a abrir un capítulo se mantiene la página donde ibas.",
-    "Música: Los botones Siguiente y Anterior de la notificación vuelven a funcionar, la música descargada suena al avanzar en la cola y, al cambiar de wifi a datos, la canción ya no se reintenta sin parar.",
-    "Arreglos generales: La pantalla del teléfono ya no se queda siempre encendida ni Kmaron se muestra sobre la pantalla de bloqueo. En TV, Atrás y las flechas funcionan en los interruptores de Ajustes, el lector de manga se desplaza con el control y el foco no se escapa de los menús."
+    "Actualizar en Xiaomi: Si MIUI rechazaba la actualización, Kmaron se quedaba sin hacer nada. Ahora abre el instalador de Android para que puedas continuar."
   ],
-  "changelogText": "• Saltar el opening: En anime aparece «Saltar intro» justo durante el opening y te lleva al final exacto. En las demás series aparece «Saltar 85 s» al empezar el capítulo; si lo usas, Kmaron recuerda dónde termina la intro y en los siguientes capítulos de esa temporada te ofrece el salto exacto.\n• Kmaroneando sin saltos ni pantallas congeladas: Con internet lento el video o la música ya no se queda quieto ni salta a cada rato: Kmaron espera a que cargue y solo corrige cuando de verdad vas atrasado. Los turnos de DJ ya no se pasan en bucle y un usuario expulsado no puede volver a entrar a la misma sala.\n• Español Latino primero: Las series y películas que tienen Latino y Castellano ahora muestran los dos y eligen Latino por defecto. El portugués ya no aparece como «español». Si un servidor falla, el de respaldo usa sus propios enlaces y no repite el mismo enlace roto.\n• Manga descargado: Los capítulos descargados vuelven a marcarse como descargados, la pestaña de descargas muestra bien cuántas páginas tienen y, si una descarga falla a mitad, ya no queda un capítulo incompleto. Al volver a abrir un capítulo se mantiene la página donde ibas.\n• Música: Los botones Siguiente y Anterior de la notificación vuelven a funcionar, la música descargada suena al avanzar en la cola y, al cambiar de wifi a datos, la canción ya no se reintenta sin parar.\n• Arreglos generales: La pantalla del teléfono ya no se queda siempre encendida ni Kmaron se muestra sobre la pantalla de bloqueo. En TV, Atrás y las flechas funcionan en los interruptores de Ajustes, el lector de manga se desplaza con el control y el foco no se escapa de los menús.",
+  "changelogText": "• Actualizar en Xiaomi: Si MIUI rechazaba la actualización, Kmaron se quedaba sin hacer nada. Ahora abre el instalador de Android para que puedas continuar.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10119,
-    "fileName": "Kmaron-v1.1.10-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.10-Android.apk",
-    "sha256": "98b0d98e0970a840cc22219fb0261dd1694648e649ccd1e8c26bd81fcaef4696",
-    "sizeBytes": 72447756,
+    "versionCode": 10120,
+    "fileName": "Kmaron-v1.1.11-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Android.apk",
+    "sha256": "dbb51105c68b901e713f46e5ed2141d8bf9f4873a1719022472178847cc27412",
+    "sizeBytes": 72447992,
     "sizeHuman": "69.09 MB",
-    "nativeHash": "db73ee3047cf1dcb2391f2de6bddac48dc67803d46402706de8de583673716e5",
-    "minVersionCode": 10119
+    "nativeHash": "3efcb2ab4996d086f180a48f6a904a743d89209517f8ae50b31ebfb0ba8b4379",
+    "minVersionCode": 10120
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",

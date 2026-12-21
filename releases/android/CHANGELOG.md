@@ -2,8 +2,8 @@
 
 ## v1.1.11 (2026-12-21) — Cambios: saltar opening, Ajustes completos en PC, Kmaroneando más estable y Latino primero
 
-- **APK:** [`Kmaron-v1.1.10-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.10-Android.apk) (69.09 MB)
-- **SHA-256:** `98b0d98e0970a840cc22219fb0261dd1694648e649ccd1e8c26bd81fcaef4696`
+- **APK:** [`Kmaron-v1.1.11-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Android.apk) (69.09 MB)
+- **SHA-256:** `dbb51105c68b901e713f46e5ed2141d8bf9f4873a1719022472178847cc27412`
 
 ### Novedades
 - Saltar el opening: En anime aparece «Saltar intro» justo durante el opening y te lleva al final exacto. En las demás series aparece «Saltar 85 s» al empezar el capítulo; si lo usas, Kmaron recuerda dónde termina la intro y en los siguientes capítulos de esa temporada te ofrece el salto exacto.

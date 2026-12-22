@@ -1,5 +1,20 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.12 (2026-12-22) — Cambios: radio con más variedad y gustos en tu cuenta
+
+- **Paquete .deb:** [`Kmaron-v1.1.12-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Linux-amd64.deb) (62.87 MB)
+- **SHA-256:** `176ab3edd366ff78cf30f2847b0fca7797cc9ab8b53a40143a2fefc0c563ffd0`
+- **AppImage:** [`Kmaron-v1.1.12-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Linux-x86_64.AppImage) (156.63 MB)
+- **SHA-256:** `7485ee8f780308c29a53ba5aacf64c64a58e3f22627401d09737691e697297da`
+
+### Novedades
+- Radio sin versiones repetidas: La radio ya no pone la misma canción en vivo, con letra, remasterizada o subida por otro canal, y separa las canciones de un mismo artista.
+- Equilibrado, Descubrir o Familiar: Elige cuánta música nueva quieres. Al cambiar de modo solo se reemplaza lo que añadió la radio: lo que pusiste tú se queda.
+- Saltar enseña a la radio: Si saltas una canción a los pocos segundos, ese artista deja de sonar en esa sesión. Si la escuchas entera, la radio sigue por ahí. «No me interesa» también quita las otras subidas de esa canción, y desde el menú ⋮ puedes pedir que no se recomiende a un artista.
+- Aleatorio sin repetir: Cuando la radio alarga la cola, el aleatorio ya no vuelve a poner lo que escuchaste, tampoco con la pantalla apagada.
+- Tus gustos en todos tus equipos: Con tu cuenta, lo que aprende la radio, tus artistas seguidos y tus «No me interesa» pasan entre teléfono, TV y PC. Sin cuenta no se envía nada.
+- Sincronización corregida: Quitar y volver a dar «Me gusta» ya se guarda bien, el progreso más nuevo gana aunque el reloj de un equipo esté mal, y quedarse sin espacio ya no borra datos de tu cuenta.
+
 ## v1.1.11 (2026-12-21) — Cambios: saltar opening, Ajustes completos en PC, Kmaroneando más estable y Latino primero
 
 - **Paquete .deb:** [`Kmaron-v1.1.11-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Linux-amd64.deb) (62.85 MB)

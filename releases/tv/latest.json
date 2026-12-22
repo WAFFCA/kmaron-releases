@@ -1,25 +1,25 @@
 {
   "platform": "tv",
-  "versionCode": 10119,
-  "versionName": "1.1.10",
-  "tag": "v1.1.11",
-  "releasedAt": "2026-12-21T03:28:46.244Z",
+  "versionCode": 10121,
+  "versionName": "1.1.12",
+  "tag": "v1.1.12",
+  "releasedAt": "2026-12-22T18:47:44.147Z",
   "mandatory": false,
   "changelog": [
-    "Saltar el opening: En anime aparece «Saltar intro» justo durante el opening y te lleva al final exacto. En las demás series aparece «Saltar 85 s» al empezar el capítulo; si lo usas, Kmaron recuerda dónde termina la intro y en los siguientes capítulos de esa temporada te ofrece el salto exacto.",
-    "Kmaroneando sin saltos ni pantallas congeladas: Con internet lento el video o la música ya no se queda quieto ni salta a cada rato: Kmaron espera a que cargue y solo corrige cuando de verdad vas atrasado. Los turnos de DJ ya no se pasan en bucle y un usuario expulsado no puede volver a entrar a la misma sala.",
-    "Español Latino primero: Las series y películas que tienen Latino y Castellano ahora muestran los dos y eligen Latino por defecto. El portugués ya no aparece como «español». Si un servidor falla, el de respaldo usa sus propios enlaces y no repite el mismo enlace roto.",
-    "Manga descargado: Los capítulos descargados vuelven a marcarse como descargados, la pestaña de descargas muestra bien cuántas páginas tienen y, si una descarga falla a mitad, ya no queda un capítulo incompleto. Al volver a abrir un capítulo se mantiene la página donde ibas.",
-    "Música: Los botones Siguiente y Anterior de la notificación vuelven a funcionar, la música descargada suena al avanzar en la cola y, al cambiar de wifi a datos, la canción ya no se reintenta sin parar.",
-    "Arreglos generales: La pantalla del teléfono ya no se queda siempre encendida ni Kmaron se muestra sobre la pantalla de bloqueo. En TV, Atrás y las flechas funcionan en los interruptores de Ajustes, el lector de manga se desplaza con el control y el foco no se escapa de los menús."
+    "Radio sin versiones repetidas: La radio ya no pone la misma canción en vivo, con letra, remasterizada o subida por otro canal, y separa las canciones de un mismo artista.",
+    "Equilibrado, Descubrir o Familiar: Elige cuánta música nueva quieres. Al cambiar de modo solo se reemplaza lo que añadió la radio: lo que pusiste tú se queda.",
+    "Saltar enseña a la radio: Si saltas una canción a los pocos segundos, ese artista deja de sonar en esa sesión. Si la escuchas entera, la radio sigue por ahí. «No me interesa» también quita las otras subidas de esa canción, y desde el menú ⋮ puedes pedir que no se recomiende a un artista.",
+    "Aleatorio sin repetir: Cuando la radio alarga la cola, el aleatorio ya no vuelve a poner lo que escuchaste, tampoco con la pantalla apagada.",
+    "Tus gustos en todos tus equipos: Con tu cuenta, lo que aprende la radio, tus artistas seguidos y tus «No me interesa» pasan entre teléfono, TV y PC. Sin cuenta no se envía nada.",
+    "Sincronización corregida: Quitar y volver a dar «Me gusta» ya se guarda bien, el progreso más nuevo gana aunque el reloj de un equipo esté mal, y quedarse sin espacio ya no borra datos de tu cuenta."
   ],
   "packageId": "com.kmaronbot.cinema.tv",
   "minSdk": 24,
-  "fileName": "Kmaron-v1.1.10-TV.apk",
-  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.10-TV.apk",
-  "sha256": "81f3f3144b53a82507f0c0e82cdbbb28b0097fd21c8428fd9722a335df0f7a31",
-  "sizeBytes": 72447920,
-  "sizeHuman": "69.09 MB",
-  "nativeHash": "db73ee3047cf1dcb2391f2de6bddac48dc67803d46402706de8de583673716e5",
-  "minVersionCode": 10119
+  "fileName": "Kmaron-v1.1.12-TV.apk",
+  "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-TV.apk",
+  "sha256": "5f33ae57008fbf0adc7cbaacd05fe397f781c6985f6dc6af2d2e1d6eeeb66357",
+  "sizeBytes": 72465444,
+  "sizeHuman": "69.11 MB",
+  "nativeHash": "483364cbce10a8396d8ae68315f782c757faa474f6ea2cc8f121e5ba8e58f815",
+  "minVersionCode": 10121
 }

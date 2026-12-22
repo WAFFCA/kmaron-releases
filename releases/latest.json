@@ -1,65 +1,70 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10120,
-  "versionName": "1.1.11",
-  "tag": "v1.1.11",
-  "releasedAt": "2026-12-21T05:45:24.096Z",
+  "versionCode": 10121,
+  "versionName": "1.1.12",
+  "tag": "v1.1.12",
+  "releasedAt": "2026-12-22T18:47:44.147Z",
   "mandatory": false,
   "changelog": [
-    "Actualizar en Xiaomi: Si MIUI rechazaba la actualización, Kmaron se quedaba sin hacer nada. Ahora abre el instalador de Android para que puedas continuar."
+    "Radio sin versiones repetidas: La radio ya no pone la misma canción en vivo, con letra, remasterizada o subida por otro canal, y separa las canciones de un mismo artista.",
+    "Equilibrado, Descubrir o Familiar: Elige cuánta música nueva quieres. Al cambiar de modo solo se reemplaza lo que añadió la radio: lo que pusiste tú se queda.",
+    "Saltar enseña a la radio: Si saltas una canción a los pocos segundos, ese artista deja de sonar en esa sesión. Si la escuchas entera, la radio sigue por ahí. «No me interesa» también quita las otras subidas de esa canción, y desde el menú ⋮ puedes pedir que no se recomiende a un artista.",
+    "Aleatorio sin repetir: Cuando la radio alarga la cola, el aleatorio ya no vuelve a poner lo que escuchaste, tampoco con la pantalla apagada.",
+    "Tus gustos en todos tus equipos: Con tu cuenta, lo que aprende la radio, tus artistas seguidos y tus «No me interesa» pasan entre teléfono, TV y PC. Sin cuenta no se envía nada.",
+    "Sincronización corregida: Quitar y volver a dar «Me gusta» ya se guarda bien, el progreso más nuevo gana aunque el reloj de un equipo esté mal, y quedarse sin espacio ya no borra datos de tu cuenta."
   ],
-  "changelogText": "• Actualizar en Xiaomi: Si MIUI rechazaba la actualización, Kmaron se quedaba sin hacer nada. Ahora abre el instalador de Android para que puedas continuar.",
+  "changelogText": "• Radio sin versiones repetidas: La radio ya no pone la misma canción en vivo, con letra, remasterizada o subida por otro canal, y separa las canciones de un mismo artista.\n• Equilibrado, Descubrir o Familiar: Elige cuánta música nueva quieres. Al cambiar de modo solo se reemplaza lo que añadió la radio: lo que pusiste tú se queda.\n• Saltar enseña a la radio: Si saltas una canción a los pocos segundos, ese artista deja de sonar en esa sesión. Si la escuchas entera, la radio sigue por ahí. «No me interesa» también quita las otras subidas de esa canción, y desde el menú ⋮ puedes pedir que no se recomiende a un artista.\n• Aleatorio sin repetir: Cuando la radio alarga la cola, el aleatorio ya no vuelve a poner lo que escuchaste, tampoco con la pantalla apagada.\n• Tus gustos en todos tus equipos: Con tu cuenta, lo que aprende la radio, tus artistas seguidos y tus «No me interesa» pasan entre teléfono, TV y PC. Sin cuenta no se envía nada.\n• Sincronización corregida: Quitar y volver a dar «Me gusta» ya se guarda bien, el progreso más nuevo gana aunque el reloj de un equipo esté mal, y quedarse sin espacio ya no borra datos de tu cuenta.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10120,
-    "fileName": "Kmaron-v1.1.11-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Android.apk",
-    "sha256": "dbb51105c68b901e713f46e5ed2141d8bf9f4873a1719022472178847cc27412",
-    "sizeBytes": 72447992,
-    "sizeHuman": "69.09 MB",
-    "nativeHash": "3efcb2ab4996d086f180a48f6a904a743d89209517f8ae50b31ebfb0ba8b4379",
-    "minVersionCode": 10120
+    "versionCode": 10121,
+    "fileName": "Kmaron-v1.1.12-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Android.apk",
+    "sha256": "0ff64fd6b4b871625c48c907158a1fa27cb85cda4754dce735b694db606ff2ad",
+    "sizeBytes": 72465476,
+    "sizeHuman": "69.11 MB",
+    "nativeHash": "483364cbce10a8396d8ae68315f782c757faa474f6ea2cc8f121e5ba8e58f815",
+    "minVersionCode": 10121
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10119,
-    "fileName": "Kmaron-v1.1.10-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.10-TV.apk",
-    "sha256": "81f3f3144b53a82507f0c0e82cdbbb28b0097fd21c8428fd9722a335df0f7a31",
-    "sizeBytes": 72447920,
-    "sizeHuman": "69.09 MB",
-    "nativeHash": "db73ee3047cf1dcb2391f2de6bddac48dc67803d46402706de8de583673716e5",
-    "minVersionCode": 10119
+    "versionCode": 10121,
+    "fileName": "Kmaron-v1.1.12-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-TV.apk",
+    "sha256": "5f33ae57008fbf0adc7cbaacd05fe397f781c6985f6dc6af2d2e1d6eeeb66357",
+    "sizeBytes": 72465444,
+    "sizeHuman": "69.11 MB",
+    "nativeHash": "483364cbce10a8396d8ae68315f782c757faa474f6ea2cc8f121e5ba8e58f815",
+    "minVersionCode": 10121
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.11",
+    "versionName": "1.1.12",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.11-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Windows-setup.exe",
-      "sha256": "b91d2a7e6327f0c0a749a2b7d881b2b394e8a0ba053c0c73c744c32a0ead6482",
-      "sizeBytes": 167692487,
-      "sizeHuman": "159.92 MB"
+      "fileName": "Kmaron-v1.1.12-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Windows-setup.exe",
+      "sha256": "21c85e459710d6548e5f2f47785ef7212d32324407004a8e56ac969ccb939f3c",
+      "sizeBytes": 167710377,
+      "sizeHuman": "159.94 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.11",
+    "versionName": "1.1.12",
     "deb": {
-      "fileName": "Kmaron-v1.1.11-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Linux-amd64.deb",
-      "sha256": "323a0a4e1a28f808a381d6968d73ea9ac8080c51ac34e794ca0c678ff453ebc6",
-      "sizeBytes": 65903570,
-      "sizeHuman": "62.85 MB"
+      "fileName": "Kmaron-v1.1.12-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Linux-amd64.deb",
+      "sha256": "176ab3edd366ff78cf30f2847b0fca7797cc9ab8b53a40143a2fefc0c563ffd0",
+      "sizeBytes": 65920152,
+      "sizeHuman": "62.87 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.11-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Linux-x86_64.AppImage",
-      "sha256": "53af48acd57d03c151559e934a958fa982fb9fbca749602a52126d955553ebcc",
-      "sizeBytes": 164218048,
-      "sizeHuman": "156.61 MB"
+      "fileName": "Kmaron-v1.1.12-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Linux-x86_64.AppImage",
+      "sha256": "7485ee8f780308c29a53ba5aacf64c64a58e3f22627401d09737691e697297da",
+      "sizeBytes": 164234432,
+      "sizeHuman": "156.63 MB"
     }
   }
 }

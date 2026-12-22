@@ -1,5 +1,18 @@
 # Kmaron Windows — Historial de versiones
 
+## v1.1.12 (2026-12-22) — Cambios: radio con más variedad y gustos en tu cuenta
+
+- **Instalador EXE:** [`Kmaron-v1.1.12-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Windows-setup.exe) (159.94 MB)
+- **SHA-256:** `21c85e459710d6548e5f2f47785ef7212d32324407004a8e56ac969ccb939f3c`
+
+### Novedades
+- Radio sin versiones repetidas: La radio ya no pone la misma canción en vivo, con letra, remasterizada o subida por otro canal, y separa las canciones de un mismo artista.
+- Equilibrado, Descubrir o Familiar: Elige cuánta música nueva quieres. Al cambiar de modo solo se reemplaza lo que añadió la radio: lo que pusiste tú se queda.
+- Saltar enseña a la radio: Si saltas una canción a los pocos segundos, ese artista deja de sonar en esa sesión. Si la escuchas entera, la radio sigue por ahí. «No me interesa» también quita las otras subidas de esa canción, y desde el menú ⋮ puedes pedir que no se recomiende a un artista.
+- Aleatorio sin repetir: Cuando la radio alarga la cola, el aleatorio ya no vuelve a poner lo que escuchaste, tampoco con la pantalla apagada.
+- Tus gustos en todos tus equipos: Con tu cuenta, lo que aprende la radio, tus artistas seguidos y tus «No me interesa» pasan entre teléfono, TV y PC. Sin cuenta no se envía nada.
+- Sincronización corregida: Quitar y volver a dar «Me gusta» ya se guarda bien, el progreso más nuevo gana aunque el reloj de un equipo esté mal, y quedarse sin espacio ya no borra datos de tu cuenta.
+
 ## v1.1.11 (2026-12-21) — Cambios: saltar opening, Ajustes completos en PC, Kmaroneando más estable y Latino primero
 
 - **Instalador EXE:** [`Kmaron-v1.1.11-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.11/Kmaron-v1.1.11-Windows-setup.exe) (159.92 MB)

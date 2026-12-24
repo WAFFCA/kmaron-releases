@@ -40,30 +40,30 @@
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.12",
+    "versionName": "1.1.13",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.12-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Windows-setup.exe",
-      "sha256": "21c85e459710d6548e5f2f47785ef7212d32324407004a8e56ac969ccb939f3c",
-      "sizeBytes": 167710377,
-      "sizeHuman": "159.94 MB"
+      "fileName": "Kmaron-v1.1.13-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.13/Kmaron-v1.1.13-Windows-setup.exe",
+      "sha256": "2a69c93c5731ce5b8ab518071641d27962755f2733c6d32002c5aa9ac29031ff",
+      "sizeBytes": 167701164,
+      "sizeHuman": "159.93 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.12",
+    "versionName": "1.1.13",
     "deb": {
-      "fileName": "Kmaron-v1.1.12-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Linux-amd64.deb",
-      "sha256": "176ab3edd366ff78cf30f2847b0fca7797cc9ab8b53a40143a2fefc0c563ffd0",
-      "sizeBytes": 65920152,
+      "fileName": "Kmaron-v1.1.13-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.13/Kmaron-v1.1.13-Linux-amd64.deb",
+      "sha256": "4ba6ab3e962230eeb866459aefdfbb6bc54594c9b10dfa51d573b40304cee8af",
+      "sizeBytes": 65920634,
       "sizeHuman": "62.87 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.12-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Linux-x86_64.AppImage",
-      "sha256": "7485ee8f780308c29a53ba5aacf64c64a58e3f22627401d09737691e697297da",
-      "sizeBytes": 164234432,
+      "fileName": "Kmaron-v1.1.13-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.13/Kmaron-v1.1.13-Linux-x86_64.AppImage",
+      "sha256": "d371b364fdee71b57cf9ceedc97502c0a7f9016fcba154a01c3593151a33e670",
+      "sizeBytes": 164238528,
       "sizeHuman": "156.63 MB"
     }
   }

@@ -1,30 +1,27 @@
 {
   "platform": "linux",
-  "versionName": "1.1.12",
-  "tag": "v1.1.12",
-  "releasedAt": "2026-12-22T18:47:44.147Z",
+  "versionName": "1.1.13",
+  "tag": "v1.1.13",
+  "releasedAt": "2026-12-24T00:48:08.657Z",
   "mandatory": false,
   "changelog": [
-    "Radio sin versiones repetidas: La radio ya no pone la misma canción en vivo, con letra, remasterizada o subida por otro canal, y separa las canciones de un mismo artista.",
-    "Equilibrado, Descubrir o Familiar: Elige cuánta música nueva quieres. Al cambiar de modo solo se reemplaza lo que añadió la radio: lo que pusiste tú se queda.",
-    "Saltar enseña a la radio: Si saltas una canción a los pocos segundos, ese artista deja de sonar en esa sesión. Si la escuchas entera, la radio sigue por ahí. «No me interesa» también quita las otras subidas de esa canción, y desde el menú ⋮ puedes pedir que no se recomiende a un artista.",
-    "Aleatorio sin repetir: Cuando la radio alarga la cola, el aleatorio ya no vuelve a poner lo que escuchaste, tampoco con la pantalla apagada.",
-    "Tus gustos en todos tus equipos: Con tu cuenta, lo que aprende la radio, tus artistas seguidos y tus «No me interesa» pasan entre teléfono, TV y PC. Sin cuenta no se envía nada.",
-    "Sincronización corregida: Quitar y volver a dar «Me gusta» ya se guarda bien, el progreso más nuevo gana aunque el reloj de un equipo esté mal, y quedarse sin espacio ya no borra datos de tu cuenta."
+    "Ventana flotante de Kmaron: Al pulsar P, Kmaron se convierte en una ventana pequeña siempre visible con el título de lo que ves, en vez de «localhost». P la devuelve a su tamaño y «Volver» deja el video en una esquina para seguir usando la app.",
+    "Espacio pausa el video: Con el video achicado, Espacio pausa o sigue el video. Antes encendía tus Me gusta y esa música no se podía pausar sin cerrar la app.",
+    "Las teclas multimedia del teclado controlan el video mientras está abierto."
   ],
   "arch": "x86_64",
   "deb": {
-    "fileName": "Kmaron-v1.1.12-Linux-amd64.deb",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Linux-amd64.deb",
-    "sha256": "176ab3edd366ff78cf30f2847b0fca7797cc9ab8b53a40143a2fefc0c563ffd0",
-    "sizeBytes": 65920152,
+    "fileName": "Kmaron-v1.1.13-Linux-amd64.deb",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.13/Kmaron-v1.1.13-Linux-amd64.deb",
+    "sha256": "4ba6ab3e962230eeb866459aefdfbb6bc54594c9b10dfa51d573b40304cee8af",
+    "sizeBytes": 65920634,
     "sizeHuman": "62.87 MB"
   },
   "appImage": {
-    "fileName": "Kmaron-v1.1.12-Linux-x86_64.AppImage",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Linux-x86_64.AppImage",
-    "sha256": "7485ee8f780308c29a53ba5aacf64c64a58e3f22627401d09737691e697297da",
-    "sizeBytes": 164234432,
+    "fileName": "Kmaron-v1.1.13-Linux-x86_64.AppImage",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.13/Kmaron-v1.1.13-Linux-x86_64.AppImage",
+    "sha256": "d371b364fdee71b57cf9ceedc97502c0a7f9016fcba154a01c3593151a33e670",
+    "sizeBytes": 164238528,
     "sizeHuman": "156.63 MB"
   }
 }

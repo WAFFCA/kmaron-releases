@@ -1,5 +1,15 @@
 # Kmaron Windows — Historial de versiones
 
+## v1.1.13 (2026-12-24) — Cambios: ventana flotante con título y Espacio que no enciende la música
+
+- **Instalador EXE:** [`Kmaron-v1.1.13-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.13/Kmaron-v1.1.13-Windows-setup.exe) (159.93 MB)
+- **SHA-256:** `2a69c93c5731ce5b8ab518071641d27962755f2733c6d32002c5aa9ac29031ff`
+
+### Novedades
+- Ventana flotante de Kmaron: Al pulsar P, Kmaron se convierte en una ventana pequeña siempre visible con el título de lo que ves, en vez de «localhost». P la devuelve a su tamaño y «Volver» deja el video en una esquina para seguir usando la app.
+- Espacio pausa el video: Con el video achicado, Espacio pausa o sigue el video. Antes encendía tus Me gusta y esa música no se podía pausar sin cerrar la app.
+- Las teclas multimedia del teclado controlan el video mientras está abierto.
+
 ## v1.1.12 (2026-12-22) — Cambios: radio con más variedad y gustos en tu cuenta
 
 - **Instalador EXE:** [`Kmaron-v1.1.12-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Windows-setup.exe) (159.94 MB)

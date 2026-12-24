@@ -1,5 +1,17 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.13 (2026-12-24) — Cambios: ventana flotante con título y Espacio que no enciende la música
+
+- **Paquete .deb:** [`Kmaron-v1.1.13-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.13/Kmaron-v1.1.13-Linux-amd64.deb) (62.87 MB)
+- **SHA-256:** `4ba6ab3e962230eeb866459aefdfbb6bc54594c9b10dfa51d573b40304cee8af`
+- **AppImage:** [`Kmaron-v1.1.13-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.13/Kmaron-v1.1.13-Linux-x86_64.AppImage) (156.63 MB)
+- **SHA-256:** `d371b364fdee71b57cf9ceedc97502c0a7f9016fcba154a01c3593151a33e670`
+
+### Novedades
+- Ventana flotante de Kmaron: Al pulsar P, Kmaron se convierte en una ventana pequeña siempre visible con el título de lo que ves, en vez de «localhost». P la devuelve a su tamaño y «Volver» deja el video en una esquina para seguir usando la app.
+- Espacio pausa el video: Con el video achicado, Espacio pausa o sigue el video. Antes encendía tus Me gusta y esa música no se podía pausar sin cerrar la app.
+- Las teclas multimedia del teclado controlan el video mientras está abierto.
+
 ## v1.1.12 (2026-12-22) — Cambios: radio con más variedad y gustos en tu cuenta
 
 - **Paquete .deb:** [`Kmaron-v1.1.12-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.12/Kmaron-v1.1.12-Linux-amd64.deb) (62.87 MB)

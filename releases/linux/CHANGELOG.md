@@ -1,5 +1,63 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.14 (2026-12-25) — Cambios: Linux con todo incluido, menús del video y Ajustes en una sola pantalla
+
+- **Paquete .deb:** [`Kmaron-v1.1.14-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.14/Kmaron-v1.1.14-Linux-amd64.deb) (230.08 MB)
+- **SHA-256:** `87d436b0f97b929683eead6b826ab43aa6503ba6b8816b1a3548cbfd297c55f4`
+- **AppImage:** [`Kmaron-v1.1.14-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.14/Kmaron-v1.1.14-Linux-x86_64.AppImage) (382.55 MB)
+- **SHA-256:** `15d23150016e1d6faad326102714d130bc579efec1b6c0604faf183ac574aaa0`
+
+### Novedades
+- Opciones y Ajustes en el video: ⋮ Opciones: llenar pantalla, siguiente episodio automático y ventana flotante. ⚙ Ajustes: idioma, velocidad, calidad, audio, subtítulos y servidor. Lo que eliges se mantiene en el siguiente episodio.
+- Linux con todo incluido: El AppImage trae los códecs y las piezas para buscar y descargar. La sesión queda guardada en el llavero del sistema.
+- Ajustes en una sola pantalla: Las opciones de Windows y Linux están con las demás, y se quitaron las que no hacían nada. Nuevo botón «Reparar motor».
+- Música en Windows y Linux: canciones que a veces daban «El final del audio no está disponible» ya suenan.
+- Linux: el AppImage abre sin instalar libfuse2.
+- Al cambiar de servidor o de idioma, el video sigue en el mismo minuto.
+- Cerrar un video mientras carga lo cancela de verdad.
+- La música y el video ya no suenan a la vez.
+- Los videos descargados se abren después de reiniciar Kmaron y recuerdan el minuto.
+- Las descargas de video hacen cola, se cancelan tocando el botón otra vez y prueban otro servidor si uno falla.
+- El formato de descarga elegido (Opus, MP3, M4A o FLAC) ahora se aplica.
+- «Limpiar caché» borra solo la caché de Kmaron.
+- La X respeta «Minimizar a la bandeja».
+- Hay un solo interruptor de +18 y se queda como lo dejas.
+- Si una actualización falla, se ve el motivo y un botón para reintentar; con internet lento sigue donde iba.
+- En Kmaroneando, un corte corto de internet te devuelve solo a la sala.
+- Búsqueda: cada obra sale una vez. Ya no aparecen los episodios sueltos («1x01», «1x11») como si fueran películas.
+- Películas que estaban mezcladas en una sola ficha (Shrek, Dune, Misión Imposible…) ahora tienen la suya.
+- La búsqueda pone primero el título exacto y quita los resultados que no tienen que ver.
+- «Saltar intro» usa los tiempos reales de cada episodio. Si nadie los ha publicado, el botón no sale.
+- Un episodio descargado se reproduce desde el archivo. Al tocar el ✓ puedes verlo sin conexión o eliminarlo.
+- El logo en movimiento es el mismo en toda la app, y cambia con el que elijas en Ajustes.
+- El botón de videoclip sale solo en canciones que tienen video, también en las descargadas.
+- El panel de episodios muestra las portadas.
+- El videoclip se abre dentro de la app.
+- Si falta el archivo de una descarga, se avisa en vez de quedarse cargando.
+- Catálogo: unas 350 obras que salían dos veces (Squid Game, Black Clover, Kingdom…) ahora tienen una sola ficha.
+- Blue Lock ya no trae capítulos de Naruto, Batman ni Attack on Titan: cerca de 100 enlaces pasaron a su obra.
+- Buscar en Video responde mucho más rápido.
+- En Mi lista, «Me gusta» ya se abre, y los enlaces que guardas tienen su pestaña «Enlaces».
+- Manga: si una fuente no devuelve nada, se avisa en vez de dejar la pantalla en blanco.
+- Donde falta una portada sale el logo de Kmaron en movimiento.
+- Ajustes › Conectar una TV: da la dirección y el código para ver en la TV o el teléfono los videos de esta PC.
+- Vuelven unos 1.300 animes que faltaban en el catálogo.
+- Las animaciones del logo Origami, Katana, Swimmer, Vortex y Abyssal ya no dan saltos ni se cortan al repetirse.
+- Linux: la pantalla de iniciar sesión se ve entera; antes el logo quedaba cortado arriba.
+- Linux: ya no salen líneas cruzadas en los campos y los botones, y los iconos se ven completos.
+- Video e Inicio usan menos memoria.
+- El destacado de Inicio ocupa todo el ancho y la barra de desplazamiento ya no tapa los textos.
+- Dragon Ball Z, GT y Super ya abren su propia serie; antes ponían los capítulos del Dragon Ball original.
+- Catálogo: títulos sin «Ver …» delante y menos películas repetidas.
+- Todo lo que se agrega se puede quitar: en Mi lista, Viendo y Me gusta (video y manga) cada título tiene una ✕, con «Deshacer».
+- Playlists: la misma fila de «Agregar a playlist» quita la canción si ya está, y puedes volver a agregarla. También se les cambia el nombre, igual que a tus listas.
+- Biblioteca muestra los artistas que sigues, y en Ajustes puedes volver a permitir una canción marcada «No me interesa».
+- Manga: nueva pestaña «Descargas» en Biblioteca. Puedes eliminar de una vez los capítulos de un manga o los episodios de una serie.
+- Kmaroneando: el DJ puede sacar a alguien de la sala y quitar canciones de la cola.
+- Antes de borrar algo, Kmaron pregunta y espera tu respuesta.
+- Manga en Windows y Linux: ya se descargan capítulos para leer sin internet, y puedes poner portada a tus playlists.
+- Si entraste como invitado, ya puedes iniciar sesión en Kmaron desde «Tu cuenta» o desde Kmaroneando. Las opciones que necesitan cuenta solo salen con la sesión abierta.
+
 ## v1.1.13 (2026-12-24) — Cambios: ventana flotante con título y Espacio que no enciende la música
 
 - **Paquete .deb:** [`Kmaron-v1.1.13-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.13/Kmaron-v1.1.13-Linux-amd64.deb) (62.87 MB)

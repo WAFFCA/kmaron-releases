@@ -1,5 +1,22 @@
 # Kmaron Windows — Historial de versiones
 
+## v1.1.15 (2026-12-27) — Cambios: comentarios en cada obra, reportes y Video con enlaces elegidos
+
+- **Instalador EXE:** [`Kmaron-v1.1.15-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.15/Kmaron-v1.1.15-Windows-setup.exe) (161.90 MB)
+- **SHA-256:** `cd9cbd3e42f001a64c048bcd7b7e0bf872f5df8c4433647fb0f09009fc559ce2`
+
+### Novedades
+- Comentarios en cada obra: Video y manga tienen la pestaña «Comentarios»: escribe, responde, da me gusta y di de qué episodio o capítulo hablas. Los spoilers salen tapados hasta que los tocas.
+- Video con enlaces elegidos: Video muestra solo obras de los proveedores que Kmaron revisa. Hay menos títulos, pero más anime y películas nuevas, como la saga completa de Harry Potter.
+- Reporta lo que no funciona: La bandera de cada ficha avisa si algo no carga, es otra obra, le faltan episodios o el idioma no es el que dice.
+- Música y radio: tras horas de uso, las búsquedas y las canciones ya no deberían quedarse sin responder.
+- Cerca de 2.800 enlaces nuevos, con el idioma que indica cada página. Se corrigieron los que abrían una obra distinta.
+- Las búsquedas de Video ya no pasan por YetiPelis, Gnula, TioAnime, JKAnime ni DoramasFlix. Lo que tenías en «Continuar viendo» se conserva.
+- TV en vivo y el apartado +18 siguen igual.
+- Títulos con símbolos raros («Locke &amp; Key») ahora se leen bien.
+- Kmaron cuenta cuántas personas usan la app y cuánto tiempo, sin nombre ni qué ves. Un aviso lo explica la primera vez y puedes apagarlo en Ajustes.
+- Se pueden denunciar comentarios y borrar los propios.
+
 ## v1.1.14 (2026-12-25) — Cambios: Linux con todo incluido, menús del video y Ajustes en una sola pantalla
 
 - **Instalador EXE:** [`Kmaron-v1.1.14-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.14/Kmaron-v1.1.14-Windows-setup.exe) (163.72 MB)

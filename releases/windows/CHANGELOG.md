@@ -1,5 +1,21 @@
 # Kmaron Windows — Historial de versiones
 
+## v1.1.16 (2026-12-28) — Cambios: TV en vivo, Mi lista y Descargas nuevas, y portadas que cargan rápido
+
+- **Instalador EXE:** [`Kmaron-v1.1.16-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.16/Kmaron-v1.1.16-Windows-setup.exe) (159.71 MB)
+- **SHA-256:** `5a3afc654096388d74fb60180ca565e694063d4d2f6b75e999a8363b853e12ad`
+
+### Novedades
+- TV en vivo renovada: Más de 1.200 canales abiertos por tema y país, con destacados y los que viste hace poco. Los que no emitían se quitaron.
+- Mi lista y Descargas: Tus listas muestran sus portadas, «Viendo» enseña cuántos minutos te quedan y Descargas dice cuánto espacio usas.
+- Portadas que cargan rápido: Las portadas pesan mucho menos y ya no dejan tarjetas vacías. Se arreglaron unas 1.600 que faltaban o estaban mal.
+- Las caricaturas vuelven a abrir: Rick y Morty, Vaca y Pollito, Johnny Bravo, Los Simpson y otras usan enlaces revisados antes que cualquier otro sitio.
+- Puedes buscar en español: «Vaca y Pollito» o «Padre de Familia» ya salen, con o sin tildes.
+- Video tiene más filas para explorar, «Ver todo» y una ficha más clara.
+- Música: «Ver todo» en las filas de Inicio.
+- Los títulos largos se deslizan para leerse enteros, y en computadora las filas tienen flechas.
+- Inicio ya no muestra el título de una película sobre la imagen de otra.
+
 ## v1.1.15 (2026-12-27) — Cambios: comentarios en cada obra, reportes y Video con enlaces elegidos
 
 - **Instalador EXE:** [`Kmaron-v1.1.15-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.15/Kmaron-v1.1.15-Windows-setup.exe) (161.90 MB)

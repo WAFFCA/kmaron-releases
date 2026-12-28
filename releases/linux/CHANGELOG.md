@@ -1,5 +1,23 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.16 (2026-12-28) — Cambios: TV en vivo, Mi lista y Descargas nuevas, y portadas que cargan rápido
+
+- **Paquete .deb:** [`Kmaron-v1.1.16-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.16/Kmaron-v1.1.16-Linux-amd64.deb) (225.94 MB)
+- **SHA-256:** `6b9d17b6e7b2a647b2a9f6dc40799b1f5a9387fb4f948732ab3c3ed1dcd092a3`
+- **AppImage:** [`Kmaron-v1.1.16-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.16/Kmaron-v1.1.16-Linux-x86_64.AppImage) (378.39 MB)
+- **SHA-256:** `d71cdb0e9d0463726525793f9ce43fef562fdc2401088e1a96f360cffbe40800`
+
+### Novedades
+- TV en vivo renovada: Más de 1.200 canales abiertos por tema y país, con destacados y los que viste hace poco. Los que no emitían se quitaron.
+- Mi lista y Descargas: Tus listas muestran sus portadas, «Viendo» enseña cuántos minutos te quedan y Descargas dice cuánto espacio usas.
+- Portadas que cargan rápido: Las portadas pesan mucho menos y ya no dejan tarjetas vacías. Se arreglaron unas 1.600 que faltaban o estaban mal.
+- Las caricaturas vuelven a abrir: Rick y Morty, Vaca y Pollito, Johnny Bravo, Los Simpson y otras usan enlaces revisados antes que cualquier otro sitio.
+- Puedes buscar en español: «Vaca y Pollito» o «Padre de Familia» ya salen, con o sin tildes.
+- Video tiene más filas para explorar, «Ver todo» y una ficha más clara.
+- Música: «Ver todo» en las filas de Inicio.
+- Los títulos largos se deslizan para leerse enteros, y en computadora las filas tienen flechas.
+- Inicio ya no muestra el título de una película sobre la imagen de otra.
+
 ## v1.1.15 (2026-12-27) — Cambios: comentarios en cada obra, reportes y Video con enlaces elegidos
 
 - **Paquete .deb:** [`Kmaron-v1.1.15-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.15/Kmaron-v1.1.15-Linux-amd64.deb) (228.20 MB)

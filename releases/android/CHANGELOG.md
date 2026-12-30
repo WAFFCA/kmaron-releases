@@ -1,5 +1,31 @@
 # Kmaron Android — Historial de versiones
 
+## v1.1.17 (2026-12-30) — Cambios: Kmaroneando, reproductor de música, subtítulos y cuenta
+
+- **APK:** [`Kmaron-v1.1.16-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.17/Kmaron-v1.1.16-Android.apk) (66.79 MB)
+- **SHA-256:** `610e149da0d1171e6ae719eab6ec8f7469971c0cc9b5e3b5df9869364d6decfb`
+
+### Novedades
+- Kmaroneando renovado: Sala destacada y filtros, video con la portada limpia, letra dentro de la sala, manga leído en grupo y el chat más grande.
+- Reproductor de música: Barra de botones redondos, Ajustes en una ficha, letra que puedes adelantar o atrasar y portadas al agregar a una playlist.
+- Video y cuenta: Subtítulos a tu gusto, TV en vivo que se reconecta sola y YouTube Music abierto en tus equipos con tu cuenta Kmaron.
+- Video suma casi 1.300 obras: películas, series, animes y doramas.
+- Cada obra abre sus propios enlaces: se corrigieron unos 200 que estaban en otra de la misma saga.
+- En ⋮ puedes activar «Saltar intro siempre» y «Saltar ending siempre»; vienen apagados.
+- Botón «Saltar ending» cuando la obra tiene ese dato.
+- Al abrir un capítulo desde la lista de la serie sigue donde lo dejaste.
+- En PC las obras verticales muestran al lado la ficha y todos sus episodios.
+- Icono de descarga nuevo, con avance real y opción de cancelar o pausar.
+- Las canciones muestran sus vistas cuando YouTube las informa.
+- La canción que tocas carga antes que la siguiente.
+- Kmaroneando: puedes ver videos o audios de Google Drive pegando su enlace.
+- Kmaroneando: quien dirige la sala puede dejar volver a alguien que sacó.
+- Manga: aviso de capítulos nuevos en lo que sigues.
+- Se agregaron los botones contrarios que faltaban: deshacer, detener y volver a permitir.
+- Ajustes mejor ordenados, con una pantalla de idioma y región más clara.
+- En PC la lupa se ve más limpia y puedes cargar tu propio archivo de subtítulos.
+- La barra de música suma aleatorio y repetir.
+
 ## v1.1.16 (2026-12-28) — Cambios: TV en vivo, Mi lista y Descargas nuevas, y portadas que cargan rápido
 
 - **APK:** [`Kmaron-v1.1.15-Android.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.16/Kmaron-v1.1.15-Android.apk) (66.25 MB)

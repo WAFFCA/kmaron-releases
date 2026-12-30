@@ -1,26 +1,36 @@
 {
   "platform": "windows",
-  "versionName": "1.1.16",
-  "tag": "v1.1.16",
-  "releasedAt": "2026-12-28T00:45:09.466Z",
+  "versionName": "1.1.17",
+  "tag": "v1.1.17",
+  "releasedAt": "2026-12-30T19:23:26.143Z",
   "mandatory": false,
   "changelog": [
-    "TV en vivo renovada: Más de 1.200 canales abiertos por tema y país, con destacados y los que viste hace poco. Los que no emitían se quitaron.",
-    "Mi lista y Descargas: Tus listas muestran sus portadas, «Viendo» enseña cuántos minutos te quedan y Descargas dice cuánto espacio usas.",
-    "Portadas que cargan rápido: Las portadas pesan mucho menos y ya no dejan tarjetas vacías. Se arreglaron unas 1.600 que faltaban o estaban mal.",
-    "Las caricaturas vuelven a abrir: Rick y Morty, Vaca y Pollito, Johnny Bravo, Los Simpson y otras usan enlaces revisados antes que cualquier otro sitio.",
-    "Puedes buscar en español: «Vaca y Pollito» o «Padre de Familia» ya salen, con o sin tildes.",
-    "Video tiene más filas para explorar, «Ver todo» y una ficha más clara.",
-    "Música: «Ver todo» en las filas de Inicio.",
-    "Los títulos largos se deslizan para leerse enteros, y en computadora las filas tienen flechas.",
-    "Inicio ya no muestra el título de una película sobre la imagen de otra."
+    "Kmaroneando renovado: Sala destacada y filtros, video con la portada limpia, letra dentro de la sala, manga leído en grupo y el chat más grande.",
+    "Reproductor de música: Barra de botones redondos, Ajustes en una ficha, letra que puedes adelantar o atrasar y portadas al agregar a una playlist.",
+    "Video y cuenta: Subtítulos a tu gusto, TV en vivo que se reconecta sola y YouTube Music abierto en tus equipos con tu cuenta Kmaron.",
+    "Video suma casi 1.300 obras: películas, series, animes y doramas.",
+    "Cada obra abre sus propios enlaces: se corrigieron unos 200 que estaban en otra de la misma saga.",
+    "En ⋮ puedes activar «Saltar intro siempre» y «Saltar ending siempre»; vienen apagados.",
+    "Botón «Saltar ending» cuando la obra tiene ese dato.",
+    "Al abrir un capítulo desde la lista de la serie sigue donde lo dejaste.",
+    "En PC las obras verticales muestran al lado la ficha y todos sus episodios.",
+    "Icono de descarga nuevo, con avance real y opción de cancelar o pausar.",
+    "Las canciones muestran sus vistas cuando YouTube las informa.",
+    "La canción que tocas carga antes que la siguiente.",
+    "Kmaroneando: puedes ver videos o audios de Google Drive pegando su enlace.",
+    "Kmaroneando: quien dirige la sala puede dejar volver a alguien que sacó.",
+    "Manga: aviso de capítulos nuevos en lo que sigues.",
+    "Se agregaron los botones contrarios que faltaban: deshacer, detener y volver a permitir.",
+    "Ajustes mejor ordenados, con una pantalla de idioma y región más clara.",
+    "En PC la lupa se ve más limpia y puedes cargar tu propio archivo de subtítulos.",
+    "La barra de música suma aleatorio y repetir."
   ],
   "arch": "x64",
   "installerExe": {
-    "fileName": "Kmaron-v1.1.16-Windows-setup.exe",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.16/Kmaron-v1.1.16-Windows-setup.exe",
-    "sha256": "5a3afc654096388d74fb60180ca565e694063d4d2f6b75e999a8363b853e12ad",
-    "sizeBytes": 167468353,
-    "sizeHuman": "159.71 MB"
+    "fileName": "Kmaron-v1.1.17-Windows-setup.exe",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.17/Kmaron-v1.1.17-Windows-setup.exe",
+    "sha256": "90af6d7b6552b6340d4048a681a27ba1783d872fa4408115b9a95d436d105fd2",
+    "sizeBytes": 168401467,
+    "sizeHuman": "160.60 MB"
   }
 }

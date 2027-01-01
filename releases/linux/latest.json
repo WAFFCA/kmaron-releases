@@ -1,34 +1,30 @@
 {
   "platform": "linux",
-  "versionName": "1.1.19",
-  "tag": "v1.1.19",
-  "releasedAt": "2027-01-01T18:41:42.859Z",
+  "versionName": "1.1.20",
+  "tag": "v1.1.20",
+  "releasedAt": "2027-01-01T21:45:10.919Z",
   "mandatory": false,
   "changelog": [
-    "Videoclips sin esperas: El videoclip oficial se abre enseguida, con su sonido y hasta en 1080p, y se elige el del artista en vez de una portada fija.",
-    "Radios de más de 200 países: Elige el país y mira sus emisoras ordenadas por tipo: noticias, cumbia y salsa, rock, baladas, folclor, pop y más. En Perú hay cientos.",
-    "Radios parecidas al lado: Mientras suena una radio, el reproductor te muestra otras del mismo estilo y las últimas que escuchaste.",
-    "Las canciones arrancan al momento y puedes saltar a cualquier minuto sin esperar.",
-    "Muchas radios que no llegaban a sonar en Windows ahora suenan, como Radio Oxígeno y La Salsa Maestra.",
-    "Las radios que se escuchaban unos segundos y se cortaban ya no se cortan.",
-    "«Otra emisora» busca una parecida a la que suena.",
-    "Música recuerda las radios que escuchaste y te propone otras del mismo estilo.",
-    "En el tocadiscos de la radio gira solo el disco, no todo el cuadro.",
-    "Si una radio no responde, se dice claramente en vez de culpar a YouTube."
+    "Tus listas: El botón Listas abre una pantalla con tus listas, tus Me gusta y las de YouTube Music, con sus portadas.",
+    "Mi lista de Video: Arriba sale lo último que dejaste a medias y «Continuar» lo sigue donde iba. Cada lista tuya se abre en su propia pantalla.",
+    "Portadas más limpias: Ya no hay una ✕ encima de la imagen. Las opciones están en los tres puntitos, junto al título.",
+    "En Linux las canciones suenan enteras y empiezan antes; algunas tardaban más de 5 segundos.",
+    "«Sigue donde ibas» solo sale en Inicio y Música, nunca encima de una búsqueda, un disco o un video.",
+    "Menos espacio vacío entre las secciones de Música."
   ],
   "arch": "x86_64",
   "deb": {
-    "fileName": "Kmaron-v1.1.19-Linux-amd64.deb",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.19-Linux-amd64.deb",
-    "sha256": "d187053676d93957127ba211fcf7f89e444597e5410956b0c528f90f0afefe4f",
-    "sizeBytes": 228370410,
+    "fileName": "Kmaron-v1.1.20-Linux-amd64.deb",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.20/Kmaron-v1.1.20-Linux-amd64.deb",
+    "sha256": "bbe5322f2a0aaff7fce6852dc3dfcc9552ad68d5c8690432b43a4251b332bf25",
+    "sizeBytes": 228366292,
     "sizeHuman": "217.79 MB"
   },
   "appImage": {
-    "fileName": "Kmaron-v1.1.19-Linux-x86_64.AppImage",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.19-Linux-x86_64.AppImage",
-    "sha256": "9044243feb2e0930902efeece95604787a854ad90fbd60c161d6fcbf5b9fff98",
-    "sizeBytes": 388217336,
-    "sizeHuman": "370.23 MB"
+    "fileName": "Kmaron-v1.1.20-Linux-x86_64.AppImage",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.20/Kmaron-v1.1.20-Linux-x86_64.AppImage",
+    "sha256": "1187cfe7e75d80e2478a50ef9a8ffe6dec0f27a940f23a02c472ea87f0f40b49",
+    "sizeBytes": 388221432,
+    "sizeHuman": "370.24 MB"
   }
 }

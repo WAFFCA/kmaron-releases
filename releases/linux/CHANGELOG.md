@@ -1,5 +1,20 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.20 (2027-01-01) — Cambios: tus listas tienen su propia pantalla y la música se ve más limpia
+
+- **Paquete .deb:** [`Kmaron-v1.1.20-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.20/Kmaron-v1.1.20-Linux-amd64.deb) (217.79 MB)
+- **SHA-256:** `bbe5322f2a0aaff7fce6852dc3dfcc9552ad68d5c8690432b43a4251b332bf25`
+- **AppImage:** [`Kmaron-v1.1.20-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.20/Kmaron-v1.1.20-Linux-x86_64.AppImage) (370.24 MB)
+- **SHA-256:** `1187cfe7e75d80e2478a50ef9a8ffe6dec0f27a940f23a02c472ea87f0f40b49`
+
+### Novedades
+- Tus listas: El botón Listas abre una pantalla con tus listas, tus Me gusta y las de YouTube Music, con sus portadas.
+- Mi lista de Video: Arriba sale lo último que dejaste a medias y «Continuar» lo sigue donde iba. Cada lista tuya se abre en su propia pantalla.
+- Portadas más limpias: Ya no hay una ✕ encima de la imagen. Las opciones están en los tres puntitos, junto al título.
+- En Linux las canciones suenan enteras y empiezan antes; algunas tardaban más de 5 segundos.
+- «Sigue donde ibas» solo sale en Inicio y Música, nunca encima de una búsqueda, un disco o un video.
+- Menos espacio vacío entre las secciones de Música.
+
 ## v1.1.19 (2027-01-01) — Cambios: videoclips rápidos y radios de todo el mundo
 
 - **Paquete .deb:** [`Kmaron-v1.1.19-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.19-Linux-amd64.deb) (217.79 MB)

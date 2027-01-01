@@ -1,5 +1,18 @@
 # Kmaron Android TV — Historial de versiones
 
+## v1.1.20 (2027-01-01) — Cambios: tus listas tienen su propia pantalla y la música se ve más limpia
+
+- **APK:** [`Kmaron-v1.1.19-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.20/Kmaron-v1.1.19-TV.apk) (56.34 MB)
+- **SHA-256:** `3a02f10647af15426267849f95f13116635eb9cf065da6cc076ddf5acd0afb3b`
+
+### Novedades
+- Tus listas: El botón Listas abre una pantalla con tus listas, tus Me gusta y las de YouTube Music, con sus portadas.
+- Mi lista de Video: Arriba sale lo último que dejaste a medias y «Continuar» lo sigue donde iba. Cada lista tuya se abre en su propia pantalla.
+- Portadas más limpias: Ya no hay una ✕ encima de la imagen. Las opciones están en los tres puntitos, junto al título.
+- En Linux las canciones suenan enteras y empiezan antes; algunas tardaban más de 5 segundos.
+- «Sigue donde ibas» solo sale en Inicio y Música, nunca encima de una búsqueda, un disco o un video.
+- Menos espacio vacío entre las secciones de Música.
+
 ## v1.1.19 (2027-01-01) — Cambios: videoclips rápidos y radios de todo el mundo
 
 - **APK:** [`Kmaron-v1.1.18-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.18-TV.apk) (56.33 MB)

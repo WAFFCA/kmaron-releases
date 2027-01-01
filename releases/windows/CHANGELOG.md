@@ -1,5 +1,18 @@
 # Kmaron Windows — Historial de versiones
 
+## v1.1.20 (2027-01-01) — Cambios: tus listas tienen su propia pantalla y la música se ve más limpia
+
+- **Instalador EXE:** [`Kmaron-v1.1.20-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.20/Kmaron-v1.1.20-Windows-setup.exe) (151.46 MB)
+- **SHA-256:** `48ad003499e39f59a6478a95a2befcadcf1b9711cc60623fe197227305c072e4`
+
+### Novedades
+- Tus listas: El botón Listas abre una pantalla con tus listas, tus Me gusta y las de YouTube Music, con sus portadas.
+- Mi lista de Video: Arriba sale lo último que dejaste a medias y «Continuar» lo sigue donde iba. Cada lista tuya se abre en su propia pantalla.
+- Portadas más limpias: Ya no hay una ✕ encima de la imagen. Las opciones están en los tres puntitos, junto al título.
+- En Linux las canciones suenan enteras y empiezan antes; algunas tardaban más de 5 segundos.
+- «Sigue donde ibas» solo sale en Inicio y Música, nunca encima de una búsqueda, un disco o un video.
+- Menos espacio vacío entre las secciones de Música.
+
 ## v1.1.19 (2027-01-01) — Cambios: videoclips rápidos y radios de todo el mundo
 
 - **Instalador EXE:** [`Kmaron-v1.1.19-Windows-setup.exe`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.19-Windows-setup.exe) (151.41 MB)

@@ -1,79 +1,73 @@
 {
   "schemaVersion": 1,
-  "versionCode": 10126,
-  "versionName": "1.1.17",
-  "tag": "v1.1.18",
-  "releasedAt": "2027-01-01T11:22:50.607Z",
+  "versionCode": 10127,
+  "versionName": "1.1.18",
+  "tag": "v1.1.19",
+  "releasedAt": "2027-01-01T18:41:42.859Z",
   "mandatory": false,
   "changelog": [
-    "Artistas en Música: Búscalos, mira su página y descubre otros parecidos a los que escuchas. Si los sigues en Kmaron, también los sigues en YouTube Music.",
-    "Lupa nueva: Encuentra obras aunque escribas con faltas, con siglas o con otro nombre, y te da ideas antes de escribir.",
-    "Kmaroneando en una sola pieza: Video, cola y chat juntos, y una lupa para poner música, video o manga sin salir de la sala.",
-    "Arreglo: las salas de Kmaroneando vuelven a abrir en el teléfono y la TV.",
-    "Las canciones empiezan antes y siguen sonando si se corta la conexión un momento.",
-    "La página del artista abre al momento y las portadas de las listas cargan mucho antes.",
-    "Cada obra abre en su temporada: «Pokémon XY» ya no empieza por la primera.",
-    "Unos 750 enlaces volvieron a su obra y se unieron unas 280 obras repetidas.",
-    "Títulos con sus letras originales en miles de obras de Video y Manga.",
-    "Si un servidor de video tarda, otro empieza a cargar a la vez.",
-    "Manga: modo página por página, precarga y botón para reintentar una página.",
-    "Las obras +18 solo aparecen si activas su interruptor.",
-    "E de contenido explícito en las canciones que la llevan.",
-    "Al comentar se explica por qué hace falta la cuenta, y no pierdes lo que escribías.",
-    "La app ocupa menos: el catálogo va en un solo archivo y los fondos pesan menos."
+    "Videoclips sin esperas: El videoclip oficial se abre enseguida, con su sonido y hasta en 1080p, y se elige el del artista en vez de una portada fija.",
+    "Radios de más de 200 países: Elige el país y mira sus emisoras ordenadas por tipo: noticias, cumbia y salsa, rock, baladas, folclor, pop y más. En Perú hay cientos.",
+    "Las radios que se escuchaban unos segundos y se cortaban ya no se cortan.",
+    "Si se cae la emisión de una radio, se vuelve a entrar sola.",
+    "En la TV, el reproductor muestra al lado radios parecidas y las últimas que escuchaste.",
+    "«Otra emisora» busca una parecida a la que suena.",
+    "Música recuerda las radios que escuchaste y te propone otras del mismo estilo.",
+    "El tocadiscos de la radio ya no se sale del borde en el teléfono.",
+    "Si una radio no responde, se dice claramente en vez de culpar a YouTube."
   ],
-  "changelogText": "• Artistas en Música: Búscalos, mira su página y descubre otros parecidos a los que escuchas. Si los sigues en Kmaron, también los sigues en YouTube Music.\n• Lupa nueva: Encuentra obras aunque escribas con faltas, con siglas o con otro nombre, y te da ideas antes de escribir.\n• Kmaroneando en una sola pieza: Video, cola y chat juntos, y una lupa para poner música, video o manga sin salir de la sala.\n• Arreglo: las salas de Kmaroneando vuelven a abrir en el teléfono y la TV.\n• Las canciones empiezan antes y siguen sonando si se corta la conexión un momento.\n• La página del artista abre al momento y las portadas de las listas cargan mucho antes.\n• Cada obra abre en su temporada: «Pokémon XY» ya no empieza por la primera.\n• Unos 750 enlaces volvieron a su obra y se unieron unas 280 obras repetidas.\n• Títulos con sus letras originales en miles de obras de Video y Manga.\n• Si un servidor de video tarda, otro empieza a cargar a la vez.\n• Manga: modo página por página, precarga y botón para reintentar una página.\n• Las obras +18 solo aparecen si activas su interruptor.\n• E de contenido explícito en las canciones que la llevan.\n• Al comentar se explica por qué hace falta la cuenta, y no pierdes lo que escribías.\n• La app ocupa menos: el catálogo va en un solo archivo y los fondos pesan menos.",
+  "changelogText": "• Videoclips sin esperas: El videoclip oficial se abre enseguida, con su sonido y hasta en 1080p, y se elige el del artista en vez de una portada fija.\n• Radios de más de 200 países: Elige el país y mira sus emisoras ordenadas por tipo: noticias, cumbia y salsa, rock, baladas, folclor, pop y más. En Perú hay cientos.\n• Las radios que se escuchaban unos segundos y se cortaban ya no se cortan.\n• Si se cae la emisión de una radio, se vuelve a entrar sola.\n• En la TV, el reproductor muestra al lado radios parecidas y las últimas que escuchaste.\n• «Otra emisora» busca una parecida a la que suena.\n• Música recuerda las radios que escuchaste y te propone otras del mismo estilo.\n• El tocadiscos de la radio ya no se sale del borde en el teléfono.\n• Si una radio no responde, se dice claramente en vez de culpar a YouTube.",
   "android": {
     "packageId": "com.kmaronbot.cinema",
     "minSdk": 24,
-    "versionCode": 10126,
-    "fileName": "Kmaron-v1.1.17-Android.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.17-Android.apk",
-    "sha256": "5dd84f9e2d4b2007128c0eb8b999f52b658c0a128b59faa1d59839894e434a67",
-    "sizeBytes": 59060444,
-    "sizeHuman": "56.32 MB",
-    "nativeHash": "38bb808b306c892dba3b44d22f969e85c3581eee5f61da134992be02d3ef46a4",
-    "minVersionCode": 10126
+    "versionCode": 10127,
+    "fileName": "Kmaron-v1.1.18-Android.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.18-Android.apk",
+    "sha256": "03b4cc74ceab398704daa5d92da2fe138d7302798a43ab0913fb0c04f8e61895",
+    "sizeBytes": 59066576,
+    "sizeHuman": "56.33 MB",
+    "nativeHash": "76b9962b19cb8ca7e8e6c0179055915d60f1128faa216c0ccbb1a236492a81a7",
+    "minVersionCode": 10127
   },
   "tv": {
     "packageId": "com.kmaronbot.cinema.tv",
     "minSdk": 24,
-    "versionCode": 10126,
-    "fileName": "Kmaron-v1.1.17-TV.apk",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.17-TV.apk",
-    "sha256": "8a925ace415c4477f9b690c502a9c05b8c4e16655531658ddea9026d4556c208",
-    "sizeBytes": 59060352,
-    "sizeHuman": "56.32 MB",
-    "nativeHash": "38bb808b306c892dba3b44d22f969e85c3581eee5f61da134992be02d3ef46a4",
-    "minVersionCode": 10126
+    "versionCode": 10127,
+    "fileName": "Kmaron-v1.1.18-TV.apk",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.18-TV.apk",
+    "sha256": "0ec51cbc35e15a9c2cb27f8aaeab54c028b90b902c6791e443351f55a1f8d077",
+    "sizeBytes": 59066492,
+    "sizeHuman": "56.33 MB",
+    "nativeHash": "76b9962b19cb8ca7e8e6c0179055915d60f1128faa216c0ccbb1a236492a81a7",
+    "minVersionCode": 10127
   },
   "windows": {
     "arch": "x64",
-    "versionName": "1.1.18",
+    "versionName": "1.1.19",
     "installerExe": {
-      "fileName": "Kmaron-v1.1.18-Windows-setup.exe",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Windows-setup.exe",
-      "sha256": "39ec1ede2c71b13376dec41275d0231f669b64a8adab53ede4c2f9b5eb602bb5",
-      "sizeBytes": 158781466,
-      "sizeHuman": "151.43 MB"
+      "fileName": "Kmaron-v1.1.19-Windows-setup.exe",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.19-Windows-setup.exe",
+      "sha256": "aeceedcb2f365e1461d628affa64e62611e1b462b92ceb4460a61d106b9b7a4d",
+      "sizeBytes": 158767144,
+      "sizeHuman": "151.41 MB"
     }
   },
   "linux": {
     "arch": "x86_64",
-    "versionName": "1.1.18",
+    "versionName": "1.1.19",
     "deb": {
-      "fileName": "Kmaron-v1.1.18-Linux-amd64.deb",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Linux-amd64.deb",
-      "sha256": "ba98addfec773a8ef90c056d24080a2b436106614f4466443ca1e799c41cccbf",
-      "sizeBytes": 228358240,
-      "sizeHuman": "217.78 MB"
+      "fileName": "Kmaron-v1.1.19-Linux-amd64.deb",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.19-Linux-amd64.deb",
+      "sha256": "d187053676d93957127ba211fcf7f89e444597e5410956b0c528f90f0afefe4f",
+      "sizeBytes": 228370410,
+      "sizeHuman": "217.79 MB"
     },
     "appImage": {
-      "fileName": "Kmaron-v1.1.18-Linux-x86_64.AppImage",
-      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Linux-x86_64.AppImage",
-      "sha256": "d4a697737ba62c04042276fbff1bdf3a54b93d84707f2e36b21c474ca1a2400d",
-      "sizeBytes": 388205048,
-      "sizeHuman": "370.22 MB"
+      "fileName": "Kmaron-v1.1.19-Linux-x86_64.AppImage",
+      "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.19-Linux-x86_64.AppImage",
+      "sha256": "9044243feb2e0930902efeece95604787a854ad90fbd60c161d6fcbf5b9fff98",
+      "sizeBytes": 388217336,
+      "sizeHuman": "370.23 MB"
     }
   }
 }

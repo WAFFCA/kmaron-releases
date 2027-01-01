@@ -1,32 +1,27 @@
 {
   "platform": "windows",
-  "versionName": "1.1.18",
-  "tag": "v1.1.18",
-  "releasedAt": "2027-01-01T11:22:50.607Z",
+  "versionName": "1.1.19",
+  "tag": "v1.1.19",
+  "releasedAt": "2027-01-01T18:41:42.859Z",
   "mandatory": false,
   "changelog": [
-    "Artistas en Música: Búscalos, mira su página y descubre otros parecidos a los que escuchas. Si los sigues en Kmaron, también los sigues en YouTube Music.",
-    "Lupa nueva: Encuentra obras aunque escribas con faltas, con siglas o con otro nombre, y te da ideas antes de escribir.",
-    "Kmaroneando en una sola pieza: Video, cola y chat juntos, y una lupa para poner música, video o manga sin salir de la sala.",
-    "Las canciones empiezan antes y siguen sonando si se corta la conexión un momento.",
-    "La página del artista abre al momento y las portadas de las listas cargan mucho antes.",
-    "Cada obra abre en su temporada: «Pokémon XY» ya no empieza por la primera.",
-    "Unos 750 enlaces volvieron a su obra y se unieron unas 280 obras repetidas.",
-    "Títulos con sus letras originales en miles de obras de Video y Manga.",
-    "Si un servidor de video tarda, otro empieza a cargar a la vez.",
-    "Manga: modo página por página, precarga y botón para reintentar una página.",
-    "Las obras +18 solo aparecen si activas su interruptor.",
-    "E de contenido explícito en las canciones que la llevan.",
-    "Al comentar se explica por qué hace falta la cuenta, y no pierdes lo que escribías.",
-    "La app ocupa menos: el catálogo va en un solo archivo y los fondos pesan menos.",
-    "Se puede usar con órdenes cortas desde una terminal, por ejemplo «kmaron poner despacito»."
+    "Videoclips sin esperas: El videoclip oficial se abre enseguida, con su sonido y hasta en 1080p, y se elige el del artista en vez de una portada fija.",
+    "Radios de más de 200 países: Elige el país y mira sus emisoras ordenadas por tipo: noticias, cumbia y salsa, rock, baladas, folclor, pop y más. En Perú hay cientos.",
+    "Radios parecidas al lado: Mientras suena una radio, el reproductor te muestra otras del mismo estilo y las últimas que escuchaste.",
+    "Las canciones arrancan al momento y puedes saltar a cualquier minuto sin esperar.",
+    "Muchas radios que no llegaban a sonar en Windows ahora suenan, como Radio Oxígeno y La Salsa Maestra.",
+    "Las radios que se escuchaban unos segundos y se cortaban ya no se cortan.",
+    "«Otra emisora» busca una parecida a la que suena.",
+    "Música recuerda las radios que escuchaste y te propone otras del mismo estilo.",
+    "En el tocadiscos de la radio gira solo el disco, no todo el cuadro.",
+    "Si una radio no responde, se dice claramente en vez de culpar a YouTube."
   ],
   "arch": "x64",
   "installerExe": {
-    "fileName": "Kmaron-v1.1.18-Windows-setup.exe",
-    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Windows-setup.exe",
-    "sha256": "39ec1ede2c71b13376dec41275d0231f669b64a8adab53ede4c2f9b5eb602bb5",
-    "sizeBytes": 158781466,
-    "sizeHuman": "151.43 MB"
+    "fileName": "Kmaron-v1.1.19-Windows-setup.exe",
+    "url": "https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.19-Windows-setup.exe",
+    "sha256": "aeceedcb2f365e1461d628affa64e62611e1b462b92ceb4460a61d106b9b7a4d",
+    "sizeBytes": 158767144,
+    "sizeHuman": "151.41 MB"
   }
 }

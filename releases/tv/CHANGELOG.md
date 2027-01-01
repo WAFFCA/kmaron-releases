@@ -1,5 +1,22 @@
 # Kmaron Android TV — Historial de versiones
 
+## v1.1.19 (2027-01-01) — Cambios: videoclips rápidos y radios de todo el mundo
+
+- **APK:** [`Kmaron-v1.1.18-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.19/Kmaron-v1.1.18-TV.apk) (56.33 MB)
+- **SHA-256:** `0ec51cbc35e15a9c2cb27f8aaeab54c028b90b902c6791e443351f55a1f8d077`
+
+### Novedades
+- Videoclips sin esperas: El videoclip oficial se abre enseguida, con su sonido y hasta en 1080p, y se elige el del artista en vez de una portada fija.
+- Radios de más de 200 países: Elige el país y mira sus emisoras ordenadas por tipo: noticias, cumbia y salsa, rock, baladas, folclor, pop y más. En Perú hay cientos.
+- Radios parecidas al lado: Mientras suena una radio, el reproductor te muestra otras del mismo estilo y las últimas que escuchaste.
+- Las canciones arrancan al momento y puedes saltar a cualquier minuto sin esperar.
+- Muchas radios que no llegaban a sonar en Windows ahora suenan, como Radio Oxígeno y La Salsa Maestra.
+- Las radios que se escuchaban unos segundos y se cortaban ya no se cortan.
+- «Otra emisora» busca una parecida a la que suena.
+- Música recuerda las radios que escuchaste y te propone otras del mismo estilo.
+- En el tocadiscos de la radio gira solo el disco, no todo el cuadro.
+- Si una radio no responde, se dice claramente en vez de culpar a YouTube.
+
 ## v1.1.18 (2027-01-01) — Cambios: artistas, lupa nueva, Kmaroneando y arranque de canciones
 
 - **APK:** [`Kmaron-v1.1.17-TV.apk`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.17-TV.apk) (56.32 MB)

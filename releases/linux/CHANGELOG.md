@@ -1,5 +1,29 @@
 # Kmaron Linux — Historial de versiones
 
+## v1.1.18 (2027-01-01) — Cambios: artistas, lupa nueva, Kmaroneando y arranque de canciones
+
+- **Paquete .deb:** [`Kmaron-v1.1.18-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Linux-amd64.deb) (217.78 MB)
+- **SHA-256:** `ba98addfec773a8ef90c056d24080a2b436106614f4466443ca1e799c41cccbf`
+- **AppImage:** [`Kmaron-v1.1.18-Linux-x86_64.AppImage`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Linux-x86_64.AppImage) (370.22 MB)
+- **SHA-256:** `d4a697737ba62c04042276fbff1bdf3a54b93d84707f2e36b21c474ca1a2400d`
+
+### Novedades
+- Artistas en Música: Búscalos, mira su página y descubre otros parecidos a los que escuchas. Si los sigues en Kmaron, también los sigues en YouTube Music.
+- Lupa nueva: Encuentra obras aunque escribas con faltas, con siglas o con otro nombre, y te da ideas antes de escribir.
+- Kmaroneando en una sola pieza: Video, cola y chat juntos, y una lupa para poner música, video o manga sin salir de la sala.
+- Las canciones empiezan antes y siguen sonando si se corta la conexión un momento.
+- La página del artista abre al momento y las portadas de las listas cargan mucho antes.
+- Cada obra abre en su temporada: «Pokémon XY» ya no empieza por la primera.
+- Unos 750 enlaces volvieron a su obra y se unieron unas 280 obras repetidas.
+- Títulos con sus letras originales en miles de obras de Video y Manga.
+- Si un servidor de video tarda, otro empieza a cargar a la vez.
+- Manga: modo página por página, precarga y botón para reintentar una página.
+- Las obras +18 solo aparecen si activas su interruptor.
+- E de contenido explícito en las canciones que la llevan.
+- Al comentar se explica por qué hace falta la cuenta, y no pierdes lo que escribías.
+- La app ocupa menos: el catálogo va en un solo archivo y los fondos pesan menos.
+- Se puede usar con órdenes cortas desde una terminal, por ejemplo «kmaron poner despacito».
+
 ## v1.1.17 (2026-12-30) — Cambios: Kmaroneando, reproductor de música, subtítulos y cuenta
 
 - **Paquete .deb:** [`Kmaron-v1.1.17-Linux-amd64.deb`](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.17/Kmaron-v1.1.17-Linux-amd64.deb) (226.89 MB)

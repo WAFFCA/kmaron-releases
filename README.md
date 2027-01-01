@@ -1,99 +1,100 @@
-# Kmaron — Releases Oficiales
+<p align="center">
+  <img src="capturas/portada.png" alt="Kmaron: música, series, películas, anime y manga en el teléfono, la tele y la PC" width="100%" />
+</p>
 
-> Repositorio público oficial de distribución y auto-actualización de **Kmaron** para **Android**, **Android TV**, **Windows** y **Linux**.
-> *(Solo contiene binarios firmados, manifiestos de actualización y checksums SHA-256.)*
+<p align="center">
+  <a href="https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.17-Android.apk"><img alt="Descargar" src="https://img.shields.io/badge/Descargar-Android-1f8a78?style=for-the-badge&logo=android&logoColor=white" /></a>
+  <a href="https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.17-TV.apk"><img alt="Descargar" src="https://img.shields.io/badge/Descargar-Android%20TV-1f8a78?style=for-the-badge&logo=androidtv&logoColor=white" /></a>
+  <a href="https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Windows-setup.exe"><img alt="Descargar" src="https://img.shields.io/badge/Descargar-Windows-1f8a78?style=for-the-badge" /></a>
+  <a href="https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Linux-amd64.deb"><img alt="Descargar" src="https://img.shields.io/badge/Descargar-Linux%20.deb-1f8a78?style=for-the-badge&logo=debian&logoColor=white" /></a>
+  <a href="https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Linux-x86_64.AppImage"><img alt="Descargar" src="https://img.shields.io/badge/Descargar-Linux%20AppImage-1f8a78?style=for-the-badge&logo=linux&logoColor=white" /></a>
+</p>
 
-Música, películas, series, anime y manga en un solo lugar, con la misma app en el teléfono, el televisor y la PC.
+<p align="center">
+  <a href="https://github.com/WAFFCA/kmaron-releases/releases">Todas las versiones</a> ·
+  <a href="#instalación">Instalación</a> ·
+  <a href="#novedades">Novedades</a> ·
+  <a href="https://github.com/WAFFCA/kmaron-utils-releases">KmaronUtils</a>
+</p>
 
----
+## Qué tiene
 
-## Descarga rápida — Última versión (`v1.1.17`)
+- **Música:** busca canciones y artistas, escucha radios, descarga y sigue a los mismos artistas que en YouTube Music.
+- **Video:** películas, series, anime, doramas y TV en vivo, con cada obra en su temporada y tu avance guardado.
+- **Manga:** léelo deslizando o página por página, y descárgalo para leer sin conexión.
+- **Kmaroneando:** salas para escuchar, ver o leer lo mismo al mismo tiempo, con chat.
+- **Cuenta Kmaron:** tu lista, historial y favoritos en todos tus equipos.
 
-| Plataforma | Archivo | Tamaño | Descarga |
+<table>
+  <tr>
+    <td width="68%"><img src="capturas/tv.jpg" alt="Música en Android TV" /></td>
+    <td width="16%"><img src="capturas/artistas.jpg" alt="Artistas en el teléfono" /></td>
+    <td width="16%"><img src="capturas/sala.jpg" alt="Poner música en una sala de Kmaroneando" /></td>
+  </tr>
+  <tr>
+    <td align="center">Android TV</td>
+    <td align="center">Artistas</td>
+    <td align="center">Kmaroneando</td>
+  </tr>
+</table>
+
+## Descargas
+
+| Sistema | Requisito | Tamaño | |
 | :--- | :--- | :---: | :---: |
-| **Android (Teléfono / Tablet)** | `Kmaron-v1.1.16-Android.apk` | 66.79 MB | [Descargar APK](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.17/Kmaron-v1.1.16-Android.apk) |
-| **Android TV / Google TV** | `Kmaron-v1.1.16-TV.apk` | 66.79 MB | [Descargar APK TV](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.17/Kmaron-v1.1.16-TV.apk) |
-| **Windows 10/11 (x64 — Recomendado)** | `Kmaron-v1.1.17-Windows-setup.exe` | 160.60 MB | [Descargar EXE](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.17/Kmaron-v1.1.17-Windows-setup.exe) |
-| **Linux (Debian / Ubuntu / Mint)** | `Kmaron-v1.1.17-Linux-amd64.deb` | 226.89 MB | [Descargar .deb](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.17/Kmaron-v1.1.17-Linux-amd64.deb) |
-| **Linux (cualquier distribución)** | `Kmaron-v1.1.17-Linux-x86_64.AppImage` | 379.34 MB | [Descargar AppImage](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.17/Kmaron-v1.1.17-Linux-x86_64.AppImage) |
+| **Android** | Android 7 o superior | 56.32 MB | [Descargar](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.17-Android.apk) |
+| **Android TV** | Android TV 7 o superior | 56.32 MB | [Descargar](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.17-TV.apk) |
+| **Windows** | Windows 10 u 11 (x64) | 151.43 MB | [Descargar](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Windows-setup.exe) |
+| **Linux .deb** | Ubuntu 22.04 o Debian 12 (x64) | 217.78 MB | [Descargar](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Linux-amd64.deb) |
+| **Linux AppImage** | Otras distribuciones (x64) | 370.22 MB | [Descargar](https://github.com/WAFFCA/kmaron-releases/releases/download/v1.1.18/Kmaron-v1.1.18-Linux-x86_64.AppImage) |
 
-Todas las descargas: [Releases](https://github.com/WAFFCA/kmaron-releases/releases) · Versión actual: [v1.1.17](https://github.com/WAFFCA/kmaron-releases/releases/tag/v1.1.17)
-
----
-
-## Novedades de `v1.1.17` — Cambios: Kmaroneando, reproductor de música, subtítulos y cuenta
-
-- Kmaroneando renovado: Sala destacada y filtros, video con la portada limpia, letra dentro de la sala, manga leído en grupo y el chat más grande.
-- Reproductor de música: Barra de botones redondos, Ajustes en una ficha, letra que puedes adelantar o atrasar y portadas al agregar a una playlist.
-- Video y cuenta: Subtítulos a tu gusto, TV en vivo que se reconecta sola y YouTube Music abierto en tus equipos con tu cuenta Kmaron.
-- Video suma casi 1.300 obras: películas, series, animes y doramas.
-- Cada obra abre sus propios enlaces: se corrigieron unos 200 que estaban en otra de la misma saga.
-- En ⋮ puedes activar «Saltar intro siempre» y «Saltar ending siempre»; vienen apagados.
-- Botón «Saltar ending» cuando la obra tiene ese dato.
-- Al abrir un capítulo desde la lista de la serie sigue donde lo dejaste.
-- En PC las obras verticales muestran al lado la ficha y todos sus episodios.
-- Icono de descarga nuevo, con avance real y opción de cancelar o pausar.
-- Las canciones muestran sus vistas cuando YouTube las informa.
-- La canción que tocas carga antes que la siguiente.
-- Kmaroneando: puedes ver videos o audios de Google Drive pegando su enlace.
-- Kmaroneando: quien dirige la sala puede dejar volver a alguien que sacó.
-- Manga: aviso de capítulos nuevos en lo que sigues.
-- Se agregaron los botones contrarios que faltaban: deshacer, detener y volver a permitir.
-- Ajustes mejor ordenados, con una pantalla de idioma y región más clara.
-- En PC la lupa se ve más limpia y puedes cargar tu propio archivo de subtítulos.
-- La barra de música suma aleatorio y repetir.
-
----
+Cada sistema lleva su propio número de versión: Android y TV van por la 1.1.17; Windows y Linux, por la 1.1.18.
 
 ## Instalación
 
-- **Android / Android TV:** instala el APK (permite "Instalar apps desconocidas" la primera vez). Puedes instalarlo encima de la versión anterior y conservas tus datos.
-- **Windows:** ejecuta `Kmaron-v1.1.17-Windows-setup.exe`. Se instala encima de la versión anterior sin duplicarla y conserva tus playlists, descargas y ajustes.
-- **Linux (.deb):**
-  ```bash
-  sudo apt install ./Kmaron-v1.1.17-Linux-amd64.deb
-  ```
-- **Linux (AppImage):**
-  ```bash
-  chmod +x Kmaron-v1.1.17-Linux-x86_64.AppImage && ./Kmaron-v1.1.17-Linux-x86_64.AppImage
-  ```
-  Kmaron para Linux ya incluye todo lo que necesita. El .deb es para Ubuntu 22.04 y Debian 12; en versiones más nuevas usa el AppImage.
+- **Android:** abre el APK y permite «Instalar apps desconocidas» la primera vez.
+- **Android TV:** pasa el APK al televisor con un USB o una app de archivos y ábrelo.
+- **Windows:** ejecuta el instalador. Puede salir «Windows protegió su PC» porque no tiene firma de pago: pulsa **Más información** y **Ejecutar de todas formas**.
+- **Linux .deb:** `sudo apt install ./Kmaron-v1.1.18-Linux-amd64.deb`
+- **Linux AppImage:** `chmod +x Kmaron-v1.1.18-Linux-x86_64.AppImage && ./Kmaron-v1.1.18-Linux-x86_64.AppImage`
 
----
+Se instala encima de la versión anterior y conserva tus datos. Después Kmaron te avisa cuando hay una versión nueva y se actualiza desde la propia app.
 
-## Actualizaciones automáticas
+## Novedades
 
-- **Android / Android TV:** la app consulta `releases/latest.json` al abrirse, al volver a ella y cada 3 horas. Si solo cambió la interfaz, descarga un paquete firmado y se actualiza sola, sin instalar nada. Si hace falta un APK nuevo, lo descarga, lo verifica y en Android 12 o más nuevo se instala sin preguntar (la primera vez el sistema sí pregunta).
-- **Windows:** Kmaron consulta `releases/windows/latest.json`, descarga el instalador, lo verifica con SHA-256, lo instala en silencio y se vuelve a abrir.
-- **Linux:** el AppImage se reemplaza solo; con el `.deb` el sistema pide la contraseña para instalarlo.
-- Las versiones son obligatorias: el aviso solo tiene el botón «Actualizar».
+**Cambios: artistas, lupa nueva, Kmaroneando y arranque de canciones**
 
----
+- **Artistas en Música:** Búscalos, mira su página y descubre otros parecidos a los que escuchas. Si los sigues en Kmaron, también los sigues en YouTube Music.
+- **Lupa nueva:** Encuentra obras aunque escribas con faltas, con siglas o con otro nombre, y te da ideas antes de escribir.
+- **Kmaroneando en una sola pieza:** Video, cola y chat juntos, y una lupa para poner música, video o manga sin salir de la sala.
 
-## Estructura del repositorio
+<details>
+<summary>Ver todos los cambios</summary>
 
-```text
-kmaron-releases/
-├── README.md
-├── releases/
-│   ├── latest.json           # Manifiesto maestro (todas las plataformas)
-│   ├── android/              # latest.json + CHANGELOG.md del teléfono
-│   ├── tv/                   # latest.json + CHANGELOG.md de Android TV
-│   ├── windows/              # latest.json + CHANGELOG.md (EXE y MSI)
-│   └── linux/                # latest.json + CHANGELOG.md (.deb y AppImage)
-└── checksums/
-    └── v1.1.17-sha256.txt     # Hashes SHA-256 verificables
-```
+- Las canciones empiezan antes y siguen sonando si se corta la conexión un momento.
+- La página del artista abre al momento y las portadas de las listas cargan mucho antes.
+- Cada obra abre en su temporada: «Pokémon XY» ya no empieza por la primera.
+- Unos 750 enlaces volvieron a su obra y se unieron unas 280 obras repetidas.
+- Títulos con sus letras originales en miles de obras de Video y Manga.
+- Si un servidor de video tarda, otro empieza a cargar a la vez.
+- Manga: modo página por página, precarga y botón para reintentar una página.
+- Las obras +18 solo aparecen si activas su interruptor.
+- E de contenido explícito en las canciones que la llevan.
+- Al comentar se explica por qué hace falta la cuenta, y no pierdes lo que escribías.
+- La app ocupa menos: el catálogo va en un solo archivo y los fondos pesan menos.
+- Se puede usar con órdenes cortas desde una terminal, por ejemplo «kmaron poner despacito».
 
----
+</details>
 
-## Verificación de integridad (SHA-256)
+Historial: [Android](releases/android/CHANGELOG.md) · [Android TV](releases/tv/CHANGELOG.md) · [Windows](releases/windows/CHANGELOG.md) · [Linux](releases/linux/CHANGELOG.md)
 
-Consulta [`checksums/v1.1.17-sha256.txt`](checksums/v1.1.17-sha256.txt) o valida el archivo descargado:
+## Comprobar la descarga
+
+Compara el resultado con [`checksums/v1.1.18-sha256.txt`](checksums/v1.1.18-sha256.txt). Kmaron hace esta misma comprobación antes de actualizarse.
 
 ```powershell
-Get-FileHash .\Kmaron-v1.1.16-Android.apk -Algorithm SHA256
+Get-FileHash .\Kmaron-v1.1.18-Windows-setup.exe
 ```
 ```bash
-sha256sum Kmaron-v1.1.17-Linux-amd64.deb
+sha256sum Kmaron-v1.1.18-Linux-amd64.deb
 ```
